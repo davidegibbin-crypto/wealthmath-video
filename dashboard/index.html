@@ -471,6 +471,28 @@ html body header.top{z-index:60!important;background:rgba(255,255,255,.96)!impor
 .geopost{margin-top:14px;font-size:13px;color:var(--mute)}.geopost b{color:var(--navy)}
 #azgeo .gl{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}#azgeo .gl:last-of-type{border:0}
 #azgeo .gl b{color:#1d4ed8}#azgeo .gl b.low{color:#c2410c}#azgeo p{font-size:12.5px;color:var(--mute);margin:8px 0 0}
+/* Ora USA e trend USA (9/12) */
+.tzl{margin:6px 0 0;font-size:13.5px;color:#475569}.tzl b{color:var(--navy)}.tzl .ny b{color:#1d4ed8}
+.clock .ny{color:#1d4ed8;font-weight:600}
+.nyt{color:#1d4ed8;font-weight:600}
+#aztrend{margin:16px 0 4px;border-left:5px solid #1d4ed8}
+#aztrend .trh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+#aztrend .trh .eb{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#1d4ed8}
+#aztrend .st{font-size:12px;border-radius:999px;padding:3px 10px;background:#e0e7ff;color:#1e3a8a;font-weight:700}
+#aztrend .st.ok{background:#dcfce7;color:#166534}
+#aztrend .trt{margin:6px 0 4px;font:800 clamp(22px,2.4vw,30px)/1.15 "Inter Tight",Inter,sans-serif;color:var(--navy)}
+#aztrend .tra{margin:0 0 10px;font-size:15px;color:#334155}
+#aztrend .trm{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:var(--mute);margin-bottom:10px}#aztrend .trm b{color:var(--navy)}#aztrend .trm a{color:#1d4ed8;font-weight:700}
+#aztrend .trc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin:0 0 10px}
+#aztrend .trc div{background:#f5f7ff;border:1px solid var(--line);border-radius:12px;padding:8px 11px;font-size:13px}#aztrend .trc small{display:block;color:var(--mute);font-size:12px}
+#aztrend details{font-size:13px;color:#475569;margin:6px 0}#aztrend summary{cursor:pointer;color:var(--navy);font-weight:600}
+#aztrend .ieri{margin-top:12px;padding:10px 12px;border-radius:12px;background:#f8fafc;border:1px solid var(--line);font-size:14px}
+#aztrend .ieri .pc{font:800 20px "Inter Tight",Inter,sans-serif}#aztrend .pc.hi{color:#15803d}#aztrend .pc.md{color:#b45309}#aztrend .pc.lo{color:#b91c1c}
+#aztrend .ieri p{margin:4px 0 0;font-size:13px;color:var(--mute)}
+#aztrend .hist{display:flex;gap:8px;overflow-x:auto;margin-top:10px;padding-bottom:4px}
+#aztrend .hist div{flex:0 0 auto;min-width:130px;max-width:190px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:7px 10px;font-size:12.5px}
+#aztrend .hist small{display:block;color:var(--mute)}#aztrend .hist b{display:block;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#aztrend .nx{font-size:13px;color:var(--mute);margin:8px 0 0}
 
 /* Versione su dash.mywealthmath.com */
 .tip-day .tip-ap:not(.done){display:none}
@@ -484,9 +506,10 @@ html body header.top{z-index:60!important;background:rgba(255,255,255,.96)!impor
 <section class="band tipband"><div class="tip-day" id="consiglio" aria-live="polite"></div></section>
 <div class="page" data-page="azienda">
 <section class="band">
-  <div class="azhead"><div><p class="eyebrow">WealthMath · 5 reparti, un'azienda</p><h1 class="hello" id="azhello">Ciao, <em>Davide</em></h1><p class="sub" id="azsub"></p></div>
+  <div class="azhead"><div><p class="eyebrow">WealthMath · 5 reparti, un'azienda</p><h1 class="hello" id="azhello">Ciao, <em>Davide</em></h1><p class="sub" id="azsub"></p><p class="tzl" id="tzl"></p></div>
   <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="pill" data-go="programma">📅 Agenda</button><button class="pill dark" data-go="social">🎬 Views in dettaglio</button></div></div>
   <div class="stats" id="azstats"></div>
+  <div class="panel" id="aztrend" hidden></div>
   <div class="ov">
     <div><div class="ovh"><h2>Reparti</h2><small>Ogni reparto ha il suo agente; io coordino e la domenica faccio il punto.</small></div><div class="reps" id="azreps"></div></div>
     <div class="side"><div class="mon" id="azmon"></div><div class="panel" id="azdon"></div><div class="panel" id="azgeo"></div><div class="panel meet" id="azmeet"></div></div>
@@ -914,7 +937,7 @@ function renderAgenda(){azSoon();const P=prog||{},E=(Array.isArray(P.eventi)?P.e
   let html="",mon="";
   for(const e of F){const m=dOf(e.d).toLocaleDateString("it-IT",{month:"long",year:"numeric"});if(m!==mon){html+=`<div class="tm">${esc(m)}</div>`;mon=m}
     const [an,ac]=AREE[e.area]||["Altro","#64748b"],past=e.d<td,done=e.fatto||(past&&e.area==="video"),isT=e.d===td;
-    html+=`<div class="ti${done?" done":""}${isT?" today":""}" style="--ac:${ac}"><div class="dt">${esc(dOf(e.d).toLocaleDateString("it-IT",{day:"numeric",month:"short"}))}<small>${esc(isT?"oggi":dOf(e.d).toLocaleDateString("it-IT",{weekday:"long"}))}${e.ora?" · "+esc(e.ora):""}</small></div><div class="tx"><b>${esc(e.t)}</b><span class="tag">${esc(an)}</span>${e.tu?'<span class="who">· serve da te</span>':""}${done?'<span class="ok">✓ fatto</span>':""}${e.n?`<p>${esc(e.n)}</p>`:""}</div></div>`}
+    html+=`<div class="ti${done?" done":""}${isT?" today":""}" style="--ac:${ac}"><div class="dt">${esc(dOf(e.d).toLocaleDateString("it-IT",{day:"numeric",month:"short"}))}<small>${esc(isT?"oggi":dOf(e.d).toLocaleDateString("it-IT",{weekday:"long"}))}${e.ora?" · "+esc(e.ora)+(nyTag(e.d,e.ora)?` <span class="nyt">(${esc(nyTag(e.d,e.ora))})</span>`:""):""}</small></div><div class="tx"><b>${esc(e.t)}</b><span class="tag">${esc(an)}</span>${e.tu?'<span class="who">· serve da te</span>':""}${done?'<span class="ok">✓ fatto</span>':""}${e.n?`<p>${esc(e.n)}</p>`:""}</div></div>`}
   $("atl").innerHTML=`<div class="tl">${html||'<p class="empty">Niente in questo periodo.</p>'}</div>`;
   const R=Array.isArray(P.ricorrenti)?P.ricorrenti:[];
   $("arec").innerHTML=R.map(r=>`<div class="rc"><span>${esc(r.q)}</span><b>${esc(r.t)}</b>${r.n?`<p>${esc(r.n)}</p>`:""}</div>`).join("");
@@ -979,7 +1002,7 @@ function renderAzienda(){if(!$("azreps"))return;
    amm:{s:inc>0?S("Primo incasso",ok):S("In attesa","#7c3aed"),k:[[eur.format(inc),"entrate"],[nf.format(aok),"affiliazioni ok"],[nf.format(ano),"rifiutate"]],pg:[me,1000,"€ questo mese, su 1.000 € del primo traguardo"]}};
   const ns=nextSun().toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"short"});
   $("azreps").innerHTML=REP.map(r=>{const x=R[r.k],e=r.k==="dati"?null:nextEv(r.ar);
-    const nx=r.k==="dati"?`Riunione di ${ns} alle 20:07: numeri di tutti i reparti e priorità della settimana`:e?`${dOf(e.d).toLocaleDateString("it-IT",{day:"numeric",month:"short"})}${e.ora?" · "+e.ora:""}: ${e.t}`:"Nessuna data in agenda";
+    const nx=r.k==="dati"?`Riunione di ${ns} alle 20:07: numeri di tutti i reparti e priorità della settimana`:e?`${dOf(e.d).toLocaleDateString("it-IT",{day:"numeric",month:"short"})}${e.ora?" · "+e.ora+(nyTag(e.d,e.ora)?" ("+nyTag(e.d,e.ora)+")":""):""}: ${e.t}`:"Nessuna data in agenda";
     const pg=x.pg?`<div><div class="pg"><span style="width:${Math.max(2,Math.min(100,x.pg[0]/x.pg[1]*100)).toFixed(1)}%"></span></div><small class="pgl">${esc(nf.format(x.pg[0]))} ${esc(x.pg[2])}</small></div>`:"";
     return `<article class="rp" style="--c:${r.c};--sc:${x.s[1]}"><div class="rh"><span class="ri" aria-hidden="true">${r.ic}</span><div><b>${esc(r.n)}</b><small>${esc(r.cov)}</small></div><span class="st">${esc(x.s[0])}</span></div><div class="rk">${x.k.map(([v,l])=>`<div><b>${esc(v)}</b><small>${esc(l)}</small></div>`).join("")}</div>${pg}<div class="nx"><b>Prossimo:</b> ${esc(nx)}</div>${r.p?`<button class="go" data-go="${r.p}">Apri il reparto →</button>`:`<span class="go off">Fonti: Buffer, YouTube, TikTok, Instagram, Google Analytics, Kit, Etsy</span>`}</article>`}).join("");
   const now=Date.now(),W24=L.filter(s=>s.ts>=now-26*36e5),M=(W24.length>=2?W24:L.slice(-8)).map(s=>s.tot);if(M[M.length-1]!==cur.tot)M.push(cur.tot);
@@ -990,7 +1013,7 @@ function renderAzienda(){if(!$("azreps"))return;
   const R0=riun&&riun.data?riun:null;
   const BL=briefs.slice();if(R0&&!BL.some(b=>b.tipo==="domenica"&&Math.abs((b.data||0)-R0.data)<12*36e5))BL.push({data:R0.data,tipo:"domenica",sintesi:R0.sintesi,punti:R0.priorita});
   BL.sort((a,b)=>(b.data||0)-(a.data||0));
-  if(BL.length){const TB={giorno:["🌅","Briefing del mattino"],mercoledi:["📍","Punto del mercoledì"],domenica:["🗓️","Riunione della domenica"],social:["📱","Briefing social della sera"]};
+  if(BL.length){const TB={giorno:["🌅","Briefing del mattino"],mercoledi:["📍","Punto del mercoledì"],domenica:["🗓️","Riunione della domenica"],social:["📱","Briefing social della sera"],tendenze:["🇺🇸","Trend USA del giorno"]};
     const one=(b,big)=>{const [ic,lab]=TB[b.tipo]||["📝","Briefing"];const P=Array.isArray(b.punti)?b.punti:[];
       return `<div class="bh"><span>${ic} ${esc(lab)}</span><small>${esc(new Date(b.data).toLocaleString("it-IT",{weekday:"long",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}))}</small></div>${b.titolo?`<b class="bt">${esc(b.titolo)}</b>`:""}${b.sintesi?`<p>${esc(b.sintesi)}</p>`:""}${P.length?`<ul class="bp">${P.map(p=>`<li>${p.reparto?`<b>${esc(p.reparto)}:</b> `:""}${esc(p.testo||"")}</li>`).join("")}</ul>`:""}`};
     const ns2=nextSun().toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"short"});
@@ -998,7 +1021,32 @@ function renderAzienda(){if(!$("azreps"))return;
   else $("azmeet").innerHTML=R0?`<h3>Riunione della domenica <small>${esc(fmtT(R0.data))}</small></h3>${R0.sintesi?`<p>${esc(R0.sintesi)}</p>`:""}${Array.isArray(R0.priorita)&&R0.priorita.length?`<ol>${R0.priorita.map(p=>`<li><b>${esc(p.reparto||"")}:</b> ${esc(p.testo||"")}</li>`).join("")}</ol>`:""}`:`<h3>Riunione della domenica</h3><p>La prima è ${esc(nextSun().toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long"}))} alle 20:07. Raccolgo i numeri di tutti i reparti, decido le priorità della settimana e ti mando un unico riepilogo. Qui comparirà l'ultimo.</p>`;
   if($("amtot")){$("amtot").textContent=eur.format(inc);$("amsub").textContent=`${aok} affiliazioni approvate · ${ano} rifiutate`}
   if($("pk-azienda"))$("pk-azienda").textContent=`${REP.filter(r=>R[r.k].s[1]===ok).length} di 5 in linea`}
-function tick(){const el=$("clock");if(el)el.textContent=new Date().toLocaleString("it-IT",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}
+const NYZ="America/New_York";
+function tzOff(ms,z){const p=new Intl.DateTimeFormat("en-US",{timeZone:z,hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}).formatToParts(new Date(ms)),g=t=>+(p.find(x=>x.type===t)||{}).value;return Date.UTC(g("year"),g("month")-1,g("day"),g("hour")%24,g("minute"))-Math.floor(ms/6e4)*6e4}
+function romeMs(d,ora){const m=/^(\d{1,2})[:.](\d{2})/.exec(String(ora||"")),q=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d||""));if(!m||!q)return null;const g=Date.UTC(+q[1],+q[2]-1,+q[3],+m[1],+m[2]);let t=g-tzOff(g,"Europe/Rome");t=g-tzOff(t,"Europe/Rome");return t}
+function nyTag(d,ora){const t=romeMs(d,ora);if(t==null)return"";const hm=new Date(t).toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit",timeZone:NYZ}),dn=new Date(t).toLocaleDateString("en-CA",{timeZone:NYZ});return dn!==d?`${hm} NY, ${new Date(t).toLocaleDateString("it-IT",{weekday:"short",timeZone:NYZ})}`:`${hm} NY`}
+let trOggi=null,trRecs=[];
+function renderTrend(){const el=$("aztrend");if(!el)return;const R=trRecs.slice().sort((a,b)=>String(b.giorno).localeCompare(String(a.giorno)));
+  const rid=trOggi&&typeof trOggi.rif==="string"?trOggi.rif.split("/").pop():"";const cur=R.find(r=>r._id===rid)||R[0];
+  if(!cur&&!trOggi){el.hidden=true;return}el.hidden=false;const O=cur||{},T=trOggi||{};
+  const fd=s=>{const d=new Date(String(s)+"T12:00:00Z");return isNaN(d)?esc(s||""):d.toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long"})};
+  const n=v=>typeof v==="number"?v.toLocaleString("it-IT"):"–";const pc=v=>typeof v==="number"?`<span class="pc ${v>=70?"hi":v>=40?"md":"lo"}">${Math.round(v)}%</span>`:"";
+  const okUrl=u=>typeof u==="string"&&/^https:\/\/(www\.)?mywealthmath\.com(\/|$)/.test(u);
+  const P=O.pagina,pg=P&&typeof P==="object"?(okUrl(P.url)?`<a href="${esc(P.url)}" target="_blank" rel="noopener">${esc(P.corto||P.url)}</a>`:esc(P.corto||"")):esc(T.pagina||"");
+  const ob=O.obiettivo||{};const C=Array.isArray(O.contenuti)?O.contenuti:[];const mis=O.stato==="misurato"&&O.esito;
+  let h=`<div class="trh"><span class="eb">🇺🇸 Trend USA del giorno · ${fd(O.giorno||T.giorno)}</span><span class="st${mis?" ok":""}">${esc(mis?"misurato":O.stato||"in corso")}</span></div>`;
+  h+=`<h3 class="trt">${esc(O.tema||T.tema||"")}</h3>${(O.angolo||T.angolo)?`<p class="tra">${esc(O.angolo||T.angolo)}</p>`:""}`;
+  h+=`<div class="trm">${pg?`<span>Pagina: ${pg}</span>`:""}${ob.views!=null||ob.quotaUSA!=null||ob.visite!=null?`<span>Obiettivo: <b>${n(ob.views)}</b> views · <b>${ob.quotaUSA!=null?esc(ob.quotaUSA)+"%":"–"}</b> USA · <b>${n(ob.visite)}</b> visite al sito</span>`:""}</div>`;
+  if(C.length)h+=`<div class="trc">${C.slice(0,8).map(c=>`<div><b>${esc(c.piattaforma||"")}</b> ${esc(c.titolo||"")}<small>${esc(c.quando||"")}</small></div>`).join("")}</div>`;
+  if(mis)h+=`<div class="ieri">Risultato: ${pc(O.esito.successoPct)} di successo<p>${n(O.esito.views)} views · USA ${O.esito.quotaUSA!=null?esc(O.esito.quotaUSA)+"%":"–"} · ${n(O.esito.visite)} visite${O.esito.nota?" · "+esc(O.esito.nota):""}</p></div>`;
+  if(O.perche)h+=`<details><summary>Perché questo tema</summary><p>${esc(O.perche)}</p></details>`;
+  const Y=R.find(r=>r!==cur&&String(r.giorno)<String(O.giorno||"9"));
+  if(Y){const E=Y.esito,yo=Y.obiettivo||{};h+=`<div class="ieri">Ieri: <b>${esc(Y.tema||"")}</b> · ${E&&typeof E.successoPct==="number"?pc(E.successoPct)+" di successo":"esito in arrivo"}${E?`<p>${n(E.views)} views (obiettivo ${n(yo.views)}) · USA ${E.quotaUSA!=null?esc(E.quotaUSA)+"%":"–"} (obiettivo ${yo.quotaUSA!=null?esc(yo.quotaUSA)+"%":"–"}) · ${n(E.visite)} visite (obiettivo ${n(yo.visite)})${E.nota?" · "+esc(E.nota):""}</p>`:""}</div>`}
+  else h+=`<div class="ieri">Ieri: nessun trend misurato ancora. Il primo esito arriva il giorno dopo l'uscita, dalle 15:20.</div>`;
+  const H=R.slice(0,7);if(H.length>1)h+=`<div class="hist">${H.map(r=>{const E=r.esito;const d=new Date(String(r.giorno)+"T12:00:00Z");return `<div><small>${esc(isNaN(d)?r.giorno:d.toLocaleDateString("it-IT",{day:"numeric",month:"short"}))}</small><b title="${esc(r.tema||"")}">${esc(r.tema||"")}</b>${E&&typeof E.successoPct==="number"?pc(E.successoPct):"<small>in corso</small>"}</div>`}).join("")}</div>`;
+  if(Array.isArray(T.prossimi)&&T.prossimi.length)h+=`<p class="nx">Prossimi temi: ${T.prossimi.slice(0,4).map(esc).join(" · ")}</p>`;
+  el.innerHTML=h}
+function tick(){const n=new Date(),it=n.toLocaleString("it-IT",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Rome"}),hm=z=>n.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit",timeZone:z}),nyd=n.toLocaleDateString("it-IT",{weekday:"short",timeZone:NYZ}),itd=n.toLocaleDateString("it-IT",{weekday:"short",timeZone:"Europe/Rome"}),ny=hm(NYZ)+(nyd!==itd?" ("+nyd+")":"");const el=$("clock");if(el)el.innerHTML=`🇮🇹 ${esc(it)} · <span class="ny">🇺🇸 New York ${esc(ny)}</span>`;const t=$("tzl");if(t)t.innerHTML=`🇮🇹 Italia <b>${esc(hm("Europe/Rome"))}</b> · <span class="ny">🇺🇸 New York <b>${esc(ny)}</b></span> <small>(ora della costa est USA, 6 ore indietro)</small>`}
 tick();setInterval(tick,30000);setInterval(azSoon,60000);
 document.querySelector("main").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b&&b.dataset.go){if(b.dataset.go==="social")view="all";showPage(b.dataset.go,true);if(b.dataset.go==="social")renderTop()}});
 const pageOf=h=>({"#affiliazioni":"affiliazioni","#amministrazione":"affiliazioni","#vendite":"vendite","#negozio":"vendite","#sito":"sito","#agenda":"programma","#social":"social","#video":"social","#youtube":"social","#tiktok":"social","#instagram":"social"})[h]||"azienda";
@@ -1078,6 +1126,7 @@ const ERR={needs_reauth:"Ricollega Buffer in claude.ai → Impostazioni → Conn
       $("contawhen").innerHTML=`Dal foglio <a href="https://claude.ai/artifact/1GBK3Z9k26ZHho3kZiWhyE" target="_blank" rel="noopener">Contabilità WealthMath</a>, anno ${esc(v.anno||"")}${v.checkedAt?", aggiornato "+fmtH(v.checkedAt):""}.`},()=>{});
     db.collection("briefing").onSnapshot(q=>{briefs=q.docs.map(d=>d.data()).filter(v=>v&&typeof v==="object"&&typeof v.data==="number").sort((a,b)=>b.data-a.data).slice(0,40);azSoon()},()=>{});
     db.doc("riunione/ultima").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object"){riun=v;azSoon()}}},()=>{});
+    db.collection("tendenze").onSnapshot(q=>{trOggi=null;trRecs=[];for(const d of q.docs){const v=d.data();if(!v||typeof v!=="object")continue;if(d.id==="oggi")trOggi=v;else if(/^\d{4}-\d{2}-\d{2}$/.test(d.id))trRecs.push(Object.assign({},v,{_id:d.id}))}try{renderTrend()}catch(e){console.warn(e)}},()=>{});
     db.doc("pubblico/paesi").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object")renderGeo(v)}},()=>{});
     db.doc("obiettivi/stato").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object"){goal=v;refresh()}}},()=>{});
     tipDb=db;renderTip();
