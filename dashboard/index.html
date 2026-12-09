@@ -457,6 +457,20 @@ html body header.top{z-index:60!important;background:rgba(255,255,255,.96)!impor
 @media(min-width:1200px){.band{max-width:none!important;padding-left:16px!important;padding-right:28px!important}.tipband .tip-day{max-width:none!important}.band.tipband{padding-top:18px!important;padding-bottom:0!important}}
 @media(min-width:1500px){.reps{grid-template-columns:repeat(3,minmax(0,1fr))}.ov{grid-template-columns:minmax(0,2.3fr) minmax(360px,1fr)}}
 @media(min-width:2100px){.ov{grid-template-columns:minmax(0,2fr) minmax(0,1.2fr)}.side{grid-template-columns:1fr 1fr;align-items:start}.side #azmeet{grid-column:1/-1}}
+/* Pubblico per Paese (9/12) */
+.geo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:12px}
+.geoc{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:16px 18px}
+.geoc h4{margin:0 0 2px;font:800 16px "Inter Tight",Inter,sans-serif;color:var(--navy)}
+.geoc .per{font-size:12px;color:var(--mute);margin:0 0 10px}
+.geoc .usa{display:flex;align-items:baseline;gap:8px;margin-bottom:10px}.geoc .usa b{font:800 30px "Inter Tight",Inter,sans-serif;color:#1d4ed8}.geoc .usa span{font-size:12.5px;color:var(--mute)}
+.geoc .usa.low b{color:#c2410c}
+.gbar{display:grid;grid-template-columns:96px 1fr 46px;align-items:center;gap:8px;font-size:13px;margin:5px 0}
+.gbar i{display:block;height:8px;border-radius:6px;background:#c7cde6}.gbar.us i{background:#1d4ed8}.gbar.us{font-weight:700;color:#1d4ed8}
+.gbar em{font-style:normal;text-align:right;color:var(--mute)}.gbar.us em{color:#1d4ed8}
+.geoc .gn{font-size:12.5px;color:var(--mute);margin:8px 0 0}
+.geopost{margin-top:14px;font-size:13px;color:var(--mute)}.geopost b{color:var(--navy)}
+#azgeo .gl{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}#azgeo .gl:last-of-type{border:0}
+#azgeo .gl b{color:#1d4ed8}#azgeo .gl b.low{color:#c2410c}#azgeo p{font-size:12.5px;color:var(--mute);margin:8px 0 0}
 
 /* Versione su dash.mywealthmath.com */
 .tip-day .tip-ap:not(.done){display:none}
@@ -475,7 +489,7 @@ html body header.top{z-index:60!important;background:rgba(255,255,255,.96)!impor
   <div class="stats" id="azstats"></div>
   <div class="ov">
     <div><div class="ovh"><h2>Reparti</h2><small>Ogni reparto ha il suo agente; io coordino e la domenica faccio il punto.</small></div><div class="reps" id="azreps"></div></div>
-    <div class="side"><div class="mon" id="azmon"></div><div class="panel" id="azdon"></div><div class="panel meet" id="azmeet"></div></div>
+    <div class="side"><div class="mon" id="azmon"></div><div class="panel" id="azdon"></div><div class="panel" id="azgeo"></div><div class="panel meet" id="azmeet"></div></div>
   </div>
 </section>
 </div>
@@ -497,6 +511,11 @@ html body header.top{z-index:60!important;background:rgba(255,255,255,.96)!impor
   <p class="eyebrow">Traguardi</p><h2>YouTube Partner: quanto manca</h2>
   <div class="goals" id="goals"></div>
   <p class="when" id="gwhen"></p>
+</section>
+<section class="band" style="padding-top:0" id="paesi">
+  <p class="eyebrow">Pubblico</p><h2>Da quali Paesi guardano (USA in blu)</h2>
+  <div class="geo" id="geo"></div>
+  <p class="when" id="geowhen"></p>
 </section>
 <section class="band" style="padding-top:0">
   <p class="eyebrow">Contenuti</p><h2>Per video: views, like e commenti</h2>
@@ -1040,6 +1059,13 @@ function recompute(){if(!lastBuf)return;const L=list().filter(x=>x.src==="piatta
     if(open||st==="available"){b.hidden=false;b.textContent=open?"Apri l'app":"Installa come app";b.onclick=()=>desk.install[open?"open":"request"]().then(offer,()=>{})}else b.hidden=true};
   try{offer(await desk.install.state())}catch(e){}
 })();
+function renderGeo(v){const P=Array.isArray(v.piattaforme)?v.piattaforme:[];const pc=x=>x==null?"n.d.":(x<1?"<1%":String(x).replace(".",",")+"%");const isUS=n=>/stati uniti|usa|united states/i.test(n||"");
+  const g=$("geo");if(g){g.innerHTML=P.map(p=>{const ps=Array.isArray(p.paesi)?p.paesi:[];const mx=Math.max(1,...ps.map(x=>Number(x.p)||0));const low=p.usa!=null&&p.usa<10;
+    let rows=ps.map(x=>`<div class="gbar${isUS(x.n)?" us":""}"><span>${esc(x.n)}</span><i style="width:${Math.max(3,(Number(x.p)||0)/mx*100)}%"></i><em>${pc(x.p)}</em></div>`).join("");
+    if(p.usa!=null&&!ps.some(x=>isUS(x.n)))rows+=`<div class="gbar us"><span>Stati Uniti</span><i style="width:3%"></i><em>${pc(p.usa)}</em></div>`;
+    return `<div class="geoc"><h4>${esc(p.nome||"")}</h4><p class="per">${esc(p.periodo||"")}</p><div class="usa${low?" low":""}"><b>${pc(p.usa)}</b><span>dagli USA${p.usaNota?" ("+esc(p.usaNota)+")":""}</span></div>${rows}${p.nota?`<p class="gn">${esc(p.nota)}</p>`:""}</div>`}).join("")+(Array.isArray(v.post)&&v.post.length?`<div class="geoc"><h4>Ultimi post</h4><p class="per">USA per singolo contenuto</p>${v.post.map(x=>`<div class="gbar us" style="grid-template-columns:1fr 50px"><span style="color:var(--ink,#222);font-weight:500">${esc(x.nome)}</span><em>${pc(x.usa)}</em></div>`).join("")}</div>`:"");
+    $("geowhen").textContent=v.checkedAt?"Letto da TikTok Studio, YouTube Studio e Instagram "+fmtH(v.checkedAt)+". Il nostro pubblico obiettivo sono gli USA: la cifra in blu è quella da guardare.":""}
+  const a=$("azgeo");if(a){a.innerHTML=`<h3>Pubblico dagli USA</h3>`+P.map(p=>`<div class="gl"><span>${esc(p.nome||"")}</span><b class="${p.usa!=null&&p.usa<10?"low":""}">${pc(p.usa)}</b></div>`).join("")+`<p>${(()=>{const t=P.find(p=>p.k==="tt");const top=t&&t.paesi&&t.paesi[0];return top&&!isUS(top.n)?`Su TikTok il primo Paese è ${esc(top.n)} (${pc(top.p)}).`:""})()} <a href="#video" data-go="social">Dettaglio per Paese →</a></p>`}}
 const ERR={needs_reauth:"Ricollega Buffer in claude.ai → Impostazioni → Connettori",server_not_connected:"Aggiungi Buffer in claude.ai → Impostazioni → Connettori",approval_required:"Consenti l'accesso a Buffer per vedere i dati live",not_in_manifest:"Accesso a Buffer non consentito per questa pagina"};
 (async()=>{
   const [mcp,db]=await Promise.all([window.claude?claude.use("mcp"):null,window.claude?claude.use("db"):null]);window.__mcp=!!mcp;renderQueue();
@@ -1052,6 +1078,7 @@ const ERR={needs_reauth:"Ricollega Buffer in claude.ai → Impostazioni → Conn
       $("contawhen").innerHTML=`Dal foglio <a href="https://claude.ai/artifact/1GBK3Z9k26ZHho3kZiWhyE" target="_blank" rel="noopener">Contabilità WealthMath</a>, anno ${esc(v.anno||"")}${v.checkedAt?", aggiornato "+fmtH(v.checkedAt):""}.`},()=>{});
     db.collection("briefing").onSnapshot(q=>{briefs=q.docs.map(d=>d.data()).filter(v=>v&&typeof v==="object"&&typeof v.data==="number").sort((a,b)=>b.data-a.data).slice(0,40);azSoon()},()=>{});
     db.doc("riunione/ultima").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object"){riun=v;azSoon()}}},()=>{});
+    db.doc("pubblico/paesi").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object")renderGeo(v)}},()=>{});
     db.doc("obiettivi/stato").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object"){goal=v;refresh()}}},()=>{});
     tipDb=db;renderTip();
     db.doc("consiglio/oggi").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object"&&(!tipDay||!tipDay.data||(v.data||0)>=tipDay.data)){tipDay=v;renderTip()}}},()=>{});
