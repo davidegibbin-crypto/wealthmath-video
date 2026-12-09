@@ -493,6 +493,12 @@ html body header.top{z-index:60!important;background:rgba(255,255,255,.96)!impor
 #aztrend .hist div{flex:0 0 auto;min-width:130px;max-width:190px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:7px 10px;font-size:12.5px}
 #aztrend .hist small{display:block;color:var(--mute)}#aztrend .hist b{display:block;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #aztrend .nx{font-size:13px;color:var(--mute);margin:8px 0 0}
+/* Da views a sito (10/12) */
+#azfun .fbig{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:4px 0 2px}#azfun .fbig b{font:800 30px "Inter Tight",Inter,sans-serif;color:var(--navy)}#azfun .fbig span{font-size:13px;color:var(--mute)}
+#azfun .fsec{margin:12px 0 4px;font-size:13.5px;color:#334155}#azfun .fsec b.lo{color:#b91c1c}#azfun .fsec b.ok{color:#15803d}
+#azfun .fbar{height:8px;border-radius:6px;background:#eef1f8;position:relative;overflow:hidden}#azfun .fbar i{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:#c2410c}#azfun .fbar i.ok{background:#15803d}#azfun .fbar em{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--navy)}
+#azfun .fc{display:grid;grid-template-columns:1fr 62px 52px;gap:6px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}#azfun .fc:last-of-type{border:0}#azfun .fc span{text-align:right;color:var(--mute)}#azfun .fc.h{font-size:11.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+#azfun p{font-size:12.5px;color:var(--mute);margin:8px 0 0}
 
 /* Versione su dash.mywealthmath.com */
 .tip-day .tip-ap:not(.done){display:none}
@@ -512,7 +518,7 @@ html body header.top{z-index:60!important;background:rgba(255,255,255,.96)!impor
   <div class="panel" id="aztrend" hidden></div>
   <div class="ov">
     <div><div class="ovh"><h2>Reparti</h2><small>Ogni reparto ha il suo agente; io coordino e la domenica faccio il punto.</small></div><div class="reps" id="azreps"></div></div>
-    <div class="side"><div class="mon" id="azmon"></div><div class="panel" id="azdon"></div><div class="panel" id="azgeo"></div><div class="panel meet" id="azmeet"></div></div>
+    <div class="side"><div class="mon" id="azmon"></div><div class="panel" id="azdon"></div><div class="panel" id="azfun" hidden></div><div class="panel" id="azgeo"></div><div class="panel meet" id="azmeet"></div></div>
   </div>
 </section>
 </div>
@@ -1046,6 +1052,16 @@ function renderTrend(){const el=$("aztrend");if(!el)return;const R=trRecs.slice(
   const H=R.slice(0,7);if(H.length>1)h+=`<div class="hist">${H.map(r=>{const E=r.esito;const d=new Date(String(r.giorno)+"T12:00:00Z");return `<div><small>${esc(isNaN(d)?r.giorno:d.toLocaleDateString("it-IT",{day:"numeric",month:"short"}))}</small><b title="${esc(r.tema||"")}">${esc(r.tema||"")}</b>${E&&typeof E.successoPct==="number"?pc(E.successoPct):"<small>in corso</small>"}</div>`}).join("")}</div>`;
   if(Array.isArray(T.prossimi)&&T.prossimi.length)h+=`<p class="nx">Prossimi temi: ${T.prossimi.slice(0,4).map(esc).join(" · ")}</p>`;
   el.innerHTML=h}
+function renderFunnel(v){const el=$("azfun");if(!el||!v||typeof v!=="object")return;el.hidden=false;const it=(x,d)=>typeof x==="number"?x.toLocaleString("it-IT",{maximumFractionDigits:d==null?0:d,useGrouping:"always"}):"–";
+  const V=v.video||{},ob=typeof v.obiettivoSec==="number"?v.obiettivoSec:10,conv=typeof v.views==="number"&&v.views>0&&typeof V.sessioni==="number"?V.sessioni/v.views*100:null;
+  const sec=typeof V.mediaSec==="number"?V.mediaSec:null,mx=Math.max(ob*2,sec||0),C=Array.isArray(v.campagne)?v.campagne:[];
+  let h=`<h3>Da views a sito <small>${esc(v.periodo||"")}</small></h3><div class="fbig"><b>${conv==null?"–":(conv<0.1&&conv>0?"<0,1":it(conv,2))+"%"}</b><span>delle views diventa una visita al sito: ${it(V.sessioni)} visite dai link di video e social su ${it(v.views)} views</span></div>`;
+  h+=`<div class="fsec">Permanenza media di chi arriva dai link: <b class="${sec!=null&&sec>ob?"ok":"lo"}">${sec==null?"–":it(sec,1)+" s"}</b> · obiettivo oltre ${it(ob)} s${typeof v.mediaSitoSec==="number"?` · media di tutto il sito ${it(v.mediaSitoSec,1)} s`:""}</div>`;
+  if(sec!=null)h+=`<div class="fbar"><i class="${sec>ob?"ok":""}" style="width:${Math.min(100,sec/mx*100)}%"></i><em style="left:${ob/mx*100}%"></em></div>`;
+  if(C.length)h+=`<div class="fc h"><b>Link (UTM)</b><span>visite</span><span>tempo</span></div>${C.slice(0,8).map(c=>`<div class="fc"><b>${esc(c.c||"")}${c.tipo?` <small style="color:var(--mute);font-weight:400">${esc(c.tipo)}</small>`:""}</b><span>${it(c.s)}</span><span>${typeof c.sec==="number"?it(c.sec,1)+" s":"–"}</span></div>`).join("")}`;
+  if(v.nota)h+=`<p>${esc(v.nota)}</p>`;
+  if(v.checkedAt)h+=`<p>Google Analytics, letto ${esc(fmtT(v.checkedAt))}</p>`;
+  el.innerHTML=h}
 function tick(){const n=new Date(),it=n.toLocaleString("it-IT",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Rome"}),hm=z=>n.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit",timeZone:z}),nyd=n.toLocaleDateString("it-IT",{weekday:"short",timeZone:NYZ}),itd=n.toLocaleDateString("it-IT",{weekday:"short",timeZone:"Europe/Rome"}),ny=hm(NYZ)+(nyd!==itd?" ("+nyd+")":"");const el=$("clock");if(el)el.innerHTML=`🇮🇹 ${esc(it)} · <span class="ny">🇺🇸 New York ${esc(ny)}</span>`;const t=$("tzl");if(t)t.innerHTML=`🇮🇹 Italia <b>${esc(hm("Europe/Rome"))}</b> · <span class="ny">🇺🇸 New York <b>${esc(ny)}</b></span> <small>(ora della costa est USA, 6 ore indietro)</small>`}
 tick();setInterval(tick,30000);setInterval(azSoon,60000);
 document.querySelector("main").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b&&b.dataset.go){if(b.dataset.go==="social")view="all";showPage(b.dataset.go,true);if(b.dataset.go==="social")renderTop()}});
@@ -1127,6 +1143,7 @@ const ERR={needs_reauth:"Ricollega Buffer in claude.ai → Impostazioni → Conn
     db.collection("briefing").onSnapshot(q=>{briefs=q.docs.map(d=>d.data()).filter(v=>v&&typeof v==="object"&&typeof v.data==="number").sort((a,b)=>b.data-a.data).slice(0,40);azSoon()},()=>{});
     db.doc("riunione/ultima").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object"){riun=v;azSoon()}}},()=>{});
     db.collection("tendenze").onSnapshot(q=>{trOggi=null;trRecs=[];for(const d of q.docs){const v=d.data();if(!v||typeof v!=="object")continue;if(d.id==="oggi")trOggi=v;else if(/^\d{4}-\d{2}-\d{2}$/.test(d.id))trRecs.push(Object.assign({},v,{_id:d.id}))}try{renderTrend()}catch(e){console.warn(e)}},()=>{});
+    db.doc("dati/funnel").onSnapshot(d=>{if(d.exists){try{renderFunnel(d.data())}catch(e){console.warn(e)}}},()=>{});
     db.doc("pubblico/paesi").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object")renderGeo(v)}},()=>{});
     db.doc("obiettivi/stato").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object"){goal=v;refresh()}}},()=>{});
     tipDb=db;renderTip();
