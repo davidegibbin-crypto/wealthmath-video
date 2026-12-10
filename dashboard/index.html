@@ -499,6 +499,7 @@ html body header.top{z-index:60!important;background:rgba(255,255,255,.96)!impor
 #azfun .fbar{height:8px;border-radius:6px;background:#eef1f8;position:relative;overflow:hidden}#azfun .fbar i{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:#c2410c}#azfun .fbar i.ok{background:#15803d}#azfun .fbar em{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--navy)}
 #azfun .fc{display:grid;grid-template-columns:1fr 62px 52px;gap:6px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}#azfun .fc:last-of-type{border:0}#azfun .fc span{text-align:right;color:var(--mute)}#azfun .fc.h{font-size:11.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
 #azfun p{font-size:12.5px;color:var(--mute);margin:8px 0 0}
+#azsfida{border:2px solid #1d4ed8}#azsfida h3{margin:0 0 2px}#azsfida .sd{font-size:12.5px;color:var(--mute);margin:0 0 8px}#azsfida .so{margin:10px 0 2px;font-size:13.5px;color:#334155;display:flex;justify-content:space-between;gap:8px}#azsfida .so b{color:var(--navy)}#azsfida .so b.ok{color:#15803d}#azsfida .sb{height:8px;border-radius:6px;background:#eef1f8;overflow:hidden}#azsfida .sb i{display:block;height:100%;border-radius:6px;background:#c2410c}#azsfida .sb i.ok{background:#15803d}#azsfida .sn{font-size:11.5px;color:var(--mute);margin-top:2px}
 
 /* Versione su dash.mywealthmath.com */
 .tip-day .tip-ap:not(.done){display:none}
@@ -518,7 +519,7 @@ html body header.top{z-index:60!important;background:rgba(255,255,255,.96)!impor
   <div class="panel" id="aztrend" hidden></div>
   <div class="ov">
     <div><div class="ovh"><h2>Reparti</h2><small>Ogni reparto ha il suo agente; io coordino e la domenica faccio il punto.</small></div><div class="reps" id="azreps"></div></div>
-    <div class="side"><div class="mon" id="azmon"></div><div class="panel" id="azdon"></div><div class="panel" id="azfun" hidden></div><div class="panel" id="azgeo"></div><div class="panel meet" id="azmeet"></div></div>
+    <div class="side"><div class="panel" id="azsfida" hidden></div><div class="mon" id="azmon"></div><div class="panel" id="azdon"></div><div class="panel" id="azfun" hidden></div><div class="panel" id="azgeo"></div><div class="panel meet" id="azmeet"></div></div>
   </div>
 </section>
 </div>
@@ -1064,6 +1065,7 @@ function renderTrend(){const el=$("aztrend");if(!el)return;const R=trRecs.slice(
   const H=R.slice(0,7);if(H.length>1)h+=`<div class="hist">${H.map(r=>{const E=r.esito;const d=new Date(String(r.giorno)+"T12:00:00Z");return `<div><small>${esc(isNaN(d)?r.giorno:d.toLocaleDateString("it-IT",{day:"numeric",month:"short"}))}</small><b title="${esc(r.tema||"")}">${esc(r.tema||"")}</b>${E&&typeof E.successoPct==="number"?pc(E.successoPct):"<small>in corso</small>"}</div>`}).join("")}</div>`;
   if(Array.isArray(T.prossimi)&&T.prossimi.length)h+=`<p class="nx">Prossimi temi: ${T.prossimi.slice(0,4).map(esc).join(" · ")}</p>`;
   el.innerHTML=h}
+function renderSfida(v){const el=$("azsfida");if(!el||!v||!Array.isArray(v.obiettivi))return;el.hidden=false;const e=x=>String(x==null?"":x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));const n=x=>typeof x==="number"?x.toLocaleString("it-IT",{maximumFractionDigits:1,useGrouping:"always"}):"–";const fin=v.scadenza?new Date(v.scadenza).toLocaleString("it-IT",{weekday:"long",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Rome"}):"";const ag=v.checkedAt?new Date(v.checkedAt).toLocaleString("it-IT",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Rome"}):"";let ok=0;const rows=v.obiettivi.map(o=>{const t=+o.target||0,a=typeof o.attuale==="number"?o.attuale:null,b=+o.base||0;const pc=a==null||t<=b?(a!=null&&a>=t?100:0):Math.max(0,Math.min(100,(a-b)/(t-b)*100));const done=a!=null&&a>=t;if(done)ok++;return `<div class="so"><span>${e(o.nome)}</span><b class="${done?"ok":""}">${n(a)} / ${n(t)}${o.unita?" "+e(o.unita):""}</b></div><div class="sb"><i class="${done?"ok":""}" style="width:${pc.toFixed(0)}%"></i></div><div class="sn">Partenza ${n(b)}${o.nota?" · "+e(o.nota):""}</div>`}).join("");el.innerHTML=`<h3>${e(v.titolo||"Sfida della settimana")}</h3><p class="sd">${ok} su ${v.obiettivi.length} raggiunti${fin?" · verifica "+e(fin):""}${ag?" · aggiornato "+e(ag):""}</p>${rows}`}
 function renderFunnel(v){const el=$("azfun");if(!el||!v||typeof v!=="object")return;el.hidden=false;const it=(x,d)=>typeof x==="number"?x.toLocaleString("it-IT",{maximumFractionDigits:d==null?0:d,useGrouping:"always"}):"–";
   const V=v.video||{},ob=typeof v.obiettivoSec==="number"?v.obiettivoSec:10,conv=typeof v.views==="number"&&v.views>0&&typeof V.sessioni==="number"?V.sessioni/v.views*100:null;
   const sec=typeof V.mediaSec==="number"?V.mediaSec:null,mx=Math.max(ob*2,sec||0),C=Array.isArray(v.campagne)?v.campagne:[];
@@ -1155,6 +1157,7 @@ const ERR={needs_reauth:"Ricollega Buffer in claude.ai → Impostazioni → Conn
     db.collection("briefing").onSnapshot(q=>{briefs=q.docs.map(d=>d.data()).filter(v=>v&&typeof v==="object"&&typeof v.data==="number").sort((a,b)=>b.data-a.data).slice(0,40);azSoon()},()=>{});
     db.doc("riunione/ultima").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object"){riun=v;azSoon()}}},()=>{});
     db.collection("tendenze").onSnapshot(q=>{trOggi=null;trRecs=[];for(const d of q.docs){const v=d.data();if(!v||typeof v!=="object")continue;if(d.id==="oggi")trOggi=v;else if(/^\d{4}-\d{2}-\d{2}$/.test(d.id))trRecs.push(Object.assign({},v,{_id:d.id}))}try{renderTrend()}catch(e){console.warn(e)}},()=>{});
+    db.doc("sfida/domenica").onSnapshot(d=>{if(d.exists){try{renderSfida(d.data())}catch(e){console.warn(e)}}},()=>{});
     db.doc("dati/funnel").onSnapshot(d=>{if(d.exists){try{renderFunnel(d.data())}catch(e){console.warn(e)}}},()=>{});
     db.doc("pubblico/paesi").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object")renderGeo(v)}},()=>{});
     db.doc("obiettivi/stato").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object"){goal=v;refresh()}}},()=>{});
