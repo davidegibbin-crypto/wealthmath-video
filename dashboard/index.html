@@ -939,7 +939,7 @@ function renderAgenda(){azSoon();const P=prog||{},E=(Array.isArray(P.eventi)?P.e
   $("anext").textContent=nx?dOf(nx.d).toLocaleDateString("it-IT",{weekday:"short",day:"numeric",month:"short"}):"–";$("anextt").textContent=nx?nx.t:"";
   $("pk-programma").textContent=nx?`${dOf(nx.d).toLocaleDateString("it-IT",{day:"numeric",month:"short"})}: ${nx.t}`:"prossimi passi";
   $("afilt").innerHTML=[["all","Tutto","#16a34a"],...Object.entries(AREE).map(([k,[n,c]])=>[k,n,c])].map(([k,n,c])=>`<button class="lg" data-a="${k}" aria-pressed="${aFilt===k}" style="--c:${c}"><span class="sw"></span>${n}</button>`).join("");
-  const F=E.filter(e=>aFilt==="all"||e.area===aFilt).filter(e=>e.d>=addDays(td,-7));
+  const F=E.filter(e=>aFilt==="all"||e.area===aFilt).filter(e=>e.d>=td);
   let html="",mon="";
   for(const e of F){const m=dOf(e.d).toLocaleDateString("it-IT",{month:"long",year:"numeric"});if(m!==mon){html+=`<div class="tm">${esc(m)}</div>`;mon=m}
     const [an,ac]=AREE[e.area]||["Altro","#64748b"],past=e.d<td,done=e.fatto||(past&&e.area==="video"),isT=e.d===td;
