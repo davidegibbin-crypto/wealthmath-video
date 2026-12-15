@@ -234,5 +234,65 @@
   "cover_offset_ms": 300,
   "at": "2026-12-24T12:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-it23-regola-50-30-20",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it23-regola-50-30-20.mp4",
+  "caption": "Regola 50/30/20 su 1.800 € netti: 900 € per le necessità, 540 € per i desideri, 360 € da risparmiare subito. In un anno 4.320 €. Il tuo 👇\n\n🔗 Link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#budget #stipendio #risparmio #finanzapersonale",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it24-50-euro-al-mese",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it24-50-euro-al-mese.mp4",
+  "caption": "Solo 50 € al mese: al 6% diventano 8.194 € in 10 anni e quasi 100.000 € in 40, con 24.000 € versati. Prova da 50 € 👇\n\n🔗 Link in bio (mywealthmath.com/it/pac)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#pac #investire #iniziare #finanzapersonale",
+  "cover_offset_ms": 300,
+  "at": "2026-12-25T12:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it22-auto-a-rate",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it22-auto-a-rate.mp4",
+  "caption": "Auto a rate: 20.000 € al 7% in 5 anni sono 60 rate da 396 €, cioè 3.761 € solo di interessi (più spese). Il tuo prestito 👇\n\n🔗 Link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#auto #finanziamento #prestito #finanzapersonale",
+  "cover_offset_ms": 300,
+  "at": "2026-12-25T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it25-carta-revolving",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it25-carta-revolving.mp4",
+  "caption": "Carta revolving al 18%: 3.000 € con rata da 100 € li ripaghi in 41 mesi e 1.015 € di interessi. Con 200 € bastano 18 mesi e 424 €. Il tuo debito 👇\n\n🔗 Link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#cartadicredito #debiti #revolving #finanzapersonale",
+  "cover_offset_ms": 300,
+  "at": "2026-12-26T12:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it26-tasse-26-o-12-5",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it26-tasse-26-o-12-5.mp4",
+  "caption": "Tasse sugli investimenti: su 10.000 € di guadagno paghi 2.600 € con ETF e azioni (26%), 1.250 € con i titoli di Stato (12,5%). Il tuo netto 👇\n\n🔗 Link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#tasse #etf #btp #investire",
+  "cover_offset_ms": 300,
+  "at": "2026-12-26T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it27-sfida-52-settimane",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it27-sfida-52-settimane.mp4",
+  "caption": "Sfida 52 settimane per il 2027: 1 € la prima settimana, 2 € la seconda... 52 € l'ultima. A fine anno 1.378 €. E poi? 👇\n\n🔗 Link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#sfida52settimane #risparmio #obiettivi2027 #finanzapersonale",
+  "cover_offset_ms": 300,
+  "at": "2026-12-27T12:30:00+01:00",
+  "status": "queued"
  }
 ]
