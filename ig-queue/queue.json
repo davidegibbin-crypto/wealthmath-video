@@ -174,5 +174,65 @@
   "at": "2026-12-17T01:30:00+01:00",
   "status": "queued",
   "source": "daily Short 15/12 (thread Puntare tutto sul canale YouTube)"
+ },
+ {
+  "id": "ig-it-it16-tredicesima-investita",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it16-tredicesima-investita.mp4",
+  "caption": "Tredicesima: spesa o investita? 1.500 € ogni dicembre al 6% diventano 118.587 € in 30 anni, e di tasca tua ne metti 45.000. La tua 👇\n\n🔗 Link in bio (mywealthmath.com/it/pac)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#tredicesima #pac #risparmio #finanzapersonale",
+  "cover_offset_ms": 300,
+  "at": "2026-12-20T12:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it18-caffe-al-bar",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it18-caffe-al-bar.mp4",
+  "caption": "Caffè al bar: 1,20 € al giorno sono 438 € l'anno. Investiti al 6% diventano 34.627 € in 30 anni. La tua piccola spesa 👇\n\n🔗 Link in bio (mywealthmath.com/it/pac)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#risparmio #abitudini #investire #finanzapersonale",
+  "cover_offset_ms": 300,
+  "at": "2026-12-21T12:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it19-inflazione-2-per-cento",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it19-inflazione-2-per-cento.mp4",
+  "caption": "Inflazione al 2% (obiettivo BCE): 100.000 € fermi sul conto tra 20 anni comprano come 67.297 € di oggi. I tuoi risparmi 👇\n\n🔗 Link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#inflazione #bce #risparmio #finanzapersonale",
+  "cover_offset_ms": 300,
+  "at": "2026-12-22T12:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it17-regola-del-72",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it17-regola-del-72.mp4",
+  "caption": "Regola del 72: dividi 72 per il rendimento e sai in quanti anni raddoppi. Al 2% 36 anni, al 6% 12, all'8% 9. I tuoi soldi 👇\n\n🔗 Link in bio (mywealthmath.com/it/pac)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#interessecomposto #investire #pac #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-23T12:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it20-mutuo-20-25-30-anni",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it20-mutuo-20-25-30-anni.mp4",
+  "caption": "Mutuo 20 o 30 anni? Su 200.000 € al 3% fisso la rata scende da 1.109 € a 843 €, ma paghi 37.348 € di interessi in più. Il tuo mutuo 👇\n\n🔗 Link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#mutuo #casa #tassi #finanzapersonale",
+  "cover_offset_ms": 300,
+  "at": "2026-12-23T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it21-fondo-emergenza",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it21-fondo-emergenza.mp4",
+  "caption": "Fondo emergenza: da 3 a 6 mesi di spese. Con 1.500 € al mese servono da 4.500 a 9.000 €. Con 150 € al mese ci arrivi in 30 mesi. Il tuo 👇\n\n🔗 Link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#fondoemergenza #risparmio #soldi #finanzapersonale",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T12:30:00+01:00",
+  "status": "queued"
  }
 ]
