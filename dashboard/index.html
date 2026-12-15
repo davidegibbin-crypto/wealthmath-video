@@ -1069,8 +1069,8 @@ function renderAzienda(){if(!$("azreps"))return;
   $("azsub").textContent=`Ecco come vanno i 5 reparti di WealthMath oggi, ${new Date().toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long"})}.`;
   const vs=L.slice(-14).map(s=>s.tot);if(vs[vs.length-1]!==cur.tot)vs.push(cur.tot);
   const bar=(x,m)=>`<span class="mpg"><span style="width:${Math.max(3,Math.min(100,x/m*100)).toFixed(1)}%"></span></span>`;
-  const a2=[...L].reverse().find(s=>s.ts<=cur.ts-2*36e5),d2=a2?cur.tot-a2.tot:null,old2=Date.now()-cur.ts>45*6e4;
-  const l2=d2===null?"":`<br>${d2>0?`<b>+${nf.format(d2)}</b> nelle ultime 2 ore`:"Nessuna nuova nelle ultime 2 ore"}${old2?` <span class=\"st2\">(dati delle ${esc(fmtH(cur.ts))}: Buffer e le piattaforme aggiornano con qualche ora di ritardo)</span>`:""}`;
+  const lc=Math.max(cur.ts,(chk&&chk.ok!==false&&Number(chk.checkedAt))||0),a2=[...L].reverse().find(s=>s.ts<=lc-2*36e5),d2=a2?cur.tot-a2.tot:null,same=lc-cur.ts>10*6e4;
+  const l2=d2===null?"":`<br>${d2>0?`<b>+${nf.format(d2)}</b> nelle ultime 2 ore`:"Nessuna nuova nelle ultime 2 ore"} <span class=\"st2\">(${same?`controllato alle ${esc(fmtH(lc))}, numeri uguali a quelli delle ${esc(fmtH(cur.ts))}`:`numeri delle ${esc(fmtH(cur.ts))}`})</span>`;
   const ST=[["👁️","Views totali",nf.format(cur.tot),(d24>0?`<b>+${nf.format(d24)}</b> rispetto a ieri`:"Uguale a ieri")+l2,spark(vs,"#16a34a"),"#16a34a"],
    ["🌐",MKT==="it"?"Visite al sito italiano":MKT==="us"?"Visite al sito (USA)":"Visite al sito",nf.format(vtot),MKT==="it"?"pagine /it, ultimi 28 giorni":`ultimi 28 giorni · <b>${nf.format(v7)}</b> negli ultimi 7`,spark(G.slice(-10).map(g=>g.s),"#3b5bdb",1),"#3b5bdb"],
    ["🛍️","Viste dei prodotti Etsy",nf.format(ev),`${nf.format(ord)} ordini · solo mercato USA · obiettivo 100 entro il 31/12`,bar(ev,100),"#f1641e"],
