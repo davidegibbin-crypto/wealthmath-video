@@ -1057,7 +1057,7 @@ function nextEv(ar){const td=todayStr();return ((prog&&Array.isArray(prog.eventi
 function renderAzienda(){if(!$("azreps"))return;
   const L=mList(),cur=LV()||L[L.length-1],ago=[...L].reverse().find(s=>s.ts<=cur.ts-23*36e5),d24=ago?cur.tot-ago.tot:0;
   const F=goal.follower||{},fol=(F.yt||0)+(F.tt||0)+(F.ig||0);
-  const G=visG(),v7=G.slice(-7).reduce((a,g)=>a+g.s,0),vtot=G.reduce((a,g)=>a+g.s,0);
+  const G0=visG(),vIt=Number((((typeof itusa!=="undefined"&&itusa)||{}).sito||{}).it)||0;const G=MKT==="it"?G0.map(g=>({d:g.d,s:0})):G0;let v7=G.slice(-7).reduce((a,g)=>a+g.s,0),vtot=G.reduce((a,g)=>a+g.s,0);if(MKT==="it"){vtot=vIt;v7=vIt}else if(MKT==="us"){vtot=Math.max(0,vtot-vIt)}
   const sx=site||{},em=Number((sx.email||{}).iscritti)||0;
   const pd=prodDoc&&Array.isArray(prodDoc.prodotti)?prodDoc.prodotti:null,sl=sales||{};
   const ev=pd?pd.reduce((a,p)=>a+(Number(p.visite)||0),0):(Number(sl.visite)||0),ord=pd?pd.reduce((a,p)=>a+(Number(p.ordini)||0),0):(Number(sl.ordini)||0),np=pd?pd.length:PRODS.length;
@@ -1072,7 +1072,7 @@ function renderAzienda(){if(!$("azreps"))return;
   const a2=[...L].reverse().find(s=>s.ts<=cur.ts-2*36e5),d2=a2?cur.tot-a2.tot:null,old2=Date.now()-cur.ts>45*6e4;
   const l2=d2===null?"":`<br>${d2>0?`<b>+${nf.format(d2)}</b> nelle ultime 2 ore`:"Nessuna nuova nelle ultime 2 ore"}${old2?` <span class=\"st2\">(dati delle ${esc(fmtH(cur.ts))}: Buffer e le piattaforme aggiornano con qualche ora di ritardo)</span>`:""}`;
   const ST=[["👁️","Views totali",nf.format(cur.tot),(d24>0?`<b>+${nf.format(d24)}</b> rispetto a ieri`:"Uguale a ieri")+l2,spark(vs,"#16a34a"),"#16a34a"],
-   ["🌐","Visite al sito",nf.format(vtot),`<b>${nf.format(v7)}</b> negli ultimi 7 giorni`,spark(G.slice(-10).map(g=>g.s),"#3b5bdb",1),"#3b5bdb"],
+   ["🌐",MKT==="it"?"Visite al sito italiano":MKT==="us"?"Visite al sito (USA)":"Visite al sito",nf.format(vtot),MKT==="it"?"pagine /it, ultimi 28 giorni":`<b>${nf.format(v7)}</b> negli ultimi 7 giorni`,spark(G.slice(-10).map(g=>g.s),"#3b5bdb",1),"#3b5bdb"],
    ["🛍️","Visite su Etsy",nf.format(ev),`${nf.format(ord)} ordini · obiettivo 100 entro il 31/12`,bar(ev,100),"#f1641e"],
    ["💶","Entrate",eur.format(inc),inc>0?"Incassato in totale":"Ancora nessun incasso",bar(me,1000),"#059669"]];
   $("azstats").innerHTML=ST.map(([i,l,v,s,sp,col])=>`<div class="stat" style="--c:${col}"><div class="sl"><i aria-hidden="true">${i}</i>${esc(l)}</div><div class="sv">${esc(v)}</div>${sp}<small>${s}</small></div>`).join("");
