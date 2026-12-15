@@ -9,10 +9,12 @@ import json, os, sys, time, urllib.request, urllib.parse, datetime
 API = "https://graph.facebook.com/v23.0"
 TOKEN = os.environ.get("IG_TOKEN", "")  # system user token of app WealthMath Publisher (never expires)
 IG = os.environ.get("IG_USER_ID", "17841467819285817")  # @mywealthmath
+# Second account: Italian channel @wealthmath.it (item "account": "it"), own token in secret IG_TOKEN_IT.
+ACCOUNTS = {"en": (TOKEN, IG), "it": (os.environ.get("IG_TOKEN_IT", ""), os.environ.get("IG_USER_ID_IT", "17841480346360482"))}
 Q = os.path.join(os.path.dirname(__file__), "queue.json")
 
-def call(method, path, **params):
-    params["access_token"] = TOKEN
+def call(method, path, token=None, **params):
+    params["access_token"] = token or TOKEN
     data = urllib.parse.urlencode(params).encode()
     url = f"{API}/{path}"
     if method == "GET":
@@ -25,19 +27,21 @@ def call(method, path, **params):
         raise RuntimeError(f"{e.code} {e.read().decode()[:400]}")
 
 def publish(item):
+    tok, ig = ACCOUNTS[item.get("account", "en")]
+    if not tok: raise RuntimeError(f"no token for account {item.get('account')}")
     p = {"video_url": item["video_url"]}
     if item.get("type", "reel") == "story": p["media_type"] = "STORIES"
     else: p.update(media_type="REELS", caption=item.get("caption", ""), share_to_feed="true")
     if item.get("cover_offset_ms") is not None: p["thumb_offset"] = str(item["cover_offset_ms"])
-    c = call("POST", f"{IG}/media", **p)["id"]
+    c = call("POST", f"{ig}/media", tok, **p)["id"]
     for _ in range(60):
-        st = call("GET", c, fields="status_code,status").get("status_code")
+        st = call("GET", c, tok, fields="status_code,status").get("status_code")
         if st == "FINISHED": break
         if st in ("ERROR", "EXPIRED"): raise RuntimeError(f"container {c} {st}")
         time.sleep(10)
     else: raise RuntimeError(f"container {c} not ready")
-    m = call("POST", f"{IG}/media_publish", creation_id=c)["id"]
-    link = call("GET", m, fields="permalink").get("permalink", "")
+    m = call("POST", f"{ig}/media_publish", tok, creation_id=c)["id"]
+    link = call("GET", m, tok, fields="permalink").get("permalink", "")
     return m, link
 
 def main():
@@ -57,7 +61,9 @@ def main():
         print(it["id"], it["status"], it.get("permalink") or it.get("error"))
     if changed: json.dump(q, open(Q, "w"), indent=1, ensure_ascii=False)
     if len(sys.argv) > 1 and sys.argv[1] == "check":
-        print(call("GET", IG, fields="username,media_count"))
+        for k, (tok, ig) in ACCOUNTS.items():
+            if tok: print(k, call("GET", ig, tok, fields="username,media_count"))
+            else: print(k, "no token")
     if len(sys.argv) > 1 and sys.argv[1] == "accounts":  # which IG accounts this token can reach
         for path, f in (("me", "id,name"), ("me/accounts", "name,instagram_business_account{id,username}"),
                         ("me/businesses", "id,name,owned_instagram_accounts{id,username},instagram_accounts{id,username}")):

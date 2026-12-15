@@ -18,6 +18,7 @@ jobs:
       - run: python3 ig-queue/publish.py ${{ github.event.inputs.mode }}
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_TOKEN_IT: ${{ secrets.IG_TOKEN_IT }}
       - name: Save queue status
         run: |
           git config user.name "wealthmath-bot"; git config user.email "actions@users.noreply.github.com"
