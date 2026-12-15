@@ -1,0 +1,25 @@
+name: Instagram queue
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = only print the connected account"
+        default: ""
+permissions:
+  contents: write
+concurrency: ig-queue
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 ig-queue/publish.py ${{ github.event.inputs.mode }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      - name: Save queue status
+        run: |
+          git config user.name "wealthmath-bot"; git config user.email "actions@users.noreply.github.com"
+          git add ig-queue/queue.json
+          git diff --cached --quiet || (git commit -m "ig-queue: status update" && git push)

@@ -1,0 +1,59 @@
+"""Instagram Reels queue (free, official Instagram API with Instagram Login).
+Reads ig-queue/queue.json, publishes every item whose "at" time has passed and status is "queued",
+then writes status/media id back. Run by .github/workflows/ig-queue.yml every 15 minutes.
+Item: {"id": "...", "type": "reel"|"story", "video_url": "https://raw.githubusercontent.com/...", "caption": "...",
+       "at": "2026-12-16T01:30:00+01:00", "status": "queued"}
+Secrets: IG_TOKEN (system user token, Meta app WealthMath Publisher, portfolio WealthMath)."""
+import json, os, sys, time, urllib.request, urllib.parse, datetime
+
+API = "https://graph.facebook.com/v23.0"
+TOKEN = os.environ["IG_TOKEN"]  # system user token of app WealthMath Publisher (never expires)
+IG = os.environ.get("IG_USER_ID", "17841467819285817")  # @mywealthmath
+Q = os.path.join(os.path.dirname(__file__), "queue.json")
+
+def call(method, path, **params):
+    params["access_token"] = TOKEN
+    data = urllib.parse.urlencode(params).encode()
+    url = f"{API}/{path}"
+    if method == "GET":
+        req = urllib.request.Request(url + "?" + data.decode())
+    else:
+        req = urllib.request.Request(url, data=data, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r: return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"{e.code} {e.read().decode()[:400]}")
+
+def publish(item):
+    p = {"video_url": item["video_url"]}
+    if item.get("type", "reel") == "story": p["media_type"] = "STORIES"
+    else: p.update(media_type="REELS", caption=item.get("caption", ""), share_to_feed="true")
+    if item.get("cover_offset_ms") is not None: p["thumb_offset"] = str(item["cover_offset_ms"])
+    c = call("POST", f"{IG}/media", **p)["id"]
+    for _ in range(60):
+        st = call("GET", c, fields="status_code,status").get("status_code")
+        if st == "FINISHED": break
+        if st in ("ERROR", "EXPIRED"): raise RuntimeError(f"container {c} {st}")
+        time.sleep(10)
+    else: raise RuntimeError(f"container {c} not ready")
+    m = call("POST", f"{IG}/media_publish", creation_id=c)["id"]
+    link = call("GET", m, fields="permalink").get("permalink", "")
+    return m, link
+
+def main():
+    q = json.load(open(Q)); now = datetime.datetime.now(datetime.timezone.utc); changed = False
+    for it in q:
+        if it.get("status") != "queued": continue
+        if datetime.datetime.fromisoformat(it["at"]) > now: continue
+        try:
+            it["media_id"], it["permalink"] = publish(it); it["status"] = "published"
+        except Exception as e:
+            it["tries"] = it.get("tries", 0) + 1; it["error"] = str(e)[:300]
+            if it["tries"] >= 3: it["status"] = "error"
+        it["updated"] = now.isoformat(timespec="seconds"); changed = True
+        print(it["id"], it["status"], it.get("permalink") or it.get("error"))
+    if changed: json.dump(q, open(Q, "w"), indent=1, ensure_ascii=False)
+    if len(sys.argv) > 1 and sys.argv[1] == "check":
+        print(call("GET", IG, fields="username,media_count"))
+
+if __name__ == "__main__": main()
