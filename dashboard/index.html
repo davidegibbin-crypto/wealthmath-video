@@ -512,6 +512,10 @@ html body header.top{z-index:60!important;background:rgba(255,255,255,.96)!impor
 .mkt button:focus-visible{outline:2px solid var(--wm);outline-offset:2px}
 .mkti{font-size:13px;color:var(--mute)}
 @media(max-width:520px){.mkt .mkl{display:none}.mkt button{padding:7px 11px}}
+.mkti b{color:var(--ink)}.mkti .mktn{display:block;font-size:12.5px;margin-top:2px}
+.mkban{background:#fff7e6;border:1px solid #f5c26b;border-radius:12px;padding:10px 14px;margin:0 0 14px;font-size:14px;color:#7a4b00}
+.prod small.en{display:block;font-weight:500;color:var(--mute);font-size:12px}
+body[data-mkt="it"] .mkt{border-color:#16a34a;box-shadow:0 0 0 2px #16a34a33}
 
 /* Versione su dash.mywealthmath.com */
 .tip-day .tip-ap:not(.done){display:none}
@@ -579,6 +583,7 @@ html body header.top{z-index:60!important;background:rgba(255,255,255,.96)!impor
 <section class="band">
   <div class="hero"><div><p class="eyebrow">Reparto Negozio · Etsy e Pinterest</p><h1 id="stitle">Negozio</h1></div>
   <div class="kpi"><p class="eyebrow">Incasso totale</p><div class="big" id="sinc">0 €</div><div class="delta flat" id="sord">0 ordini</div></div></div>
+  <div id="smkt" class="mkban" hidden>Il negozio Etsy oggi vende solo in inglese e in dollari, quindi per l'Italia non ci sono ancora vendite né visite. I numeri qui sotto sono quelli del mercato USA (il planner in italiano è in preparazione).</div>
   <div id="promo"></div>
   <div class="cards sales" id="sales"></div>
   <h2 class="h2s">Prodotti in vendita</h2>
@@ -751,9 +756,12 @@ function LV(){return live?mv(live):null}
 function folM(){const U=(goal&&goal.follower)||{yt:(goal&&goal.iscritti)||0};if(MKT==="us")return U;const I={};for(const r of (itusa&&Array.isArray(itusa.righe))?itusa.righe:[])I[r.k]=r.it&&typeof r.it.follower==="number"?r.it.follower:0;if(MKT==="it")return I;const o={};for(const p of ["yt","tt","ig"])o[p]=(U[p]||0)+(I[p]||0);return o}
 const MKTW={us:"sui video USA",it:"sui video italiani",all:"su tutti i video (USA + Italia)"};
 function renderMkt(){const el=$("mkt");if(!el)return;el.querySelectorAll("button").forEach(b=>b.setAttribute("aria-checked",String(b.dataset.m===MKT)));
-  const si=itusa&&itusa.sito,inf=$("mktinfo");if(!inf)return;if(!si){inf.textContent="";return}const n=x=>typeof x==="number"?nf.format(x):"–",per=String(si.periodo||"ultimi 28 giorni").toLowerCase();
-  inf.textContent=MKT==="us"?`Sito in inglese: ${n(si.usa)} visite (${per})`:MKT==="it"?`Sito italiano /it: ${n(si.it)} visite (${per})`:`Sito: ${n((si.usa||0)+(si.it||0))} visite (${per}) · USA ${n(si.usa)} · Italia ${n(si.it)}`}
-function setMkt(m){if(!["us","it","all"].includes(m)||m===MKT)return;MKT=m;try{localStorage.setItem("wm-mkt",m)}catch(e){}prevV.clear();renderMkt();refresh()}
+  const inf=$("mktinfo");if(!inf)return;const L=mList(),cur=LV()||L[L.length-1];const F=folM(),fol=(F.yt||0)+(F.tt||0)+(F.ig||0);const si=(itusa&&itusa.sito)||{};
+  let tot=0;try{tot=(site&&Number(site.sessioni))||0}catch(e){}tot=tot||si.usa||0;const vit=Number(si.it)||0,vis=MKT==="it"?vit:MKT==="us"?Math.max(0,tot-vit):tot;
+  const lab={us:"🇺🇸 Solo USA",it:"🇮🇹 Solo Italia",all:"USA + Italia"}[MKT];
+  inf.innerHTML=`<b>${esc(lab)}</b>: ${esc(nf.format(cur?cur.tot:0))} views · ${esc(nf.format(fol))} follower · ${esc(nf.format(vis))} visite al sito in 28 giorni`+(MKT==="it"?`<span class="mktn">${esc((itusa&&itusa.nota)||"Canali italiani aperti il 15 dicembre.")}</span>`:"");
+  document.body.dataset.mkt=MKT}
+function setMkt(m){if(!["us","it","all"].includes(m)||m===MKT)return;MKT=m;try{localStorage.setItem("wm-mkt",m)}catch(e){}prevV.clear();renderMkt();refresh();try{renderSite()}catch(e){}try{renderSales()}catch(e){}}
 function setStatus(txt,on){$("status").textContent=txt;$("dot").className="dot"+(on?" on":"")}
 
 function renderTop(){
@@ -931,6 +939,7 @@ const eur=new Intl.NumberFormat("it-IT",{style:"currency",currency:"EUR",useGrou
 const PRODS=[{id:"4631682092",nome:"All-in-one Money Planner",prezzo:12.99},{id:"4633556763",nome:"Debt Payoff Tracker",prezzo:4.99},{id:"4633557253",nome:"Budget & Bill Tracker",prezzo:4.99},{id:"4633557633",nome:"Retirement & FI Planner",prezzo:4.99}];
 const PROMO={sconto:30,fino:"2026-12-20",ads:{da:"2026-12-19",budget:1}};
 let altre=null,prodDoc=null,affDoc=null;
+const PIT={"4631682092":"Planner finanziario tutto-in-uno 2027","4633556763":"Piano per estinguere i debiti","4633557253":"Budget e scadenze delle bollette","4633557633":"Piano pensione e libertà finanziaria"};
 const AFF={aggiornato:0,programmi:[]};
 const AFFST={"approvato":["Approvato","#059669","#ecfdf5"],"attivo":["Attivo","#059669","#ecfdf5"],"in revisione":["In revisione","#d97706","#fffbeb"],"in corso":["In corso","#2563eb","#eff6ff"],"in attesa":["In attesa","#7c3aed","#f5f3ff"],"da fare":["Da fare","#475569","#f1f5f9"],"rifiutato":["Rifiutato","#dc2626","#fef2f2"]};
 function affData(){const a=affDoc&&Array.isArray(affDoc.programmi)?affDoc:AFF;return a}
@@ -943,7 +952,7 @@ function renderAff(){const a=affData(),P=a.programmi;const fd=s=>{if(!s)return""
     <div class="pay">Compenso: <em>${esc(p.compenso||"–")}</em></div>${e?`<div class="pay">Guadagnato: <em>${esc(eur.format(e))}</em></div>`:""}${p.data?`<div class="dt">Ultimo cambio: ${fd(p.data)}</div>`:""}${p.prossimo?`<div class="nx">${esc(p.prossimo)}</div>`:""}</div>`}).join("");
   if($("pk-affiliazioni")){const ok=cnt(/approvato|attivo/);$("pk-affiliazioni").textContent=ok?`${ok} approvat${ok>1?"i":"o"}`:`${cnt(/revisione|corso|attesa/)} in corso`}
   $("affwhen").textContent=a.aggiornato?"Aggiornato "+new Date(a.aggiornato).toLocaleString("it-IT",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):""}
-function renderSales(){azSoon();try{renderAff()}catch(e){}const x=Object.assign({},sales||{},prodDoc&&(prodDoc.checkedAt||0)>=((sales&&sales.checkedAt)||0)-864e5?{prodotti:prodDoc.prodotti,preferiti:prodDoc.preferiti,follower:prodDoc.follower,promo:prodDoc.promo||(sales||{}).promo,ads:prodDoc.ads||(sales||{}).ads,visite:prodDoc.visite!=null?prodDoc.visite:(sales||{}).visite,checkedAt:Math.max(prodDoc.checkedAt||0,(sales&&sales.checkedAt)||0)}:{});const o=Number(x.ordini)||0,v=Number(x.visite)||0,inc=Number(x.incassoEur)||0;
+function renderSales(){azSoon();{const b=$("smkt");if(b)b.hidden=MKT!=="it"}try{renderAff()}catch(e){}const x=Object.assign({},sales||{},prodDoc&&(prodDoc.checkedAt||0)>=((sales&&sales.checkedAt)||0)-864e5?{prodotti:prodDoc.prodotti,preferiti:prodDoc.preferiti,follower:prodDoc.follower,promo:prodDoc.promo||(sales||{}).promo,ads:prodDoc.ads||(sales||{}).ads,visite:prodDoc.visite!=null?prodDoc.visite:(sales||{}).visite,checkedAt:Math.max(prodDoc.checkedAt||0,(sales&&sales.checkedAt)||0)}:{});const o=Number(x.ordini)||0,v=Number(x.visite)||0,inc=Number(x.incassoEur)||0;
   const conv=v?(o/v*100).toLocaleString("it-IT",{maximumFractionDigits:1})+"%":"–";
   const P=Array.isArray(x.prodotti)&&x.prodotti.length?x.prodotti:PRODS;const pr=x.promo||PROMO;const ads=x.ads||pr.ads||PROMO.ads;
   const today=new Date().toISOString().slice(0,10),onSale=pr&&pr.sconto&&(!pr.fino||today<=pr.fino);
@@ -954,7 +963,7 @@ function renderSales(){azSoon();try{renderAff()}catch(e){}const x=Object.assign(
   $("sales").innerHTML=[["Ordini",nf.format(o),"Tutti i prodotti Etsy"],["Incasso",eur.format(inc),"Lordo, prima delle commissioni"],["Visite al negozio",nf.format(v),"Ultimi 30 giorni"+(x.checkedAt?" · aggiornato "+fmtT(x.checkedAt):"")],["Conversione",conv,"Ordini su visite"]]
     .map(([l,n,sm])=>`<div class="card"><div class="l"><span class="sw" style="background:#f1641e"></span>${l}</div><div class="n">${esc(n)}</div><small>${esc(sm)}</small></div>`).join("");
   $("sprod").innerHTML=`<div class="plist">${P.map(p=>{const pz=Number(p.prezzo)||0,sp=onSale?Math.round(pz*(100-pr.sconto))/100:pz;
-    return `<div class="prod"><a href="https://www.etsy.com/listing/${esc(p.id)}" target="_blank" rel="noopener"><b>${esc(p.nome)}</b></a><div class="pr">${onSale?`<s>${esc(eur.format(pz))}</s>`:""}<strong>${esc(eur.format(sp))}</strong></div>
+    return `<div class="prod"><a href="https://www.etsy.com/listing/${esc(p.id)}" target="_blank" rel="noopener"><b>${esc(PIT[p.id]||p.nome)}</b>${PIT[p.id]?`<small class="en">${esc(p.nome)} (nome su Etsy)</small>`:""}</a><div class="pr">${onSale?`<s>${esc(eur.format(pz))}</s>`:""}<strong>${esc(eur.format(sp))}</strong></div>
     <div class="st"><span>Visite <em>${nf.format(Number(p.visite)||0)}</em></span><span>Preferiti <em>${nf.format(Number(p.preferiti)||0)}</em></span><span>Ordini <em>${nf.format(Number(p.ordini)||0)}</em></span><span>Incasso <em>${esc(eur.format(Number(p.entrate)||0))}</em></span></div></div>`}).join("")}</div>`;
   const L=Array.isArray(x.ordiniLista)?x.ordiniLista:[];
   $("slist").innerHTML=L.length?`<h2 class="h2s">Ultimi ordini</h2><div class="scroll"><table><thead><tr><th>Data</th><th>Prodotto</th><th>Importo</th></tr></thead><tbody>${L.map(r=>`<tr><td>${esc(r.data||"")}</td><td>${esc(r.prodotto||"")}</td><td>${esc(eur.format(Number(r.importo)||0))}</td></tr>`).join("")}</tbody></table></div>`:"";
@@ -973,16 +982,21 @@ function visiteChart(G){const W=Math.max(300,Math.min(1100,(window.innerWidth||6
   const lab=G.map((g,i)=>(i%every===0||i===n-1)?`<text x="${X(i)}" y="${H-10}" text-anchor="middle" font-size="11" fill="#5b6676">${esc(fd(g.d))}</text>`:"").join("");
   const dots=G.map((g,i)=>`<g><title>${esc(fd(g.d))}: ${g.s} visite</title><circle cx="${X(i)}" cy="${Y(g.s)}" r="${i===n-1?5:3.5}" fill="#fff" stroke="#2563eb" stroke-width="2.5"/>${n<=21?`<text x="${X(i)}" y="${Y(g.s)-10}" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b1220">${g.s}</text>`:""}</g>`).join("");
   return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Visite al sito giorno per giorno" style="display:block"><defs><linearGradient id="vgrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2563eb" stop-opacity=".28"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></linearGradient></defs>${grid}<path d="${area}" fill="url(#vgrad)"/><path d="${d}" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>${dots}${lab}</svg>`}
-function renderSite(){azSoon();const x=site||{};const has=x.checkedAt>0;
-  const u=Number(x.utenti)||0;$("wusers").textContent=has?nf.format(u):"–";$("wper").textContent=has?(x.periodo||"Ultimi 28 giorni"):"In attesa del primo controllo";
+function msite(x){if(MKT==="all"||!x||!(x.checkedAt>0))return x;const isI=p=>/^\/it(\/|$)/.test(String(p||""));const si=(itusa&&itusa.sito)||{},vit=Number(si.it)||0;const P=Array.isArray(x.pagine)?x.pagine:[];const pi=P.filter(a=>isI(a.p)),pu=P.filter(a=>!isI(a.p)),vi=pi.reduce((a,b)=>a+(Number(b.v)||0),0);const U=Array.isArray(x.usi)?x.usi:[];
+  if(MKT==="it")return {...x,sessioni:vit,viste:vi,utenti:vit,durataSec:null,pagine:pi,canali:[],usi:U.filter(a=>isI(a.p)),_it:true};
+  return {...x,sessioni:Math.max(0,(Number(x.sessioni)||0)-vit),viste:Math.max(0,(Number(x.viste)||0)-vi),pagine:pu,usi:U.filter(a=>!isI(a.p)),_us:true}}
+function renderSite(){azSoon();const x=msite(site||{})||{};const has=x.checkedAt>0;
+  $("wtitle").textContent=x._it?"Visite al sito italiano (/it)":x._us?"Visite al sito in inglese (USA)":"Visite al sito";
+  const u=Number(x.utenti)||0;$("wusers").textContent=has?nf.format(u):"–";$("wper").textContent=has?(x._it?"Visite alle pagine /it, ultimi 28 giorni":(x.periodo||"Ultimi 28 giorni")):"In attesa del primo controllo";
   $("pk-sito").textContent=has?`${nf.format(u)} visitatori`:"visite";
   const em=x.email||{};const dur=Number(x.durataSec)||0;
-  $("wcards").innerHTML=[["Visite (sessioni)",has?nf.format(Number(x.sessioni)||0):"–","Ultimi 28 giorni"],["Pagine viste",has?nf.format(Number(x.viste)||0):"–","Ultimi 28 giorni"],["Tempo medio",has?(dur>=60?Math.floor(dur/60)+" min "+(dur%60)+" s":dur+" s"):"–","Per visitatore"],["Iscritti email",em.iscritti!=null?nf.format(Number(em.iscritti)||0):"–","Newsletter (Kit)"]]
+  $("wcards").innerHTML=[["Visite (sessioni)",has?nf.format(Number(x.sessioni)||0):"–","Ultimi 28 giorni"],["Pagine viste",has?nf.format(Number(x.viste)||0):"–","Ultimi 28 giorni"],["Tempo medio",x._it?"n.d.":has?(dur>=60?Math.floor(dur/60)+" min "+(dur%60)+" s":dur+" s"):"–","Per visitatore"],["Iscritti email",em.iscritti!=null?nf.format(Number(em.iscritti)||0):"–","Newsletter (Kit)"]]
     .map(([l,n,sm])=>`<div class="card"><div class="l"><span class="sw" style="background:#2563eb"></span>${l}</div><div class="n">${esc(n)}</div><small>${esc(sm)}</small></div>`).join("");
+  if(x._it){$("wdays").innerHTML=`<div class="days"><h3>Visite al giorno del sito italiano</h3><p class="empty">${nf.format(u)} visite alle pagine /it negli ultimi 28 giorni. Il grafico giorno per giorno parte quando arrivano le prime visite italiane.</p></div>`}else
   {const m=new Map(VISITE0.map(g=>[g.d,g.s]));(Array.isArray(x.visite)?x.visite:[]).forEach(g=>{if(g&&g.d)m.set(g.d,Number(g.s)||0)});
    const G=[...m.entries()].sort((a,b)=>a[0]<b[0]?-1:1).map(([d,s])=>({d,s}));const tot=G.reduce((a,g)=>a+g.s,0);
    if(G.length>=2){const fd=s=>new Date(s+"T12:00:00Z").toLocaleDateString("it-IT",{day:"numeric",month:"long"});
-    $("wdays").innerHTML=`<div class="days"><h3>Visite al giorno dall'apertura</h3><p style="margin:-4px 0 10px;color:var(--mute);font-size:14px"><b style="color:var(--ink)">${nf.format(tot)} visite</b> dal ${esc(fd(G[0].d))} · media ${nf.format(Math.round(tot/G.length))} al giorno</p>${visiteChart(G)}<p style="margin:8px 0 0;color:var(--mute);font-size:12.5px">Una visita = una persona che apre il sito (anche più pagine). Contano anche le nostre prove. Il giorno di oggi si completa nei controlli successivi.</p></div>`}
+    $("wdays").innerHTML=`<div class="days"><h3>Visite al giorno dall'apertura</h3><p style="margin:-4px 0 10px;color:var(--mute);font-size:14px"><b style="color:var(--ink)">${nf.format(tot)} visite</b> dal ${esc(fd(G[0].d))} · media ${nf.format(Math.round(tot/G.length))} al giorno</p>${visiteChart(G)}<p style="margin:8px 0 0;color:var(--mute);font-size:12.5px">${x._us?"Il grafico conta tutto il sito (oggi le visite italiane sono "+nf.format(Number(((itusa&&itusa.sito)||{}).it)||0)+"). ":""}Una visita = una persona che apre il sito (anche più pagine). Contano anche le nostre prove. Il giorno di oggi si completa nei controlli successivi.</p></div>`}
    else $("wdays").innerHTML=""}
   const hb=(arr,lab,val)=>{const A=Array.isArray(arr)?arr:[];if(!A.length)return `<p class="empty">Ancora nessun dato.</p>`;const mx=Math.max(1,...A.map(a=>Number(a[val])||0));
     return A.slice(0,8).map(a=>`<div class="hb"><span title="${esc(a[lab])}">${esc(a[lab])}</span><em>${nf.format(Number(a[val])||0)}</em><i><b style="width:${((Number(a[val])||0)/mx*100).toFixed(1)}%"></b></i></div>`).join("")};
