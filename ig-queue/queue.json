@@ -274,7 +274,10 @@
   "caption": "Mutuo 20 o 30 anni? Su 200.000 € al 3% fisso la rata scende da 1.109 € a 843 €, ma paghi 37.348 € di interessi in più. Il tuo mutuo 👇\n\n🔗 Link in bio (mywealthmath.com/it)\n\n➕ Segui @wealthmath.it per far crescere i tuoi risparmi, un video al giorno.\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#mutuo #casa #tassi #finanzapersonale",
   "cover_offset_ms": 300,
   "at": "2026-12-15T22:05:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "17972754036214273",
+  "permalink": "https://www.instagram.com/reel/Dg-8_R5AKtl/",
+  "updated": "2026-12-15T21:05:04+00:00"
  },
  {
   "id": "ig-it-it21-fondo-emergenza",
@@ -415,5 +418,128 @@
   "at": "2026-12-18T01:30:00+01:00",
   "status": "queued",
   "source": "YT Short 15 Buffer 6b1ea774576400542881dc97 (17/12 23:00)"
+ },
+ {
+  "id": "story-prod-en-planner-1",
+  "account": "en",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/en-planner-1.jpg",
+  "at": "2026-12-17T01:45:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-en-debt-1",
+  "account": "en",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/en-debt-1.jpg",
+  "at": "2026-12-19T01:45:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-en-retire-1",
+  "account": "en",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/en-retire-1.jpg",
+  "at": "2026-12-21T01:45:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-en-budget-1",
+  "account": "en",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/en-budget-1.jpg",
+  "at": "2026-12-23T01:45:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-en-planner-2",
+  "account": "en",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/en-planner-2.jpg",
+  "at": "2026-12-25T01:45:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-en-debt-2",
+  "account": "en",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/en-debt-2.jpg",
+  "at": "2026-12-27T01:45:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-en-retire-2",
+  "account": "en",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/en-retire-2.jpg",
+  "at": "2026-12-29T01:45:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-it-planner-1",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/it-planner-1.jpg",
+  "at": "2026-12-17T21:15:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-it-guida-2",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/it-guida-2.jpg",
+  "at": "2026-12-19T21:15:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-it-planner-2",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/it-planner-2.jpg",
+  "at": "2026-12-21T21:15:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-it-guida-3",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/it-guida-3.jpg",
+  "at": "2026-12-23T21:15:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-it-planner-3",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/it-planner-3.jpg",
+  "at": "2026-12-25T21:15:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-it-guida-4",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/it-guida-4.jpg",
+  "at": "2026-12-27T21:15:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-it-guida-1",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/it-guida-1.jpg",
+  "at": "2026-12-29T21:15:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-prod-it-guida-lancio",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bb749789ca3e0721ed164660e32c07654c641f7f/stories-prodotti/it-guida-1.jpg",
+  "at": "2026-12-15T22:05:00+01:00",
+  "status": "published",
+  "media_id": "17918714949287597",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4052945310014512980",
+  "updated": "2026-12-15T21:05:04+00:00"
  }
 ]
