@@ -778,7 +778,7 @@ function renderTop(){
     const v=cur[k];const extra=k==="tt"?`<small>${esc(nf.format(cur.ttMin||0))} min guardati · views n.d.</small>`:k==="tot"?`<small>${cur.videos.length} video</small>`:`<small>${cur.tot?esc(Math.round(v/cur.tot*100)):0}% del totale</small>`;
     const F=folM();const fv=k==="tot"?["yt","tt","ig"].reduce((a,p)=>a+(F[p]||0),0):F[k];const fo=fv===undefined?"":`<div class="fol">${esc(nf.format(fv))} ${k==="yt"?"iscritti":"follower"}</div>`;
     const eg=cur.lk?`<div class="eng">${esc(nf.format(cur.lk[k]||0))} like · ${esc(nf.format(cur.cm[k]||0))} commenti</div>`:"";
-    const nd=k==="tt"&&!v&&!cur.videos.some(r=>r.tt===0||r.tt>0);
+    const nd=k==="tt"&&!v&&cur.videos.length>0&&!cur.videos.some(r=>r.tt===0||r.tt>0);
     return `<div class="card cl" role="button" tabindex="0" data-f="${k}" aria-pressed="${onlyK()===k}" title="Mostra solo questa linea nel grafico"><div class="l"><span class="sw" style="background:var(${c})"></span>${n}</div><div class="n"${nd?"":` data-to="${v||0}" data-id="c${k}"`}>${nd?"n.d.":esc(nf.format(v||0))}</div>${fo}${eg}${extra}</div>`}).join("");
   $("legend").innerHTML=[["tot","Totale","--wm"],...PLAT].map(([k,n,c])=>`<button class="lg" data-k="${k}" aria-pressed="${!hidden.has(k)}"><span class="sw" style="background:var(${c})"></span>${n}</button>`).join("");
   const eng=(r,k)=>r.lk&&r.lk[k]!==undefined?`<span class="eng">${esc(nf.format(r.lk[k]))} like · ${esc(nf.format(r.cm[k]||0))} comm.</span>`:"";
@@ -788,7 +788,7 @@ function renderTop(){
     if(v===null)return `<td class="na"><div class="cw">${btn(k,r)}<div>in arrivo</div></div></td>`;if(v===undefined)return `<td class="na">–</td>`;return `<td><div class="cw">${btn(k,r)}<div>${esc(nf.format(v))}${e}</div></div></td>`};
   const sumO=o=>o?Object.values(o).reduce((a,b)=>a+(b||0),0):0;
   const HASH={yt:"youtube",tt:"tiktok",ig:"instagram"};
-  $("ptabs").innerHTML=[["all","Tutte"],...PLAT].map(([k,n])=>{const v=k==="all"?cur.tot:cur[k];const num=k==="tt"&&!v&&!cur.videos.some(r=>r.tt===0||r.tt>0)?"n.d.":nf.format(v||0);
+  $("ptabs").innerHTML=[["all","Tutte"],...PLAT].map(([k,n])=>{const v=k==="all"?cur.tot:cur[k];const num=k==="tt"&&!v&&cur.videos.length>0&&!cur.videos.some(r=>r.tt===0||r.tt>0)?"n.d.":nf.format(v||0);
     const ic=k==="all"?`<img class="wmi" alt="" src="${document.querySelector('header.top img').src}">`:ICON[k].replace(/width="18" height="18"/,'width="34" height="34"');
     return `<button role="tab" class="pnl" data-v="${k}" aria-selected="${view===k}" style="--c:var(${k==="all"?"--wm":PLAT.find(p=>p[0]===k)[2]})">${ic}<span><b>${n}</b><small>${esc(num)} views</small></span></button>`}).join("");
   if(view==="all"){
@@ -984,7 +984,7 @@ function visiteChart(G){const W=Math.max(300,Math.min(1100,(window.innerWidth||6
   return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Visite al sito giorno per giorno" style="display:block"><defs><linearGradient id="vgrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2563eb" stop-opacity=".28"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></linearGradient></defs>${grid}<path d="${area}" fill="url(#vgrad)"/><path d="${d}" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>${dots}${lab}</svg>`}
 function msite(x){if(MKT==="all"||!x||!(x.checkedAt>0))return x;const isI=p=>/^\/it(\/|$)/.test(String(p||""));const si=(itusa&&itusa.sito)||{},vit=Number(si.it)||0;const P=Array.isArray(x.pagine)?x.pagine:[];const pi=P.filter(a=>isI(a.p)),pu=P.filter(a=>!isI(a.p)),vi=pi.reduce((a,b)=>a+(Number(b.v)||0),0);const U=Array.isArray(x.usi)?x.usi:[];
   if(MKT==="it")return {...x,sessioni:vit,viste:vi,utenti:vit,durataSec:null,pagine:pi,canali:[],usi:U.filter(a=>isI(a.p)),_it:true};
-  return {...x,sessioni:Math.max(0,(Number(x.sessioni)||0)-vit),viste:Math.max(0,(Number(x.viste)||0)-vi),pagine:pu,usi:U.filter(a=>!isI(a.p)),_us:true}}
+  return {...x,utenti:Math.max(0,(Number(x.utenti)||0)-vit),sessioni:Math.max(0,(Number(x.sessioni)||0)-vit),viste:Math.max(0,(Number(x.viste)||0)-vi),pagine:pu,usi:U.filter(a=>!isI(a.p)),_us:true}}
 function renderSite(){azSoon();const x=msite(site||{})||{};const has=x.checkedAt>0;
   $("wtitle").textContent=x._it?"Visite al sito italiano (/it)":x._us?"Visite al sito in inglese (USA)":"Visite al sito";
   const u=Number(x.utenti)||0;$("wusers").textContent=has?nf.format(u):"–";$("wper").textContent=has?(x._it?"Visite alle pagine /it, ultimi 28 giorni":(x.periodo||"Ultimi 28 giorni")):"In attesa del primo controllo";
@@ -1057,7 +1057,7 @@ function nextEv(ar){const td=todayStr();return ((prog&&Array.isArray(prog.eventi
 function renderAzienda(){if(!$("azreps"))return;
   const L=mList(),cur=LV()||L[L.length-1],ago=[...L].reverse().find(s=>s.ts<=cur.ts-23*36e5),d24=ago?cur.tot-ago.tot:0;
   const F=goal.follower||{},fol=(F.yt||0)+(F.tt||0)+(F.ig||0);
-  const G0=visG(),vIt=Number((((typeof itusa!=="undefined"&&itusa)||{}).sito||{}).it)||0;const G=MKT==="it"?G0.map(g=>({d:g.d,s:0})):G0;let v7=G.slice(-7).reduce((a,g)=>a+g.s,0),vtot=G.reduce((a,g)=>a+g.s,0);if(MKT==="it"){vtot=vIt;v7=vIt}else if(MKT==="us"){vtot=Math.max(0,vtot-vIt)}
+  const G0=visG(),vIt=Number((((typeof itusa!=="undefined"&&itusa)||{}).sito||{}).it)||0;const G=MKT==="it"?G0.map(g=>({d:g.d,s:0})):G0;let v7=G.slice(-7).reduce((a,g)=>a+g.s,0),vtot=G.reduce((a,g)=>a+g.s,0);{const s28=Number((site&&site.sessioni)||0);if(s28)vtot=s28}if(MKT==="it"){vtot=vIt;v7=vIt}else if(MKT==="us"){vtot=Math.max(0,vtot-vIt)}
   const sx=site||{},em=Number((sx.email||{}).iscritti)||0;
   const pd=prodDoc&&Array.isArray(prodDoc.prodotti)?prodDoc.prodotti:null,sl=sales||{};
   const ev=pd?pd.reduce((a,p)=>a+(Number(p.visite)||0),0):(Number(sl.visite)||0),ord=pd?pd.reduce((a,p)=>a+(Number(p.ordini)||0),0):(Number(sl.ordini)||0),np=pd?pd.length:PRODS.length;
@@ -1072,8 +1072,8 @@ function renderAzienda(){if(!$("azreps"))return;
   const a2=[...L].reverse().find(s=>s.ts<=cur.ts-2*36e5),d2=a2?cur.tot-a2.tot:null,old2=Date.now()-cur.ts>45*6e4;
   const l2=d2===null?"":`<br>${d2>0?`<b>+${nf.format(d2)}</b> nelle ultime 2 ore`:"Nessuna nuova nelle ultime 2 ore"}${old2?` <span class=\"st2\">(dati delle ${esc(fmtH(cur.ts))}: Buffer e le piattaforme aggiornano con qualche ora di ritardo)</span>`:""}`;
   const ST=[["👁️","Views totali",nf.format(cur.tot),(d24>0?`<b>+${nf.format(d24)}</b> rispetto a ieri`:"Uguale a ieri")+l2,spark(vs,"#16a34a"),"#16a34a"],
-   ["🌐",MKT==="it"?"Visite al sito italiano":MKT==="us"?"Visite al sito (USA)":"Visite al sito",nf.format(vtot),MKT==="it"?"pagine /it, ultimi 28 giorni":`<b>${nf.format(v7)}</b> negli ultimi 7 giorni`,spark(G.slice(-10).map(g=>g.s),"#3b5bdb",1),"#3b5bdb"],
-   ["🛍️","Visite su Etsy",nf.format(ev),`${nf.format(ord)} ordini · obiettivo 100 entro il 31/12`,bar(ev,100),"#f1641e"],
+   ["🌐",MKT==="it"?"Visite al sito italiano":MKT==="us"?"Visite al sito (USA)":"Visite al sito",nf.format(vtot),MKT==="it"?"pagine /it, ultimi 28 giorni":`ultimi 28 giorni · <b>${nf.format(v7)}</b> negli ultimi 7`,spark(G.slice(-10).map(g=>g.s),"#3b5bdb",1),"#3b5bdb"],
+   ["🛍️","Viste dei prodotti Etsy",nf.format(ev),`${nf.format(ord)} ordini · solo mercato USA · obiettivo 100 entro il 31/12`,bar(ev,100),"#f1641e"],
    ["💶","Entrate",eur.format(inc),inc>0?"Incassato in totale":"Ancora nessun incasso",bar(me,1000),"#059669"]];
   $("azstats").innerHTML=ST.map(([i,l,v,s,sp,col])=>`<div class="stat" style="--c:${col}"><div class="sl"><i aria-hidden="true">${i}</i>${esc(l)}</div><div class="sv">${esc(v)}</div>${sp}<small>${s}</small></div>`).join("");
   const S=(t,col)=>[t,col],ok="#15803d",wa="#d97706";
