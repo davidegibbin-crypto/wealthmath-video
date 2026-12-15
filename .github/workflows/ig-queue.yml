@@ -13,18 +13,27 @@ concurrency: ig-queue
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
-      - name: Merge inbox from the Claude branch (no PR needed)
-        run: |
-          git fetch --depth=1 origin claude/project-thread-wj8lhz && git show FETCH_HEAD:ig-queue/inbox.json > /tmp/inbox.json || echo "[]" > /tmp/inbox.json
-          python3 ig-queue/merge_inbox.py /tmp/inbox.json
-      - run: python3 ig-queue/publish.py ${{ github.event.inputs.mode }}
+      - name: Merge, publish and save (keeps running while posts are due in the next 5 h, so posts go out on time even when GitHub's cron is late)
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_TOKEN_IT: ${{ secrets.IG_TOKEN_IT }}
-      - name: Save queue status
         run: |
           git config user.name "wealthmath-bot"; git config user.email "actions@users.noreply.github.com"
-          git add ig-queue/queue.json
-          git diff --cached --quiet || (git commit -m "ig-queue: status update" && git push)
+          end=$(( $(date +%s) + 300*60 ))
+          while :; do
+            git fetch --depth=1 origin claude/project-thread-wj8lhz && git show FETCH_HEAD:ig-queue/inbox.json > /tmp/inbox.json || echo "[]" > /tmp/inbox.json
+            python3 ig-queue/merge_inbox.py /tmp/inbox.json
+            python3 ig-queue/publish.py ${{ github.event.inputs.mode }}
+            git add ig-queue/queue.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "ig-queue: status update"
+              for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
+            fi
+            [ -n "${{ github.event.inputs.mode }}" ] && break
+            w=$(python3 ig-queue/next_wait.py $end)
+            [ -z "$w" ] && break
+            echo "next pass in $w s"; sleep $w
+          done
