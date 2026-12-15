@@ -1,7 +1,7 @@
 """Instagram Reels queue (free, official Instagram API with Instagram Login).
 Reads ig-queue/queue.json, publishes every item whose "at" time has passed and status is "queued",
 then writes status/media id back. Run by .github/workflows/ig-queue.yml every 15 minutes.
-Item: {"id": "...", "type": "reel"|"story", "video_url": "https://raw.githubusercontent.com/...", "caption": "...",
+Item: {"id": "...", "type": "reel"|"story"|"post"|"carousel", "video_url" (or "image_url", or "image_urls" for carousel): "https://raw.githubusercontent.com/...", "caption": "...",
        "at": "2026-12-16T01:30:00+01:00", "status": "queued"}
 Secrets: IG_TOKEN (system user token, Meta app WealthMath Publisher, portfolio WealthMath)."""
 import json, os, sys, time, urllib.request, urllib.parse, datetime
@@ -29,10 +29,22 @@ def call(method, path, token=None, **params):
 def publish(item):
     tok, ig = ACCOUNTS[item.get("account", "en")]
     if not tok: raise RuntimeError(f"no token for account {item.get('account')}")
-    p = {"video_url": item["video_url"]}
-    if item.get("type", "reel") == "story": p["media_type"] = "STORIES"
-    else: p.update(media_type="REELS", caption=item.get("caption", ""), share_to_feed="true")
-    if item.get("cover_offset_ms") is not None: p["thumb_offset"] = str(item["cover_offset_ms"])
+    kind = item.get("type", "reel")
+    if kind == "carousel":
+        kids = []
+        for u in item["image_urls"]:
+            k = call("POST", f"{ig}/media", tok, image_url=u, is_carousel_item="true")["id"]
+            kids.append(k)
+        p = {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": item.get("caption", "")}
+    elif item.get("image_url"):
+        p = {"image_url": item["image_url"]}
+        if kind == "story": p["media_type"] = "STORIES"
+        else: p["caption"] = item.get("caption", "")
+    else:
+        p = {"video_url": item["video_url"]}
+        if kind == "story": p["media_type"] = "STORIES"
+        else: p.update(media_type="REELS", caption=item.get("caption", ""), share_to_feed="true")
+        if item.get("cover_offset_ms") is not None: p["thumb_offset"] = str(item["cover_offset_ms"])
     c = call("POST", f"{ig}/media", tok, **p)["id"]
     for _ in range(60):
         st = call("GET", c, tok, fields="status_code,status").get("status_code")
