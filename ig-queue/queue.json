@@ -8,5 +8,85 @@
   "at": "2026-12-16T01:30:00+01:00",
   "status": "queued",
   "source": "Buffer 6b2053b50dd3df40c0c3d6e2 (moved to draft)"
+ },
+ {
+  "id": "ig-it-it02-pac-spiegato",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it02-pac-spiegato.mp4",
+  "caption": "PAC spiegato semplice: 100 € al mese dai 25 ai 55 anni. Quanto diventano? 🌳\n\n🔗 Prova con la tua cifra: link in bio (mywealthmath.com/it/pac)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#pac #investire #etf #finanzapersonale",
+  "cover_offset_ms": 300,
+  "at": "2026-12-15T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it05-bce-rata-mutuo",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it05-bce-rata-mutuo.mp4",
+  "caption": "BCE giovedì 17 dicembre: se alza i tassi, un mutuo variabile da 150.000 € può costare 243 € in più l'anno 🏠\n\n🔗 Calcola la tua rata: link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#mutuo #bce #tassi #casa",
+  "cover_offset_ms": 300,
+  "at": "2026-12-16T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it04-inflazione-5-5",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it04-inflazione-5-5.mp4",
+  "caption": "Inflazione al 5,5% (ISTAT, novembre). 10.000 € fermi sul conto tra 10 anni valgono come 5.854 € 💸\n\n🔗 Calcola i tuoi: link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#inflazione #istat #risparmio #finanzapersonale",
+  "cover_offset_ms": 300,
+  "at": "2026-12-17T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it01-tfr-fondo-pensione",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it01-tfr-fondo-pensione.mp4",
+  "caption": "TFR in azienda o nel fondo pensione? Dal 1° luglio 2026 i neoassunti entrano nel fondo in automatico. Ecco cosa cambia, con un esempio vero.\n\n🔗 Il tuo caso: link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#tfr #fondopensione #finanzapersonale #lavoro",
+  "cover_offset_ms": 300,
+  "at": "2026-12-18T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it06-pac-25-o-35-anni",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it06-pac-25-o-35-anni.mp4",
+  "caption": "PAC a 25 o a 35 anni? Stessi 200 € al mese, ma 222.496 € di differenza a 67 anni ⏳\n\n🔗 Prova con la tua età: link in bio (mywealthmath.com/it/pac)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#pac #interessecomposto #investire #giovani",
+  "cover_offset_ms": 300,
+  "at": "2026-12-19T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it07-commissioni-banca-etf",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it07-commissioni-banca-etf.mp4",
+  "caption": "Fondo in banca al 2% l'anno contro ETF allo 0,2%: in 30 anni sono 81.865 € di differenza 🏦\n\n🔗 Fai il conto: link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#etf #fondicomuni #commissioni #investire",
+  "cover_offset_ms": 300,
+  "at": "2026-12-20T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it03-fondo-pensione-tasse",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it03-fondo-pensione-tasse.mp4",
+  "caption": "Fondo pensione e tasse: versi 1.000 € e lo Stato te ne restituisce fino a 430 💶\n\n🔗 Il tuo caso: link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#fondopensione #tasse #irpef #risparmio",
+  "cover_offset_ms": 300,
+  "at": "2026-12-21T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it08-primi-100mila-euro",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/main/tiktok-it/it08-primi-100mila-euro.mp4",
+  "caption": "Primi 100.000 €: con 100 € al mese ci vogliono 30 anni, con 500 € solo 12. E tu? 🎯\n\n🔗 Calcolalo: link in bio (mywealthmath.com/it/pac)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#risparmio #pac #obiettivi #finanzapersonale",
+  "cover_offset_ms": 300,
+  "at": "2026-12-22T21:00:00+01:00",
+  "status": "queued"
  }
 ]
