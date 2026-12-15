@@ -58,5 +58,10 @@ def main():
     if changed: json.dump(q, open(Q, "w"), indent=1, ensure_ascii=False)
     if len(sys.argv) > 1 and sys.argv[1] == "check":
         print(call("GET", IG, fields="username,media_count"))
+    if len(sys.argv) > 1 and sys.argv[1] == "accounts":  # which IG accounts this token can reach
+        for path, f in (("me", "id,name"), ("me/accounts", "name,instagram_business_account{id,username}"),
+                        ("me/businesses", "id,name,owned_instagram_accounts{id,username},instagram_accounts{id,username}")):
+            try: print(path, json.dumps(call("GET", path, fields=f)))
+            except Exception as e: print(path, "ERR", e)
 
 if __name__ == "__main__": main()
