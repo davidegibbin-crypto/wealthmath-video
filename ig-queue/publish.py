@@ -7,7 +7,7 @@ Secrets: IG_TOKEN (system user token, Meta app WealthMath Publisher, portfolio W
 import json, os, sys, time, urllib.request, urllib.parse, datetime
 
 API = "https://graph.facebook.com/v23.0"
-TOKEN = os.environ["IG_TOKEN"]  # system user token of app WealthMath Publisher (never expires)
+TOKEN = os.environ.get("IG_TOKEN", "")  # system user token of app WealthMath Publisher (never expires)
 IG = os.environ.get("IG_USER_ID", "17841467819285817")  # @mywealthmath
 Q = os.path.join(os.path.dirname(__file__), "queue.json")
 
@@ -41,7 +41,10 @@ def publish(item):
     return m, link
 
 def main():
-    q = json.load(open(Q)); now = datetime.datetime.now(datetime.timezone.utc); changed = False
+    q = json.load(open(Q))
+    if not TOKEN:
+        print("IG_TOKEN not set: nothing published"); return
+    now = datetime.datetime.now(datetime.timezone.utc); changed = False
     for it in q:
         if it.get("status") != "queued": continue
         if datetime.datetime.fromisoformat(it["at"]) > now: continue
