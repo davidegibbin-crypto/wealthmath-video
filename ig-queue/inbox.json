@@ -178,5 +178,15 @@
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/d63f614742110530497d3947c7134a63f57f096a/stories-prodotti/it-guida-1.jpg",
   "at": "2026-12-15T22:05:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "s09-waiting-costs-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/bf7601b1fe95df8776eac13ff139356b8ea04cd3/shorts/09-waiting-costs-v1.mp4",
+  "caption": "Waiting 10 years to invest costs $421,453 😳\n\nAlex and Sam both invest $300 a month until 65, at 7% a year. Alex starts at 25, Sam at 35. Alex puts in only $36,000 more, but ends with $787,444 vs $365,991.\n\nWould you rather be Alex or Sam? 👇\n🔗 Put in YOUR age, free: tap the link in our bio (mywealthmath.com/wait).\n➕ Follow @mywealthmath for more money math.\n\nIllustration: fixed 7% a year, monthly compounding. Not financial advice.\n\n#compoundinterest #investing #personalfinance #401k",
+  "cover_offset_ms": 300,
+  "at": "2026-12-19T01:30:00+01:00",
+  "status": "queued"
  }
 ]
