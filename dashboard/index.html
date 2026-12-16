@@ -521,6 +521,31 @@ body[data-mkt="it"] .mkt{border-color:#16a34a;box-shadow:0 0 0 2px #16a34a33}
 .gr b{font-size:15px}.gr .gb{margin:0}.gr span{font-size:14px;color:var(--mute);white-space:nowrap}.gr em{font-style:normal;font-weight:700;color:var(--gc);text-align:right}
 .gnote{margin:8px 0 0;font-size:13px;color:var(--mute)}
 @media (max-width:560px){.gr{grid-template-columns:1fr auto;row-gap:4px}.gr .gb{grid-column:1/-1;grid-row:2}.gr span{display:none}}
+.chbar{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
+.chbar button{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.chbar button i{width:10px;height:10px;border-radius:50%;background:var(--cc)}
+.chbar button small{font-weight:500;color:var(--mute)}
+.chbar button[aria-selected="true"]{background:var(--cc);border-color:var(--cc);color:#fff}
+.chbar button[aria-selected="true"] i{background:#fff}.chbar button[aria-selected="true"] small{color:#ffffffcc}
+.chbar button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.insp{border:1px solid var(--line);border-radius:16px;padding:clamp(14px,2.4vw,24px);border-top:4px solid var(--cc)}
+.insh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:4px}
+.insh h3{margin:0;font:700 22px "Inter Tight",Inter,sans-serif}
+.insh a{font-size:14px;color:var(--cc);font-weight:600}
+.insd{margin:0 0 14px;color:var(--mute);font-size:14px}
+.inst4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.inst4 div{background:var(--soft);border-radius:12px;padding:12px 14px}
+.inst4 span{display:block;font-size:13px;color:var(--mute)}
+.inst4 b{display:block;font:700 clamp(22px,3vw,30px) "Inter Tight",Inter,sans-serif;font-variant-numeric:tabular-nums}
+.inst4 small{display:block;font-size:12px;color:var(--mute)}
+.insg{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:18px}
+.insg h4{margin:0 0 8px;font:600 15px Inter,sans-serif}
+.topc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;font-size:14px;margin-bottom:8px}
+.topc .tb{grid-column:1/-1;height:6px;border-radius:3px;background:var(--soft);overflow:hidden}.topc .tb i{display:block;height:100%;background:var(--cc)}
+.topc b{font-variant-numeric:tabular-nums}.topc em{font-style:normal;color:var(--mute);font-size:12px;grid-column:1/-1}
+.geoi div{display:flex;justify-content:space-between;font-size:14px;padding:4px 0;border-bottom:1px solid var(--line)}
+.insn{margin:14px 0 0;font-size:13px;color:var(--mute)}
+@media(max-width:760px){.inst4{grid-template-columns:repeat(2,minmax(0,1fr))}.insg{grid-template-columns:1fr}}
 
 /* Versione su dash.mywealthmath.com */
 .tip-day .tip-ap:not(.done){display:none}
@@ -548,6 +573,11 @@ body[data-mkt="it"] .mkt{border-color:#16a34a;box-shadow:0 0 0 2px #16a34a33}
 </section>
 </div>
 <div class="page" data-page="social" hidden>
+<section class="band" id="canali">
+  <p class="eyebrow">Statistiche per canale, come negli Insights di Instagram</p><h2>Scegli il social</h2>
+  <div class="chbar" id="chbar" role="tablist" aria-label="Scegli il canale"></div>
+  <div class="insp" id="insp" role="tabpanel" aria-live="polite"></div>
+</section>
 <section class="band">
   <div class="hero">
     <div><p class="eyebrow">Reparto Video e social · YouTube, TikTok, Instagram</p><h1 id="title">Views di tutti i video WealthMath</h1></div>
@@ -1171,7 +1201,36 @@ function renderChk(){azSoon();const el=$("chk");if(!el)return;const ps=list().fi
   else{el.className="lastchk";el.textContent=`Aggiornato alle ${fmtH(c.checkedAt)}`}}
 setInterval(renderChk,60000);
 {const mk=document.getElementById("mkt");if(mk)mk.addEventListener("click",ev=>{const b=ev.target.closest("button[data-m]");if(b)setMkt(b.dataset.m)})}
-function refresh(){renderTop();renderChk();draw();try{renderGoals()}catch(e){}}
+
+const CH=[{k:"ytus",p:"yt",m:"us",n:"YouTube",paese:"USA",h:"WealthMath",u:"https://www.youtube.com/channel/UCzXithKSXN9ROcGJqNvgneg",c:"#e0312b",fl:"Iscritti"},
+{k:"ytit",p:"yt",m:"it",n:"YouTube",paese:"Italia",h:"@WealthMathItalia",u:"https://www.youtube.com/@WealthMathItalia",c:"#e0312b",fl:"Iscritti"},
+{k:"ttus",p:"tt",m:"us",n:"TikTok",paese:"USA",h:"@mywealthmath.com",u:"https://www.tiktok.com/@mywealthmath.com",c:"#0aa5b5",fl:"Follower"},
+{k:"ttit",p:"tt",m:"it",n:"TikTok",paese:"Italia",h:"@wealthmath.it",u:"https://www.tiktok.com/@wealthmath.it",c:"#0aa5b5",fl:"Follower"},
+{k:"igus",p:"ig",m:"us",n:"Instagram",paese:"USA",h:"@mywealthmath",u:"https://www.instagram.com/mywealthmath/",c:"#c2338f",fl:"Follower"},
+{k:"igit",p:"ig",m:"it",n:"Instagram",paese:"Italia",h:"@wealthmath.it",u:"https://www.instagram.com/wealthmath.it/",c:"#c2338f",fl:"Follower"}];
+let CHSEL=(()=>{try{const v=localStorage.getItem("wm-ch");return CH.some(c=>c.k===v)?v:"ytus"}catch(e){return "ytus"}})(),chDocs={},geoDoc=null;
+function chData(c){const d=chDocs[c.k];const cur=live||list()[list().length-1]||{videos:[]};const V=(cur.videos||[]).filter(r=>(c.m==="it")===(r.m==="it"||/^it\d/.test(r.k||"")));
+ const rows=V.map(r=>({t:r.name,v:typeof r[c.p]==="number"?r[c.p]:null,lk:r.lk&&r.lk[c.p],cm:r.cm&&r.cm[c.p]})).filter(r=>r.v!=null&&(r.v>0||c.m==="it"));
+ const I=((itusa&&Array.isArray(itusa.righe))?itusa.righe:[]).find(r=>r.k===c.p)||{};const G=(goal&&goal.follower)||{};
+ let o={views:rows.reduce((a,r)=>a+(r.v||0),0),follower:c.m==="us"?(c.p==="yt"?(goal&&goal.iscritti):G[c.p]):(I.it&&I.it.follower),inter:rows.reduce((a,r)=>a+(+r.lk||0)+(+r.cm||0),0),n:rows.length,top:rows,at:cur.ts,extra:c.k==="ytus"&&goal?{lab:"Ore di visione",v:goal.oreVisione}:null};
+ if(c.m==="us"&&typeof cur[c.p]==="number")o.views=Math.max(o.views,cur[c.p]);
+ if(c.m==="it"&&I.it&&typeof I.it.views==="number"&&I.it.views>o.views){o.views=I.it.views;o.at=itusa.checkedAt||o.at}
+ if(d&&typeof d==="object"){if(typeof d.views==="number")o.views=d.views;if(typeof d.follower==="number")o.follower=d.follower;if(typeof d.interazioni==="number")o.inter=d.interazioni;if(Array.isArray(d.contenuti)){o.top=d.contenuti.map(x=>({t:x.t,v:x.v,lk:x.lk,cm:x.cm,u:x.u}));o.n=d.contenuti.length}if(typeof d.n==="number")o.n=d.n;if(d.copertura!=null)o.reach=d.copertura;if(d.checkedAt)o.at=d.checkedAt;o.nota=d.nota;o.fonte=d.fonte}
+ if(!o.n&&c.m==="it"&&o.views)o.n=null;return o}
+function renderCh(){const bar=$("chbar"),el=$("insp");if(!bar||!el)return;const N=x=>typeof x==="number"?nf.format(Math.round(x)):"–";
+ bar.innerHTML=CH.map(c=>{const o=chData(c);return `<button role="tab" data-ch="${c.k}" aria-selected="${c.k===CHSEL}" style="--cc:${c.c}"><i></i>${esc(c.n)} ${esc(c.paese)}<small>${N(o.views)}</small></button>`}).join("");
+ const c=CH.find(x=>x.k===CHSEL)||CH[0],o=chData(c);el.style.setProperty("--cc",c.c);
+ const top=(o.top||[]).slice().sort((a,b)=>(b.v||0)-(a.v||0)).slice(0,8),mx=Math.max(1,...top.map(r=>r.v||0));
+ const ag=o.at?new Date(o.at).toLocaleString("it-IT",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Rome"}):"";
+ const gp=geoDoc&&Array.isArray(geoDoc.piattaforme)&&c.m==="us"?geoDoc.piattaforme.find(x=>x.k===c.p):null;
+ const geo=gp&&Array.isArray(gp.paesi)&&gp.paesi.length?`<div class="geoi"><h4>Da quali Paesi guardano</h4>${gp.paesi.slice(0,5).map(x=>`<div><span>${esc(x.n)}</span><b>${esc(String(x.p).replace(".",","))}%</b></div>`).join("")}<p class="insn">${esc(gp.periodo||"")}</p></div>`:`<div class="geoi"><h4>Da quali Paesi guardano</h4><p class="insn">${c.m==="it"?"Canale italiano: i Paesi non sono ancora letti.":"Dato non ancora disponibile."}</p></div>`;
+ const tile=(l,v,sm)=>`<div><span>${esc(l)}</span><b>${v}</b>${sm?`<small>${esc(sm)}</small>`:""}</div>`;
+ const list2=top.length?top.map(r=>`<div class="topc"><span>${esc(r.t||"")}</span><b>${N(r.v)}</b><div class="tb"><i style="width:${((r.v||0)/mx*100).toFixed(1)}%"></i></div>${r.lk!=null||r.cm!=null?`<em>${N(+r.lk||0)} mi piace · ${N(+r.cm||0)} commenti</em>`:""}</div>`).join(""):`<p class="insn">Il dettaglio per contenuto non è ancora letto per questo canale: il totale qui sopra viene dal profilo pubblico.</p>`;
+ el.innerHTML=`<div class="insh"><h3>${esc(c.n)} ${esc(c.paese)} · ${esc(c.h)}</h3><a href="${c.u}" target="_blank" rel="noopener">Apri il profilo ↗</a></div><p class="insd">Panoramica dall'apertura del canale${ag?" · aggiornato "+esc(ag):""}</p>
+ <div class="inst4">${tile("Views",N(o.views))}${tile(c.fl,N(o.follower))}${o.reach!=null?tile("Account raggiunti",N(o.reach)):tile("Interazioni",N(o.inter),"mi piace + commenti")}${o.extra?tile(o.extra.lab,N(o.extra.v)):tile("Contenuti",N(o.n))}</div>
+ <div class="insg"><div><h4>Contenuti principali (per views)</h4>${list2}</div>${geo}</div>${o.nota?`<p class="insn">${esc(o.nota)}</p>`:""}`}
+$("chbar").addEventListener("click",e=>{const b=e.target.closest("button[data-ch]");if(!b)return;CHSEL=b.dataset.ch;try{localStorage.setItem("wm-ch",CHSEL)}catch(_){}renderCh()});
+function refresh(){renderTop();renderChk();draw();try{renderGoals()}catch(e){}try{renderCh()}catch(e){console.warn(e)}}
 refresh();
 
 let saving=false;async function save(s){const o=snaps.get(s.id);if(!dbRef||!dbReady||saving||(o&&o.saved))return;saving=true;
@@ -1237,7 +1296,8 @@ const ERR={needs_reauth:"Ricollega Buffer in claude.ai → Impostazioni → Conn
     db.doc("confronto/itusa").onSnapshot(d=>{if(d.exists){itusa=d.data();try{renderItUsa(itusa)}catch(e){console.warn(e)}try{refresh()}catch(e){}}},()=>{});
     db.doc("soldi/resa").onSnapshot(d=>{if(d.exists){try{renderResa(d.data())}catch(e){console.warn(e)}}},()=>{});
     db.doc("dati/funnel").onSnapshot(d=>{if(d.exists){try{renderFunnel(d.data())}catch(e){console.warn(e)}}},()=>{});
-    db.doc("pubblico/paesi").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object")renderGeo(v)}},()=>{});
+    db.doc("pubblico/paesi").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object"){geoDoc=v;renderGeo(v);try{renderCh()}catch(e){}}}},()=>{});
+    db.collection("canali").onSnapshot(q=>{chDocs={};for(const d of q.docs){const v=d.data();if(v&&typeof v==="object")chDocs[d.id]=v}try{renderCh()}catch(e){console.warn(e)}},()=>{});
     db.doc("obiettivi/stato").onSnapshot(d=>{if(d.exists){const v=d.data();if(v&&typeof v==="object"){goal=v;refresh()}}},()=>{});
     tipDb=db;renderTip();
     db.doc("approvare/lista").onSnapshot(d=>{apList=d.exists?d.data():null;try{renderApprova()}catch(e){console.warn(e)}},()=>{});
