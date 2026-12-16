@@ -648,5 +648,158 @@
   "cover_offset_ms": 300,
   "at": "2026-12-20T01:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-club-presentazione-1",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/82a8eb62e31b94a846dbfb97834d0ae3aa78a46f/club/club-risparmio-presentazione.mp4",
+  "caption": "1.378 € in un anno partendo da 1 €. Il Club Risparmio: una sfida al mese, un foglio che fa i conti, un'email il lunedì. Il primo mese è gratis 👉 link in bio (mywealthmath.com, sezione Club).\n\n➕ Segui @wealthmath.it per far crescere i tuoi risparmi.\n\nContenuto educativo, non è consulenza finanziaria. Voce generata con AI.\n\n#risparmio #sfida52settimane #educazionefinanziaria #budget #risparmiare",
+  "cover_offset_ms": 300,
+  "at": "2026-12-16T19:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-club-presentazione-2",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/82a8eb62e31b94a846dbfb97834d0ae3aa78a46f/club/club-risparmio-presentazione.mp4",
+  "caption": "1.378 € in un anno partendo da 1 €. Il Club Risparmio: una sfida al mese, un foglio che fa i conti, un'email il lunedì. Il primo mese è gratis 👉 link in bio (mywealthmath.com, sezione Club).\n\n➕ Segui @wealthmath.it per far crescere i tuoi risparmi.\n\nContenuto educativo, non è consulenza finanziaria. Voce generata con AI.\n\n#risparmio #sfida52settimane #educazionefinanziaria #budget #risparmiare",
+  "cover_offset_ms": 300,
+  "at": "2026-12-23T19:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-club-presentazione-3",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/82a8eb62e31b94a846dbfb97834d0ae3aa78a46f/club/club-risparmio-presentazione.mp4",
+  "caption": "1.378 € in un anno partendo da 1 €. Il Club Risparmio: una sfida al mese, un foglio che fa i conti, un'email il lunedì. Il primo mese è gratis 👉 link in bio (mywealthmath.com, sezione Club).\n\n➕ Segui @wealthmath.it per far crescere i tuoi risparmi.\n\nContenuto educativo, non è consulenza finanziaria. Voce generata con AI.\n\n#risparmio #sfida52settimane #educazionefinanziaria #budget #risparmiare",
+  "cover_offset_ms": 300,
+  "at": "2026-12-30T19:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-oggi",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-1.jpg",
+  "at": "2026-12-16T18:15:00+01:00",
+  "status": "published",
+  "media_id": "17920430349488834",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4053557741071709972",
+  "updated": "2026-12-16T17:22:37+00:00"
+ },
+ {
+  "id": "story-it-club-17",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-1.jpg",
+  "at": "2026-12-17T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-18",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-2.jpg",
+  "at": "2026-12-18T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-19",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-1.jpg",
+  "at": "2026-12-19T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-20",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-2.jpg",
+  "at": "2026-12-20T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-21",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-1.jpg",
+  "at": "2026-12-21T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-22",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-2.jpg",
+  "at": "2026-12-22T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-23",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-1.jpg",
+  "at": "2026-12-23T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-24",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-2.jpg",
+  "at": "2026-12-24T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-25",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-1.jpg",
+  "at": "2026-12-25T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-26",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-2.jpg",
+  "at": "2026-12-26T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-27",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-1.jpg",
+  "at": "2026-12-27T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-28",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-2.jpg",
+  "at": "2026-12-28T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-29",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-1.jpg",
+  "at": "2026-12-29T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-club-30",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-2.jpg",
+  "at": "2026-12-30T08:00:00+01:00",
+  "status": "queued"
  }
 ]
