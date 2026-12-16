@@ -14,7 +14,7 @@ for it in local:
     elif cur.get("status") == "queued" and (it.get("status") != "queued" or it.get("tries", 0) > cur.get("tries", 0)):
         for k in RES:
             if k in it: cur[k] = it[k]
-    if cur is not it and cur.get("status") == "queued" and it.get("status") == "queued":
+    if cur is not None and cur is not it and cur.get("status") == "queued" and it.get("status") == "queued":
         for k in EDIT:
             if k in it: cur[k] = it[k]
 json.dump(remote, open(Q, "w"), indent=1, ensure_ascii=False); open(Q, "a").write("\n")
