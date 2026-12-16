@@ -638,5 +638,15 @@
   "cover_offset_ms": 300,
   "at": "2026-12-21T21:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "d-2026-12-16-card-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/e58fe98e2476427cd6a421f9ba87a89eb6af6c98/shorts/daily/d-2026-12-16-credit-card-interest.mp4",
+  "caption": "$6,678 on a card = $10,069 in interest 💳\n\nHow credit card interest works: at 24% APR, about $134 of the first $150 payment goes to interest. Only $16 touches the debt. Paying $150 a month takes 9+ years.\n\n🔗 How long for YOUR card? Tap the link in our bio (mywealthmath.com/card).\n➕ Follow @mywealthmath for daily money math.\n\nIllustration: 24% APR, fixed payment. Not financial advice.\n\n#creditcarddebt #debtfree #personalfinance #creditcard",
+  "cover_offset_ms": 300,
+  "at": "2026-12-20T01:30:00+01:00",
+  "status": "queued"
  }
 ]
