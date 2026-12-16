@@ -1,0 +1,36 @@
+name: Instagram insights (encrypted)
+on:
+  schedule:
+    - cron: "50 * * * *"
+  push:
+    branches: [main]
+    paths: ["ig-insights/**", ".github/workflows/ig-insights.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: ig-insights
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read Insights and encrypt (only the dashboard routine holds the private key)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_TOKEN_IT: ${{ secrets.IG_TOKEN_IT }}
+        run: |
+          set -e
+          umask 077
+          python3 ig-insights/read_insights.py > /tmp/data.json
+          openssl rand -hex 32 > /tmp/k.bin
+          mkdir -p /tmp/out
+          openssl pkeyutl -encrypt -pubin -inkey ig-insights/pub.pem -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -in /tmp/k.bin -out /tmp/out/key.enc
+          openssl enc -aes-256-cbc -pbkdf2 -salt -pass file:/tmp/k.bin -in /tmp/data.json -out /tmp/out/data.enc
+          rm -f /tmp/data.json /tmp/k.bin
+          cd /tmp/out
+          git init -q -b ig-insights-data
+          git config user.name "wealthmath-bot"; git config user.email "actions@users.noreply.github.com"
+          git add key.enc data.enc
+          git commit -q -m "encrypted insights $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:ig-insights-data
