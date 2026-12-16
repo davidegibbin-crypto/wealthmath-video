@@ -3,16 +3,17 @@
 leaves the runner, so the numbers are readable only by the dashboard routine that holds the private key."""
 import json, os, time, urllib.request, urllib.parse
 
-API = "https://graph.facebook.com/v23.0"
+APIS = ["https://graph.facebook.com/v23.0", "https://graph.instagram.com/v23.0"]
+API = APIS[0]
 ACCOUNTS = {
     "en": (os.environ.get("IG_TOKEN", ""), os.environ.get("IG_USER_ID", "17841467819285817")),
     "it": (os.environ.get("IG_TOKEN_IT", ""), os.environ.get("IG_USER_ID_IT", "17841480346360482")),
 }
 
 
-def get(path, token, **params):
+def get(path, token, api=None, **params):
     params["access_token"] = token
-    url = f"{API}/{path}?" + urllib.parse.urlencode(params)
+    url = f"{api or API}/{path}?" + urllib.parse.urlencode(params)
     try:
         with urllib.request.urlopen(url, timeout=60) as r:
             return json.load(r)
@@ -28,8 +29,35 @@ def metric_values(data):
     return out
 
 
+def permissions(token):
+    out = {}
+    for api in APIS:
+        try:
+            d = get("me/permissions", token, api=api)
+            out[api.split("/")[2]] = [p["permission"] for p in d.get("data", []) if p.get("status") == "granted"]
+        except RuntimeError as e:
+            out[api.split("/")[2]] = "err " + str(e)[:120]
+    return out
+
+
+def pick_api(token, ig):
+    """Use the host where media insights work for this token (Facebook-login or Instagram-login token)."""
+    global API
+    for api in APIS:
+        try:
+            first = get(f"{ig}/media", token, api=api, fields="id", limit=1).get("data", [])
+            if first:
+                get(f"{first[0]['id']}/insights", token, api=api, metric="views")
+            API = api
+            return api
+        except RuntimeError:
+            continue
+    API = APIS[0]
+    return None
+
+
 def account(token, ig):
-    res = {"errors": []}
+    res = {"errors": [], "permissions": permissions(token), "api": pick_api(token, ig)}
     prof = get(ig, token, fields="username,followers_count,media_count")
     res.update(username=prof.get("username"), followers=prof.get("followers_count"), mediaCount=prof.get("media_count"))
     media, url_args = [], dict(fields="id,caption,timestamp,media_product_type,media_type,permalink", limit=50)
