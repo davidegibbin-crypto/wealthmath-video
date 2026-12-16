@@ -27,10 +27,17 @@ jobs:
             git fetch --depth=1 origin claude/project-thread-wj8lhz && git show FETCH_HEAD:ig-queue/inbox.json > /tmp/inbox.json || echo "[]" > /tmp/inbox.json
             python3 ig-queue/merge_inbox.py /tmp/inbox.json
             python3 ig-queue/publish.py ${{ github.event.inputs.mode }}
-            git add ig-queue/queue.json
-            if ! git diff --cached --quiet; then
-              git commit -q -m "ig-queue: status update"
-              for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
+            # save results; if main moved meanwhile, re-apply them on the latest main (never lose a "published")
+            if ! git diff --quiet ig-queue/queue.json; then
+              cp ig-queue/queue.json /tmp/local.json
+              for i in 1 2 3 4 5; do
+                git fetch -q origin main && git reset -q --hard origin/main
+                python3 ig-queue/keep_status.py /tmp/local.json
+                git add ig-queue/queue.json
+                git diff --cached --quiet && break
+                git commit -q -m "ig-queue: status update" && git push -q origin HEAD:main && break
+                sleep 5
+              done
             fi
             [ -n "${{ github.event.inputs.mode }}" ] && break
             w=$(python3 ig-queue/next_wait.py $end)
