@@ -24,6 +24,9 @@ jobs:
           git config user.name "wealthmath-bot"; git config user.email "actions@users.noreply.github.com"
           end=$(( $(date +%s) + 300*60 ))
           while :; do
+            # always start a pass from the LATEST main: actions/checkout gives the commit the run was triggered on,
+            # which is stale when the run waited behind another one (16/12: it28 Reel published twice that way)
+            git fetch -q origin main && git reset -q --hard origin/main
             git fetch --depth=1 origin claude/project-thread-wj8lhz && git show FETCH_HEAD:ig-queue/inbox.json > /tmp/inbox.json || echo "[]" > /tmp/inbox.json
             python3 ig-queue/merge_inbox.py /tmp/inbox.json
             python3 ig-queue/publish.py ${{ github.event.inputs.mode }}
