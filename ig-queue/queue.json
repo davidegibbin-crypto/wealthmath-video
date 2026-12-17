@@ -989,5 +989,15 @@
   "cover_offset_ms": 300,
   "at": "2026-12-20T19:00:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "d-2026-12-17-mortgage-rates-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/8f9faf5809441beb761ae780351635c1ed008a01/shorts/daily/d-2026-12-17-mortgage-rates.mp4",
+  "caption": "Same $400K house. 1% on the rate = $95,600 🏠\n\nHow interest rates change your mortgage: at 7.23% the payment is $2,723 a month, at 6.23% it's $2,458. Every point is about $265 a month for 30 years.\n\n🔗 What's YOUR payment? Tap the link in our bio (mywealthmath.com/rates).\n➕ Follow @mywealthmath for daily money math.\n\nIllustration: 30-year fixed, principal + interest only. Not financial advice.\n\n#mortgage #mortgagerates #homebuying #personalfinance",
+  "cover_offset_ms": 300,
+  "at": "2026-12-21T01:30:00+01:00",
+  "status": "queued"
  }
 ]
