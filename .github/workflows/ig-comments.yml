@@ -1,0 +1,32 @@
+name: Instagram comments
+on:
+  schedule:
+    - cron: "20 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: ig-comments
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send queued replies, save open comments
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_TOKEN_IT: ${{ secrets.IG_TOKEN_IT }}
+        run: |
+          git config user.name "wealthmath-bot"; git config user.email "actions@users.noreply.github.com"
+          git fetch -q origin main && git reset -q --hard origin/main
+          git fetch --depth=1 origin claude/project-thread-wj8lhz && git show FETCH_HEAD:ig-comments/replies.json > /tmp/replies.json || echo "[]" > /tmp/replies.json
+          python3 ig-comments/comments.py /tmp/replies.json
+          cp ig-comments/*.json /tmp/ 2>/dev/null || true
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/sent.json /tmp/open-*.json ig-comments/ 2>/dev/null || true
+            git add ig-comments/
+            git diff --cached --quiet && break
+            git commit -q -m "ig-comments: update" && git push -q origin HEAD:main && break
+            sleep 5
+          done
