@@ -528,5 +528,45 @@
   "cover_offset_ms": 300,
   "at": "2026-12-28T13:00:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-it53-sp500-parte-1-100-euro-25-anni",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/798582f5f99880f1c18c8e446d28b30c0cd8cd1e/tiktok-it/it53-sp500-parte-1-100-euro-25-anni.mp4",
+  "caption": "100 € al mese sull'S&P 500 per 25 anni: 51.413 €, 81.007 € o 112.112 € (ipotesi 4%, 7%, 9%). Tu quale scenario scegli? Scrivi 4, 7 o 9 nei commenti 👇\n➕ Segui @wealthmath.it per la parte 2: S&P 500 o MSCI World?\n\n🎬 Il video completo è sul canale YouTube WealthMath Italia.\n🔗 Con la tua cifra: mywealthmath.com, sezione PAC (link in bio)\n\nRendimenti ipotetici, prima di tasse e costi. I rendimenti passati non garantiscono quelli futuri. Spiegazione degli indici, non è un consiglio di investimento. Voce generata con AI.\n\n#pac #sp500 #investire #interessecomposto #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-28T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it54-sp500-parte-2-msci-world",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/798582f5f99880f1c18c8e446d28b30c0cd8cd1e/tiktok-it/it54-sp500-parte-2-msci-world.mp4",
+  "caption": "S&P 500 o MSCI World? Nell'MSCI World gli USA pesano già circa il 70%. Tu quale preferisci? Scrivilo nei commenti 👇\n➕ Segui @wealthmath.it per la parte 3: i mercati emergenti.\n\n🎬 Il video completo è sul canale YouTube WealthMath Italia.\n🔗 Con la tua cifra: mywealthmath.com, sezione PAC (link in bio)\n\nRendimenti ipotetici, prima di tasse e costi. I rendimenti passati non garantiscono quelli futuri. Spiegazione degli indici, non è un consiglio di investimento. Voce generata con AI.\n\n#pac #sp500 #msciworld #investire #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-29T13:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it55-sp500-parte-3-mercati-emergenti",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/798582f5f99880f1c18c8e446d28b30c0cd8cd1e/tiktok-it/it55-sp500-parte-3-mercati-emergenti.mp4",
+  "caption": "Mercati emergenti: circa 1.200 aziende di 24 paesi, più crescita possibile ma più scossoni. Ti interessano? Scrivi EMERGENTI nei commenti 👇\n➕ Segui @wealthmath.it per la prossima serie.\n\n🎬 Il video completo è sul canale YouTube WealthMath Italia.\n🔗 Con la tua cifra: mywealthmath.com, sezione PAC (link in bio)\n\nRendimenti ipotetici, prima di tasse e costi. I rendimenti passati non garantiscono quelli futuri. Spiegazione degli indici, non è un consiglio di investimento. Voce generata con AI.\n\n#pac #mercatiemergenti #investire #etf #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-29T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-trailer-youtube-1",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/23dd9f5d1cb9e3b77c66f2cc37b3e97648337f71/trailer-it/trailer-wealthmath-italia-social.mp4",
+  "caption": "Ogni settimana un video lungo su PAC, risparmio e pensione, con i calcoli veri 🎬\n➕ Cerca WealthMath Italia su YouTube e iscriviti.\n\nContenuto educativo, non è consulenza finanziaria. Voce generata con AI.\n\n#youtube #educazionefinanziaria #risparmio #pac #investire",
+  "cover_offset_ms": 300,
+  "at": "2026-12-20T19:00:00+01:00",
+  "status": "queued"
  }
 ]
