@@ -1079,5 +1079,15 @@
   "cover_offset_ms": 300,
   "at": "2026-12-21T13:00:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "d-2026-12-19-how-401k-works-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/1bed73d8319d31b8da4c165c1170339ec10e1d44/shorts/daily/d-2026-12-19-how-401k-works.mp4",
+  "caption": "$5,000 in your 401(k) before Dec 31 = $40,582 in 30 years 💰\n\nHow a 401(k) works: your paycheck fills it before you see the money, and a traditional 401(k) skips income tax today (22% bracket: $5,000 in = about $1,100 less tax). 2026 limit $24,500, paychecks dated by Dec 31.\n\n🔗 What does YOUR money become? Tap the link in our bio (mywealthmath.com/401k).\n➕ Follow @mywealthmath for daily money math.\n\nIllustration: 7% a year, monthly compounding, taxes due at withdrawal. Not financial advice.\n\n#401k #retirement #investing #personalfinance",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T01:30:00+01:00",
+  "status": "queued"
  }
 ]
