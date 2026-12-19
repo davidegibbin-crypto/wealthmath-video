@@ -546,7 +546,10 @@
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2e3b1810a316fe439bcb48cfdf50464bca4625e2/stories-prodotti/it-guida-2.jpg",
   "at": "2026-12-19T21:15:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "18058614122671751",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4055818862213963685",
+  "updated": "2026-12-19T20:15:05+00:00"
  },
  {
   "id": "story-prod-it-planner-2",
