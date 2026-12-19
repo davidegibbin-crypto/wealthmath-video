@@ -484,7 +484,10 @@
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/d63f614742110530497d3947c7134a63f57f096a/stories-prodotti/en-debt-1.jpg",
   "at": "2026-12-19T01:45:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "18452521807134580",
+  "permalink": "https://www.instagram.com/stories/mywealthmath/4055229974314917455",
+  "updated": "2026-12-19T00:45:04+00:00"
  },
  {
   "id": "story-prod-en-retire-1",
