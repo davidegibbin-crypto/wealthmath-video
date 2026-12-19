@@ -1036,5 +1036,15 @@
   "at": "2026-12-22T01:30:00+01:00",
   "status": "queued",
   "source": "short16 copy (social thread)"
+ },
+ {
+  "id": "s17-by-age-reel",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/983c457b7a42d5fb59de0a222a5883831f532ece/shorts/17-l-by-age.mp4",
+  "caption": "Median net worth by age (Federal Reserve, 2025 data): under 35 $33K, 35-44 $156K, 45-54 $254K, 55-64 $412K, 65-74 $431K, 75+ $505K. Ahead or behind for your age? Tap the link in our bio (mywealthmath.com/rank). Not financial advice. #networth #personalfinance #401k #money",
+  "cover_offset_ms": 300,
+  "at": "2026-12-23T01:30:00+01:00",
+  "status": "queued",
+  "source": "short17 copy (social thread)"
  }
 ]
