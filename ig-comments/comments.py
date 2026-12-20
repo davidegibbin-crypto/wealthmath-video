@@ -18,9 +18,9 @@ MAX_PER_RUN = 8  # never in bulk
 KEYWORDS = {
     "it": {
         "BUDGET": {
-            "dm": "Ciao! Ecco i fogli gratis 50/30/20 e Sfida 100 buste: https://mywealthmath.com/it/buste \nSegui @wealthmath.it per le prossime puntate della serie 💶",
+            "dm": "Ciao! Ecco i fogli gratis 50/30/20 e Sfida 100 buste: https://mywealthmath.com/it/buste \nSe preferisci il quaderno Budget 2027 già pronto (4,99 €): https://payhip.com/b/UOqBm \nSegui @wealthmath.it per le prossime puntate della serie 💶",
             "public_ok": "Ti ho scritto in privato con il link ai fogli gratis 📩",
-            "public_fallback": "Eccolo, gratis: mywealthmath.com/it/buste (fogli 50/30/20 e Sfida 100 buste) 💶",
+            "public_fallback": "Ecco i fogli gratis 50/30/20 e Sfida 100 buste: mywealthmath.com/it/buste 💶 Se preferisci il quaderno Budget 2027 già pronto (4,99 €): payhip.com/b/UOqBm",
         },
     },
 }
