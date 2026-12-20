@@ -1499,5 +1499,15 @@
   "caption": "",
   "at": "2027-01-04T13:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "s18-average-reel",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/983c457b7a42d5fb59de0a222a5883831f532ece/shorts/18-m-average.mp4",
+  "caption": "The average American household is worth about $1.24 million. The median has $215,900: less than a fifth of the average (Fed SCF 2025). Compare yourself to the median for your age: tap the link in our bio (mywealthmath.com/rank). Not financial advice. #networth #personalfinance #money #401k",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T01:30:00+01:00",
+  "status": "queued",
+  "source": "short18 copy (social thread)"
  }
 ]
