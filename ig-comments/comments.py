@@ -127,6 +127,14 @@ def open_comments(acc, sent):
 
 def main():
     sent = load(SENT, {})
+    if os.environ.get("IG_DEBUG"):
+        for acc in KEYWORDS:
+            pt = page_token(acc)
+            print(acc, "page token:", "ok page " + pt[0] if pt else "missing")
+            try:
+                print(acc, "token perms:", [p["permission"] for p in call("GET", "me/permissions", ACCOUNTS[acc][0]).get("data", []) if p.get("status") == "granted"])
+            except Exception as e:
+                print(acc, "perms error", str(e)[:200])
     send(load(sys.argv[1] if len(sys.argv) > 1 else "/tmp/replies.json", []), sent)
     json.dump(sent, open(SENT, "w"), indent=1, ensure_ascii=False)
     for acc in ACCOUNTS:
