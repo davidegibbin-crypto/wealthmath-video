@@ -930,7 +930,10 @@
   "caption": "Primo lavoro dopo il 1° luglio 2026? Hai 60 giorni per decidere dove va il TFR: se non scegli, va in automatico al fondo pensione del tuo contratto. E dal fondo non si torna in azienda.\n\n➕ Segui @wealthmath.it: nella parte 2 quanto TFR maturi in un anno.\n\n🔗 Link in bio (mywealthmath.com)\n📘 Kit Pensione e TFR (guida + foglio): mywealthmath.com/it/kit\n\nEsempio indicativo, regole verificate a dicembre 2026. Non è consulenza finanziaria. Voce generata con AI.\n\n#TFR #fondopensione #lavoro #educazionefinanziaria #risparmio",
   "cover_offset_ms": 300,
   "at": "2026-12-20T16:00:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "17918575920476337",
+  "permalink": "https://www.instagram.com/reel/DhLLMWzS6zx/",
+  "updated": "2026-12-20T15:00:05+00:00"
  },
  {
   "id": "ig-it-it50-10mila-parte-1-conto-deposito",
@@ -1173,6 +1176,38 @@
   "caption": "320 € il giorno stesso dello stipendio, con un bonifico automatico verso un conto separato: in 5 anni, ipotizzando il 6%, circa 22.300 €. E 100.000 € in circa 15 anni e 9 mesi.\n➕ Segui @wealthmath.it: la prossima serie.\n\nLo imposti questo mese? Scrivi FATTO nei commenti 👇\n🔗 Con il TUO stipendio? Lo scopri su mywealthmath.com: link in bio.\n\nSimulazione ipotetica al 6% annuo lordo, non garantita. Non è consulenza finanziaria. Voce generata con AI.\n\n#risparmio #bonifico #stipendio #educazionefinanziaria #soldi",
   "cover_offset_ms": 300,
   "at": "2026-12-27T17:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-quaderni-2027-1",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/167a6c5553e8b7ee6434115f60f6b6b0a8e7e6c9/stories-prodotti/video/storia-quaderni-2027.mp4",
+  "at": "2026-12-20T16:15:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-quaderni-2027-2",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/167a6c5553e8b7ee6434115f60f6b6b0a8e7e6c9/stories-prodotti/video/storia-quaderni-2027.mp4",
+  "at": "2026-12-20T21:15:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-quaderni-2027-3",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/167a6c5553e8b7ee6434115f60f6b6b0a8e7e6c9/stories-prodotti/video/storia-quaderni-2027.mp4",
+  "at": "2026-12-21T20:45:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-quaderni-2027-4",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/167a6c5553e8b7ee6434115f60f6b6b0a8e7e6c9/stories-prodotti/video/storia-quaderni-2027.mp4",
+  "at": "2026-12-22T20:45:00+01:00",
   "status": "queued"
  }
 ]
