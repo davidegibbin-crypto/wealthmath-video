@@ -16,6 +16,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_TOKEN_IT: ${{ secrets.IG_TOKEN_IT }}
+          IG_DEBUG: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: |
           git config user.name "wealthmath-bot"; git config user.email "actions@users.noreply.github.com"
           git fetch -q origin main && git reset -q --hard origin/main

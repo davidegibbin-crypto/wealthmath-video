@@ -117,6 +117,7 @@ def open_comments(acc, sent):
         if datetime.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")) < since: continue
         if not m.get("comments_count"): continue
         cs = call("GET", f"{m['id']}/comments", tok, fields="id,text,username,timestamp,replies{id,username,text}", limit="50").get("data", [])
+        if os.environ.get("IG_DEBUG"): print(acc, m.get("permalink"), m.get("comments_count"), [(c.get("username"), (c.get("text") or "")[:20]) for c in cs])
         for c in cs:
             if c.get("username") == me or c["id"] in sent: continue
             if any(x.get("username") == me for x in (c.get("replies") or {}).get("data", [])): continue
