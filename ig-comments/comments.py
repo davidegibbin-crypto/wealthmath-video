@@ -12,6 +12,69 @@ ACCOUNTS = {"it": (os.environ.get("IG_TOKEN_IT", ""), "17841480346360482", "weal
 D = os.path.dirname(__file__)
 SENT = os.path.join(D, "sent.json")
 MAX_PER_RUN = 8  # never in bulk
+# Keyword comments (Davide/riunione italiana 20/12): who comments the word gets the link in a private reply
+# (Instagram "private reply" to a comment, 1 per comment, within 7 days) + a short public reply.
+# If the private reply is not allowed, the public reply carries the short link instead.
+KEYWORDS = {
+    "it": {
+        "BUDGET": {
+            "dm": "Ciao! Ecco i fogli gratis 50/30/20 e Sfida 100 buste: https://mywealthmath.com/it/buste \nSegui @wealthmath.it per le prossime puntate della serie 💶",
+            "public_ok": "Ti ho scritto in privato con il link ai fogli gratis 📩",
+            "public_fallback": "Eccolo, gratis: mywealthmath.com/it/buste (fogli 50/30/20 e Sfida 100 buste) 💶",
+        },
+    },
+}
+_PAGE = {}
+
+def page_token(acc):
+    """Page id + page token of the Facebook Page linked to the IG account (needed for private replies)."""
+    if acc in _PAGE: return _PAGE[acc]
+    tok, ig, _ = ACCOUNTS[acc]
+    _PAGE[acc] = None
+    try:
+        for pg in call("GET", "me/accounts", tok, fields="id,access_token,instagram_business_account", limit="50").get("data", []):
+            if (pg.get("instagram_business_account") or {}).get("id") == ig:
+                _PAGE[acc] = (pg["id"], pg["access_token"]); break
+    except Exception as e:
+        print(acc, "page token error", str(e)[:200])
+    return _PAGE[acc]
+
+def private_reply(acc, cid, text):
+    pt = page_token(acc)
+    if not pt: raise RuntimeError("no page token")
+    pid, ptok = pt
+    return call("POST", f"{pid}/messages", ptok, recipient=json.dumps({"comment_id": cid}),
+                message=json.dumps({"text": text}))
+
+def keyword_of(acc, text):
+    words = "".join(ch if ch.isalnum() else " " for ch in (text or "").upper()).split()
+    if not words or len(words) > 4: return None  # only short "BUDGET" style comments, not discussions
+    for k in KEYWORDS.get(acc, {}):
+        if k in words: return k
+    return None
+
+def handle_keywords(acc, comments, sent):
+    """Auto-answers open comments that contain a keyword. Returns the ids handled."""
+    done, n = set(), 0
+    tok = ACCOUNTS[acc][0]
+    for c in comments:
+        k = keyword_of(acc, c.get("text"))
+        if not k or n >= MAX_PER_RUN: continue
+        cfg, cid = KEYWORDS[acc][k], c["comment_id"]
+        rec = {"at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "keyword": k}
+        try:
+            r = private_reply(acc, cid, cfg["dm"]); rec["dm"] = r.get("message_id") or r.get("id") or "ok"
+            pub = cfg["public_ok"]
+        except Exception as e:
+            print(acc, "private reply error", cid, str(e)[:200]); rec["dm_error"] = str(e)[:200]
+            pub = cfg["public_fallback"]
+        try:
+            rec["reply_id"] = call("POST", f"{cid}/replies", tok, message=pub)["id"]; rec["text"] = pub
+        except Exception as e:
+            print(acc, "keyword public reply error", cid, str(e)[:200]); rec["error"] = str(e)[:200]
+        sent[cid] = rec; done.add(cid); n += 1
+        print(acc, "keyword", k, cid, "dm" if "dm" in rec else "public only")
+    return done
 
 def call(method, path, token, **params):
     params["access_token"] = token
@@ -71,6 +134,11 @@ def main():
         except Exception as e:
             print(acc, "read error", str(e)[:200]); continue
         if o is None: continue
+        if KEYWORDS.get(acc):
+            done = handle_keywords(acc, o, sent)
+            if done:
+                o = [c for c in o if c["comment_id"] not in done]
+                json.dump(sent, open(SENT, "w"), indent=1, ensure_ascii=False)
         json.dump({"checked": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "open": o},
                   open(os.path.join(D, f"open-{acc}.json"), "w"), indent=1, ensure_ascii=False)
         print(acc, len(o), "open comments")
