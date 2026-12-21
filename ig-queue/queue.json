@@ -1600,5 +1600,15 @@
   "caption": "",
   "at": "2026-12-26T17:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "d-2026-12-21-social-security-cola-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b4d31d180fc4812c37e709e984e25d4659be8dc7/shorts/daily/d-2026-12-21-social-security-cola.mp4",
+  "caption": "Social Security: $2,095 → $2,170 in January 📬\n\nHow the COLA works: SSA measures inflation from July to September and raises every check by the same %. For 2027 it's 3.6%: your check x 1.036. Paid Jan 13, 20 or 27 depending on your birthday.\n\n🔗 What's YOUR new check? Tap the link in our bio (mywealthmath.com/cola).\n➕ Follow @mywealthmath for daily money math.\n\nSource: SSA. Not financial advice.\n\n#socialsecurity #retirement #personalfinance #financialliteracy",
+  "cover_offset_ms": 300,
+  "at": "2026-12-26T01:30:00+01:00",
+  "status": "queued"
  }
 ]
