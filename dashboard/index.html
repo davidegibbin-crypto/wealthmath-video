@@ -594,7 +594,7 @@ body.soloit #crumb{display:none}#tuttobtn{display:block;margin:0 auto;padding:10
   <div class="stats" id="azstats"></div>
   <div class="panel" id="aztrend" hidden></div>
   <div class="ov">
-    <div><div class="ovh"><h2>Reparti</h2><small>Ogni reparto ha un responsabile esperto con il suo KPI; la domenica una riga per responsabile.</small></div><div id="azalm"></div><div class="reps" id="azreps"></div></div>
+    <div><div class="ovh"><h2>Reparti</h2><small>Prima l'Italia: ogni reparto mostra il KPI italiano, gli USA restano come riferimento. Una riga per responsabile la domenica.</small></div><div id="azalm"></div><div class="reps" id="azreps"></div></div>
     <div class="side"><div class="panel" id="azsfida" hidden></div><div class="panel" id="azresa" hidden></div><div class="panel itus" id="azitusa" hidden></div><div class="mon" id="azmon"></div><div class="panel" id="azdon"></div><div class="panel" id="azfun" hidden></div><div class="panel" id="azgeo"></div><div class="panel meet" id="azmeet"></div></div>
   </div>
 </section>
@@ -1117,16 +1117,17 @@ renderAgenda();
 let riun=null,briefs=[],contaDoc=null,funDoc=null;var azT=0;
 function azSoon(){clearTimeout(azT);azT=setTimeout(()=>{try{renderAzienda()}catch(e){console.warn(e)}},40)}
 const REP=[
- {k:"sito",p:"sito",ic:"🌐",n:"Sito e SEO",c:"#2563eb",cov:"Pagine, calcolatori, email",ar:["sito"],boss:"SEO & CRO Manager"},
- {k:"video",p:"social",ic:"🎬",n:"Video USA",c:"#e0312b",cov:"YouTube, TikTok, Instagram USA",ar:["video","social"],boss:"YouTube Strategist"},
  {k:"socialit",p:"",ic:"🇮🇹",n:"Social Italia",c:"#16a34a",cov:"Instagram, TikTok, YouTube Italia",ar:["social"],boss:"Social media manager italiano"},
+ {k:"sito",p:"sito",ic:"🌐",n:"Sito e SEO",c:"#2563eb",cov:"Pagine, calcolatori, email",ar:["sito"],boss:"SEO & CRO Manager"},
  {k:"negozio",p:"vendite",ic:"🛍️",n:"Negozio",c:"#f1641e",cov:"Etsy, Payhip, Club, email",ar:["vendite"],boss:"E-commerce Manager"},
  {k:"dati",p:"",ic:"📊",n:"Dati",c:"#7c3aed",cov:"Dashboard e Analytics",ar:["piano"],boss:"Data Analyst"},
- {k:"amm",p:"affiliazioni",ic:"💼",n:"Amministrazione",c:"#059669",cov:"Contabilità e affiliazioni",ar:["soldi"],boss:"Controller"}];
+ {k:"amm",p:"affiliazioni",ic:"💼",n:"Amministrazione",c:"#059669",cov:"Contabilità e affiliazioni",ar:["soldi"],boss:"Controller"},
+ {k:"video",p:"social",ic:"🎬",n:"Video USA (riferimento)",c:"#e0312b",cov:"YouTube, TikTok, Instagram USA",ar:["video","social"],boss:"YouTube Strategist"}];
+function cdoc(k){try{return chDocs[k]||null}catch(e){return null}}
 function itF(){const R=(((typeof itusa!=="undefined"&&itusa)||{}).righe)||[];let f=0,v=0;R.forEach(r=>{const x=r.it||{};f+=Number(x.follower)||0;v+=Number(x.views)||0});return {f,v,r:v?f/v*1000:0}}
 function wkAlarms(){const A=[],td=todayStr(),dk=n=>{const d=new Date();d.setDate(d.getDate()-n);return d.toISOString().slice(0,10)};
   const chk3=(nome,w1,w0,u)=>{if(w0>=10&&w1<w0*0.7)A.push({nome,w1,w0,pct:Math.round((1-w1/w0)*100),u})};
-  try{const L=mList();if(L.length>2){const cur=L[L.length-1],at=ms=>[...L].reverse().find(s=>s.ts<=ms);const s7=at(cur.ts-7*864e5),s14=at(cur.ts-14*864e5);if(s7&&s14)chk3("Views USA",cur.tot-s7.tot,s7.tot-s14.tot,"views")}}catch(e){}
+  try{const L=mList();if(L.length>2){const cur=L[L.length-1],at=ms=>[...L].reverse().find(s=>s.ts<=ms);const s7=at(cur.ts-7*864e5),s14=at(cur.ts-14*864e5);if(s7&&s14)chk3("Views USA (riferimento)",cur.tot-s7.tot,s7.tot-s14.tot,"views")}}catch(e){}
   try{const G=visG();const sum=(a,b)=>G.filter(g=>g.d>dk(b)&&g.d<=dk(a)).reduce((x,g)=>x+g.s,0);chk3("Visite al sito",sum(0,7),sum(7,14),"visite")}catch(e){}
   try{const S=(funDoc&&Array.isArray(funDoc.storia))?funDoc.storia.slice().sort((a,b)=>a.d<b.d?-1:1):[];const at=d=>[...S].reverse().find(x=>x.d<=d);const a0=S[S.length-1],a7=at(dk(7)),a14=at(dk(14));if(a0&&a7&&a14&&a14.d<=dk(13))chk3("Visite dai link dei video",(a0.sessioni||0)-(a7.sessioni||0),(a7.sessioni||0)-(a14.sessioni||0),"visite")}catch(e){}
   return A}
@@ -1165,11 +1166,11 @@ function renderAzienda(){if(!$("azreps"))return;
   $("azstats").innerHTML=ST.map(([i,l,v,s,sp,col])=>`<div class="stat" style="--c:${col}"><div class="sl"><i aria-hidden="true">${i}</i>${esc(l)}</div><div class="sv">${esc(v)}</div>${sp}<small>${s}</small></div>`).join("");
   const S=(t,col)=>[t,col],ok="#15803d",wa="#d97706";
   const R={
-   sito:{s:em>0?S("In crescita",ok):S("Da spingere",wa),k:[[nf.format(v7),"visite in 7 giorni"],[nf.format(em),"iscritti email"],[nf.format(Number(sx.viste)||0),"pagine viste (28 giorni)"]],pg:[Number(sx.sessioni)||0,3000,"visite in 28 giorni, obiettivo 3.000 al mese entro il 31/3"],kpi:`Visite al mese: ${nf.format(Number(sx.sessioni)||0)} su 3.000`},
-   video:{s:d24>0?S("In crescita",ok):S("Fermo",wa),k:[[nf.format(cur.tot),"views totali"],[(d24>0?"+":"")+nf.format(d24),"ultime 24 ore"],[nf.format(fol),"follower"]],pg:[Number(goal.iscritti)||0,1000,"iscritti YouTube su 1.000 (Partner Program)"],kpi:`Iscritti ${nf.format(Number(goal.iscritti)||0)} su 1.000 · ore di visione ${String(goal.oreVisione==null?"–":goal.oreVisione).replace(".",",")} verso il Partner Program`},
-   negozio:{s:ord>0?S("Vende",ok):S("Da spingere",wa),k:[[nf.format(ev),"visite alle inserzioni"],[nf.format(ord),"ordini"],[nf.format(np),"prodotti"]],pg:[ev,100,"visite su 100 entro il 31/12"],kpi:`Vendite ${nf.format(ord)} · ${eur.format(me)} questo mese (obiettivo 100 €/mese entro il 31/3)`},
-   socialit:(()=>{const q=itF();return {s:q.f>0?S("In crescita",ok):S("Da spingere",wa),k:[[nf.format(q.v),"views Italia"],[nf.format(q.f),"follower Italia"],[q.r.toLocaleString("it-IT",{maximumFractionDigits:1}),"follower ogni 1.000 views"]],kpi:`Follower ogni 1.000 views: ${q.r.toLocaleString("it-IT",{maximumFractionDigits:1})}`}})(),
-   dati:{s:c.ok===false?S("Problema","#dc2626"):age>3?S("In ritardo",wa):S("Tutto collegato",ok),k:[[fmtH(c.checkedAt),"ultimo controllo"],["7","fonti lette"],[nf.format(L.length),"punti salvati"]],kpi:(()=>{const fv=funDoc&&funDoc.video?Number(funDoc.video.sessioni)||0:0;return `Catena USA: ${nf.format(cur.tot)} views → ${nf.format(fv)} visite dai link → ${nf.format(em)} email → ${nf.format(ord)} vendite`})()},
+   sito:{s:em>0?S("In crescita",ok):S("Da spingere",wa),k:[[nf.format(v7),"visite in 7 giorni"],[nf.format(em),"iscritti email"],[nf.format(Number(sx.viste)||0),"pagine viste (28 giorni)"]],pg:[Number(sx.sessioni)||0,3000,"visite in 28 giorni, obiettivo 3.000 al mese entro il 31/3"],kpi:(()=>{const si=cdoc("sitoit"),it=si&&typeof si.utenti==="number"?si.utenti:(itusa&&itusa.sito&&typeof itusa.sito.it==="number"?itusa.sito.it:0);return `Italia: ${nf.format(it)} visitatori su /it/ (28 giorni) · USA, solo riferimento: ${nf.format(Number(sx.sessioni)||0)} visite su 3.000`})()},
+   video:{s:d24>0?S("In crescita",ok):S("Fermo",wa),k:[[nf.format(cur.tot),"views totali"],[(d24>0?"+":"")+nf.format(d24),"ultime 24 ore"],[nf.format(fol),"follower"]],pg:[Number(goal.iscritti)||0,1000,"iscritti YouTube su 1.000 (Partner Program)"],kpi:`Solo riferimento, nessuna nuova proposta: iscritti ${nf.format(Number(goal.iscritti)||0)} su 1.000 · ore di visione ${String(goal.oreVisione==null?"–":goal.oreVisione).replace(".",",")} verso il Partner Program`},
+   negozio:{s:ord>0?S("Vende",ok):S("Da spingere",wa),k:[[nf.format(ev),"visite alle inserzioni"],[nf.format(ord),"ordini"],[nf.format(np),"prodotti"]],pg:[ev,100,"visite su 100 entro il 31/12"],kpi:(()=>{const vd=cdoc("venditeit"),pr=vd&&Array.isArray(vd.prodotti)?vd.prodotti:[],oi=pr.reduce((a,p)=>a+(+p.ordini||0),0),ei=pr.reduce((a,p)=>a+(+p.eur||0),0);return `Italia (Payhip): ${nf.format(oi)} vendite · ${eur.format(ei)} · Etsy USA, riferimento: ${nf.format(ord)} vendite (obiettivo 100 €/mese entro il 31/3)`})()},
+   socialit:(()=>{const q=itF();return {s:q.f>0?S("In crescita",ok):S("Da spingere",wa),k:[[nf.format(q.v),"views Italia"],[nf.format(q.f),"follower Italia"],[q.r.toLocaleString("it-IT",{maximumFractionDigits:1}),"follower ogni 1.000 views"]],kpi:`Follower ogni 1.000 views: ${q.r.toLocaleString("it-IT",{maximumFractionDigits:1})} · iscritti YouTube Italia: ${nf.format(Number((cdoc("ytit")||{}).follower)||0)}`}})(),
+   dati:{s:c.ok===false?S("Problema","#dc2626"):age>3?S("In ritardo",wa):S("Tutto collegato",ok),k:[[fmtH(c.checkedAt),"ultimo controllo"],["7","fonti lette"],[nf.format(L.length),"punti salvati"]],kpi:(()=>{const fv=funDoc&&funDoc.video?Number(funDoc.video.sessioni)||0:0;const q=itF(),si=cdoc("sitoit"),it=si&&typeof si.utenti==="number"?si.utenti:(itusa&&itusa.sito&&typeof itusa.sito.it==="number"?itusa.sito.it:0),vd=cdoc("venditeit"),oi=(vd&&Array.isArray(vd.prodotti)?vd.prodotti:[]).reduce((a,p)=>a+(+p.ordini||0),0);return `Catena Italia: ${nf.format(q.v)} views → ${nf.format(it)} visitatori /it/ → email IT → ${nf.format(oi)} vendite · USA (riferimento): ${nf.format(cur.tot)} views → ${nf.format(fv)} visite dai link`})()},
    amm:{s:inc>0?S("Primo incasso",ok):S("In attesa","#7c3aed"),k:[[eur.format(inc),"entrate"],[nf.format(aok),"affiliazioni ok"],[nf.format(ano),"rifiutate"]],pg:[me,1000,"€ questo mese, su 1.000 € del primo traguardo"],kpi:(()=>{const cd=contaDoc||{},sp=Number(cd.spese)||0,gu=(Number(cd.ricavi)||0)-(Number(cd.commissioni)||0);return `Speso ${eur.format(sp)} · guadagnato ${eur.format(gu)} · tetto pubblicità 100 €/mese`})()}};
   const ns=nextSun().toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"short"});
   $("azalm").innerHTML=almHtml();$("azreps").innerHTML=REP.map(r=>{const x=R[r.k],e=r.k==="dati"?null:nextEv(r.ar);
@@ -1285,7 +1286,7 @@ $("chbar").addEventListener("click",e=>{const b=e.target.closest("button[data-ch
 let ITSEL=(()=>{try{return localStorage.getItem("wm-itsel")||"pan"}catch(e){return "pan"}})();
 function renderIT(){const B=$("itbody"),NV=$("itnav");if(!B||!NV)return;try{$("italm").innerHTML=almHtml()}catch(e){}const N=x=>typeof x==="number"?nf.format(Math.round(x)):"–";
  const IT=CH.filter(c=>c.m==="it").map(c=>({c,o:chData(c)}));const sum=f=>IT.reduce((a,x)=>a+(typeof x.o[f]==="number"?x.o[f]:0),0);
- const sd=chDocs.sitoit||null,vd=chDocs.venditeit||null;const o=k=>(IT.find(x=>x.c.k===k)||{o:{}}).o;
+ const sd=chDocs.sitoit||null,vd=cdoc("venditeit")||null;const o=k=>(IT.find(x=>x.c.k===k)||{o:{}}).o;
  const sito=sd&&typeof sd.utenti==="number"?sd.utenti:(itusa&&itusa.sito&&typeof itusa.sito.it==="number"?itusa.sito.it:null);
  const pr=vd&&Array.isArray(vd.prodotti)?vd.prodotti:[];const ord=pr.reduce((a,p)=>a+(+p.ordini||0),0),eur=pr.reduce((a,p)=>a+(+p.eur||0),0);
  const V=sum("views"),F=sum("follower");const per=(v,f)=>f>0?"1 follower ogni "+N(Math.round(v/f))+" views":"nessun follower ancora";
