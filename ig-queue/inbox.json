@@ -1210,5 +1210,15 @@
     "caption": "",
     "at": "2099-01-01T12:00:00+01:00",
     "status": "queued"
+  },
+  {
+    "id": "s19-381-month-reel",
+    "account": "en",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/f2d4256483214517e23fad7aa79c0ddb6557d4ba/shorts/19-381-a-month-v1.mp4",
+    "caption": "$381 a month makes you a millionaire 💰 (40 years at 7%). Wait 10 years and it's $820 a month. Wait 20 and it's $1,920.\nHow many years do you have left? Tell me below 👇\nFind your own number, free: link in bio (mywealthmath.com/1m)\n➕ Follow @mywealthmath for more money math.\nIllustration only, not financial advice.\n#compoundinterest #millionaire #investing #personalfinance #moneytips",
+    "cover_offset_ms": 300,
+    "at": "2026-12-27T01:30:00+01:00",
+    "status": "queued"
   }
 ]
