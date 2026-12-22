@@ -1760,5 +1760,24 @@
   "caption": "",
   "at": "2027-01-05T08:00:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-it72-tredicesima-tasse",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/cc94953362f70b16102638d1f6a831979ac27b84/tiktok-it/it72-tredicesima-tasse.mp4",
+  "caption": "Tredicesima: con 1.800 € di stipendio ne prendi 1.536 €. Perché 264 € in meno?\n➕ Segui @wealthmath.it: nel prossimo video, 1.000 € di tredicesima l'anno che in 20 anni diventano 36.786 € (se ipotizziamo il 6%).\n\nStesso lordo (2.197 €), stessa aliquota (23%): sulla tredicesima mancano solo le detrazioni per lavoro dipendente, che hai già nei 12 stipendi. Non le perdi.\n\n💬 Scrivi BUDGET nei commenti e ti rispondo con il link ai fogli gratis.\n\nEsempio semplificato: dipendente privato, 13 mensilità, senza addizionali regionali e comunali. Non è consulenza fiscale. Voce generata con AI.\n\n#tredicesima #bustapaga #tasse #budget #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-23T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it72",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/cc94953362f70b16102638d1f6a831979ac27b84/stories-reel/it72-tredicesima-tasse-storia.mp4",
+  "caption": "",
+  "at": "2026-12-23T21:30:00+01:00",
+  "status": "queued"
  }
 ]
