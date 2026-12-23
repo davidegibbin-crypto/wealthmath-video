@@ -1398,5 +1398,43 @@
   "caption": "",
   "at": "2027-01-14T08:00:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-it82-pensione-quanto-prendo",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5fdb774a6eccbb0329ac2cbe63b74c503e4ddb62/tiktok-it/it82-pensione-quanto-prendo.mp4",
+  "caption": "Pensione: quanto prendi davvero? Con 25.000 € lordi l'anno, dipende dagli anni di contributi.\n➕ Segui @wealthmath.it: nel prossimo video, 1.314 € lordi di pensione diventano 1.120 € netti.\n\nA 67 anni, lordi al mese: 20 anni 809 € · 30 anni 1.314 € · 40 anni 1.899 €. Il 33% del lordo va all'INPS, si rivaluta, e a 67 anni si moltiplica per il 5,514%.\n\n💬 Scrivi PENSIONE nei commenti e ti mando il calcolatore gratis.\n\nStima semplificata (rivalutazione ipotetica 1,5%). Non è consulenza. Voce generata con AI.\n\n#pensione #inps #quantoprendo #contributi #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-28T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it82",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5fdb774a6eccbb0329ac2cbe63b74c503e4ddb62/stories-reel/it82-pensione-quanto-prendo-storia.mp4",
+  "caption": "",
+  "at": "2026-12-28T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it83-pensione-netta-dal-lordo",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5fdb774a6eccbb0329ac2cbe63b74c503e4ddb62/tiktok-it/it83-pensione-netta-dal-lordo.mp4",
+  "caption": "Pensione netta dal lordo: 1.314 € lordi diventano 1.120 € netti al mese.\n➕ Segui @wealthmath.it: nel prossimo video, pensione a 64 anni: l'assegno deve essere almeno 1.639 € al mese.\n\n17.082 € lordi l'anno · IRPEF 23% 3.929 € · detrazione pensionati 1.403 € · tasse vere 2.526 €.\n\n💬 Scrivi PENSIONE nei commenti e ti mando il calcolatore gratis.\n\nEsempio senza addizionali regionali e comunali. Non è consulenza fiscale. Voce generata con AI.\n\n#pensione #pensionenetta #irpef #inps #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-31T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it83",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5fdb774a6eccbb0329ac2cbe63b74c503e4ddb62/stories-reel/it83-pensione-netta-dal-lordo-storia.mp4",
+  "caption": "",
+  "at": "2026-12-31T21:30:00+01:00",
+  "status": "queued"
  }
 ]
