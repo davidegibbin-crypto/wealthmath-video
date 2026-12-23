@@ -2086,5 +2086,16 @@
   "caption": "",
   "at": "2026-12-24T11:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "d-2026-12-23-pce-inflation-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/4dc16d0c15eb61a8a719a8a12f469031094b2aff/shorts/daily/d-2026-12-23-pce-inflation.mp4",
+  "caption": "The Fed's favorite inflation number just came out: 3.8%. The target is 2% 🚦 How PCE works and why rates stay high.\nBen's $10,000 in cash buys only $6,887 of stuff in 10 years at 3.8%. What about YOUR cash? Tap the link in our bio (mywealthmath.com/cash).\n➕ Follow for daily money math.\nSource: BEA, Federal Reserve. Not financial advice.\n#inflation #fed #personalfinance #money",
+  "cover_offset_ms": 300,
+  "at": "2026-12-29T01:30:00+01:00",
+  "status": "queued",
+  "source": "daily Short 23/12 (thread Far crescere il canale YouTube USA)"
  }
 ]
