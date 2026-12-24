@@ -2189,5 +2189,24 @@
   "caption": "",
   "at": "2026-12-27T13:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-it89-gara-50-euro-30-anni",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/9f08c24125d4a85a4176358e451e422edba21893/tiktok-it/it89-gara-50-euro-30-anni.mp4",
+  "caption": "50 € al mese per 30 anni, ipotizzando il 6%: 50.226 €, ma se inizi 10 anni dopo sono 23.102 €.\n➕ Segui @wealthmath.it: nel prossimo video, le spese che ti sorprendono ogni anno. Fanno 2.750 €.\n\nLa differenza nei versamenti è di soli 6.000 €: il resto lo fa il tempo. Tu quando hai iniziato? 💬 Scrivi PAC nei commenti.\n👉 Fai i conti con la tua cifra, gratis: mywealthmath.com, link in bio.\nRendimento ipotetico costante, prima di tasse, costi e inflazione. I rendimenti reali non sono garantiti. Non è consulenza.\n\nVoce generata con AI.\n#pac #interessecomposto #risparmio #investimenti #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-28T17:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it89",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/4914bd9c90d958b2802b6bf964eed17586389503/stories-reel/it89-gara-50-euro-30-anni-storia.mp4",
+  "caption": "",
+  "at": "2026-12-28T17:30:00+01:00",
+  "status": "queued"
  }
 ]
