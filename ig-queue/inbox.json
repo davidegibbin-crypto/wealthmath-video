@@ -1551,5 +1551,24 @@
   "caption": "",
   "at": "2026-12-28T17:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-it90-pensione-stipendio-2000",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/0c468edcae365b45dce4705077d2fda9862d7bb9/tiktok-it/it90-pensione-stipendio-2000.mp4",
+  "caption": "Con 2.000 € netti di stipendio, la pensione a 67 anni con 30 anni di contributi è di circa 1.438 € netti: 562 € in meno ogni mese.\n➕ Segui @wealthmath.it: nel prossimo video, con 25.000 € lordi e 30 anni di contributi, 1.314 € al mese.\n\nIpotesi: 2.000 € netti × 13 (RAL 33.600 €), contributi 33%, rivalutazione 1,5%, coefficiente a 67 anni 5,514%, IRPEF 2026 senza addizionali.\nLa tua pensione? Scrivi PENSIONE nei commenti 👇 Fai i conti gratis su mywealthmath.com: link in bio. Stima semplificata, non è consulenza.\n\nVoce generata con AI.\n#pensione #stipendio #inps #pensionenetta #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T16:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it90",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/0c468edcae365b45dce4705077d2fda9862d7bb9/stories-reel/it90-pensione-stipendio-2000-storia.mp4",
+  "caption": "",
+  "at": "2026-12-24T16:30:00+01:00",
+  "status": "queued"
  }
 ]
