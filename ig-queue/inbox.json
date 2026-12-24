@@ -1455,5 +1455,25 @@
   "caption": "",
   "at": "2026-12-24T11:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-it85-auguri-natale",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/c9838d5357311b627adaa2108d284eab006ce530/tiktok-it/it85-auguri-natale.mp4",
+  "caption": "🎄 Il nostro 50/30/20 di Natale: 50% affetti, 30% risate, 20% panettone.\n\nTi auguriamo debiti che si sciolgono come la neve e risparmi che crescono come un albero. Grazie di essere qui con noi. Buon Natale da WealthMath Italia! ❤️\n\nE il tuo 50/30/20 di Natale qual è?\n\nVoce generata con AI.\n#buonnatale #natale #risparmio #budget #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-en-merry-christmas",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/c9838d5357311b627adaa2108d284eab006ce530/shorts/en-merry-christmas.mp4",
+  "caption": "🎄 Our Christmas 50/30/20: 50% family, 30% laughter, 20% cookies.\n\nMay your debts melt like snow and your savings grow like a tree. Thank you for being here with us. Merry Christmas from WealthMath! ❤️\n\nWhat's your holiday 50/30/20?\n\nAI-generated voice.\n#merrychristmas #christmas #budgeting #savingmoney #personalfinance",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T08:00:00+01:00",
+  "status": "queued"
  }
 ]
