@@ -94,17 +94,18 @@ def send(replies, sent):
     n = 0
     for r in replies if isinstance(replies, list) else []:
         cid, text, acc = str(r.get("comment_id", "")), (r.get("text") or "").strip(), r.get("account", "it")
-        if not cid or not text or cid in sent or acc not in ACCOUNTS or n >= MAX_PER_RUN: continue
+        key = str(r.get("key") or cid)  # "key" lets Claude send a NEW reply to an already answered comment (e.g. after deleting a wrong one)
+        if not cid or not text or key in sent or acc not in ACCOUNTS or n >= MAX_PER_RUN: continue
         tok = ACCOUNTS[acc][0]
         if not tok: continue
         try:
             rid = call("POST", f"{cid}/replies", tok, message=text[:2000])["id"]
-            sent[cid] = {"reply_id": rid, "at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "text": text}
+            sent[key] = {"reply_id": rid, "at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "text": text}
             print("replied", cid, rid)
         except Exception as e:
             print("reply error", cid, str(e)[:200])
-            sent[cid] = {"error": str(e)[:200]} if "does not exist" in str(e) else sent.get(cid)
-            if sent[cid] is None: del sent[cid]
+            sent[key] = {"error": str(e)[:200]} if "does not exist" in str(e) else sent.get(key)
+            if sent[key] is None: del sent[key]
         n += 1
 
 def open_comments(acc, sent):
