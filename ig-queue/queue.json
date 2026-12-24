@@ -495,7 +495,10 @@
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/d63f614742110530497d3947c7134a63f57f096a/stories-prodotti/en-retire-1.jpg",
   "at": "2026-12-21T01:45:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "18104757695558204",
+  "permalink": "https://www.instagram.com/stories/mywealthmath/4056679529737802231",
+  "updated": "2026-12-21T00:45:04+00:00"
  },
  {
   "id": "story-prod-en-budget-1",
@@ -503,7 +506,10 @@
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/d63f614742110530497d3947c7134a63f57f096a/stories-prodotti/en-budget-1.jpg",
   "at": "2026-12-23T01:45:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "17999685102063281",
+  "permalink": "https://www.instagram.com/stories/mywealthmath/4058129102297170724",
+  "updated": "2026-12-23T00:45:04+00:00"
  },
  {
   "id": "story-prod-en-planner-2",
@@ -546,22 +552,28 @@
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2e3b1810a316fe439bcb48cfdf50464bca4625e2/stories-prodotti/it-guida-2.jpg",
   "at": "2026-12-19T21:15:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "18058614122671751",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4055818862213963685",
+  "updated": "2026-12-19T20:15:05+00:00"
  },
  {
   "id": "story-prod-it-planner-2",
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2e3b1810a316fe439bcb48cfdf50464bca4625e2/stories-prodotti/it-planner-2.jpg",
-  "at": "2026-12-21T21:15:00+01:00",
-  "status": "queued"
+  "at": "2026-12-21T08:00:00+01:00",
+  "status": "published",
+  "media_id": "18000375899843519",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4056868273718643877",
+  "updated": "2026-12-21T07:00:05+00:00"
  },
  {
   "id": "story-prod-it-guida-3",
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2e3b1810a316fe439bcb48cfdf50464bca4625e2/stories-prodotti/it-guida-3.jpg",
-  "at": "2026-12-23T21:15:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -569,7 +581,7 @@
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2e3b1810a316fe439bcb48cfdf50464bca4625e2/stories-prodotti/it-planner-3.jpg",
-  "at": "2026-12-25T21:15:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -577,7 +589,7 @@
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2e3b1810a316fe439bcb48cfdf50464bca4625e2/stories-prodotti/it-guida-4.jpg",
-  "at": "2026-12-27T21:15:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -585,7 +597,7 @@
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2e3b1810a316fe439bcb48cfdf50464bca4625e2/stories-prodotti/it-guida-1.jpg",
-  "at": "2026-12-29T21:15:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -620,7 +632,10 @@
   "caption": "Regola 50/30/20 con 1.300 € netti: 650 € necessità, 390 € desideri, 260 € risparmio, appena arriva lo stipendio. In un anno 3.120 €. 👇\n\n➕ Segui @wealthmath.it: il 22/12 inizia la serie 50/30/20 in 3 parti (e se l'affitto si mangia metà stipendio?).\n\n🔗 Link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#budget #risparmio #stipendio #finanzapersonale #educazionefinanziaria",
   "cover_offset_ms": 300,
   "at": "2026-12-19T13:00:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "17918095362564327",
+  "permalink": "https://www.instagram.com/reel/DhIRzBUnxPX/",
+  "updated": "2026-12-19T12:00:04+00:00"
  },
  {
   "id": "ig-it-it35-50-30-20-con-2500-euro",
@@ -630,7 +645,10 @@
   "caption": "Regola 50/30/20 con 2.500 € al mese in famiglia: 1.250 € necessità, 750 € desideri, 500 € da parte il primo giorno del mese. In un anno 6.000 €, un fondo emergenze. 👇\n\n➕ Segui @wealthmath.it: il 22/12 inizia la serie 50/30/20 in 3 parti (e se l'affitto si mangia metà stipendio?).\n\n🔗 Link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#budget #famiglia #risparmio #finanzapersonale #educazionefinanziaria",
   "cover_offset_ms": 300,
   "at": "2026-12-19T21:30:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "18129528676906801",
+  "permalink": "https://www.instagram.com/reel/DhJMK6XyNkv/",
+  "updated": "2026-12-19T20:30:05+00:00"
  },
  {
   "id": "ig-it-it36-tre-euro-al-giorno",
@@ -639,7 +657,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/4f15de532c96386c5826b86dbfb2a8ababcbcdec/tiktok-it/it36-tre-euro-al-giorno.mp4",
   "caption": "3 € al giorno sono 1.095 € l'anno. Con un rendimento ipotetico del 6% diventano circa 14.954 € in 10 anni e 42.161 € in 20, versandone 21.900. 👇\n\n➕ Segui @wealthmath.it: dal 23/12 la serie «50 € al mese» continua con le parti 2, 3 e 4.\n\n📘 Lo scopri su mywealthmath.com, nella sezione PAC: link in bio\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#pac #risparmio #interessecomposto #investire #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-20T13:00:00+01:00",
+  "at": "2027-01-03T17:30:00+01:00",
   "status": "queued"
  },
  {
@@ -649,7 +667,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/4f15de532c96386c5826b86dbfb2a8ababcbcdec/tiktok-it/it37-30-euro-al-mese.mp4",
   "caption": "Solo 30 € al mese per 30 anni: versi 10.800 €, gli interessi composti (6% ipotetico) ne aggiungono circa 19.335. Totale 30.135 €. 👇\n\n➕ Segui @wealthmath.it: dal 23/12 la serie «50 € al mese» continua con le parti 2, 3 e 4.\n\n📘 Lo scopri su mywealthmath.com, nella sezione PAC: link in bio\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#pac #investire #interessecomposto #risparmio #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-20T21:30:00+01:00",
+  "at": "2027-01-03T21:00:00+01:00",
   "status": "queued"
  },
  {
@@ -659,7 +677,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/4f15de532c96386c5826b86dbfb2a8ababcbcdec/tiktok-it/it38-spesa-meno-10-per-cento.mp4",
   "caption": "Spesa da 500 € al mese: con lista, marca del supermercato e menu della settimana risparmi il 10%, 600 € l'anno. Investiti al 6% ipotetico, in 10 anni circa 8.194 €. 👇\n\n➕ Segui @wealthmath.it: il 22/12 inizia la serie 50/30/20 in 3 parti (e se l'affitto si mangia metà stipendio?).\n\n🔗 Link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#spesa #risparmio #budget #finanzapersonale #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-21T13:00:00+01:00",
+  "at": "2027-01-04T13:00:00+01:00",
   "status": "queued"
  },
  {
@@ -669,7 +687,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/4f15de532c96386c5826b86dbfb2a8ababcbcdec/tiktok-it/it39-sfida-5-euro-al-giorno.mp4",
   "caption": "Sfida 5 € al giorno per il 2027: 150 € al mese, 1.825 € a fine anno. Il trucco: un bonifico automatico ogni settimana. Ci stai? Scrivi SFIDA nei commenti. 👇\n\n➕ Segui @wealthmath.it: il 22/12 inizia la serie 50/30/20 in 3 parti (e se l'affitto si mangia metà stipendio?).\n\n🔗 Link in bio (mywealthmath.com/it)\n\nEsempio semplificato, rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#sfida #risparmio #2027 #finanzapersonale #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-21T21:30:00+01:00",
+  "at": "2027-01-01T13:00:00+01:00",
   "status": "queued"
  },
  {
@@ -680,7 +698,10 @@
   "caption": "$6,678 on a card = $10,069 in interest 💳\n\nHow credit card interest works: at 24% APR, about $134 of the first $150 payment goes to interest. Only $16 touches the debt. Paying $150 a month takes 9+ years.\n\n🔗 How long for YOUR card? Tap the link in our bio (mywealthmath.com/card).\n➕ Follow @mywealthmath for daily money math.\n\nIllustration: 24% APR, fixed payment. Not financial advice.\n\n#creditcarddebt #debtfree #personalfinance #creditcard",
   "cover_offset_ms": 300,
   "at": "2026-12-20T01:30:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "18133785101487222",
+  "permalink": "https://www.instagram.com/reel/DhJnobIBmyw/",
+  "updated": "2026-12-20T00:30:05+00:00"
  },
  {
   "id": "ig-it-club-presentazione-1",
@@ -703,7 +724,10 @@
   "caption": "1.378 € in un anno partendo da 1 €. Il Club Risparmio: una sfida al mese, un foglio che fa i conti, un'email il lunedì. Il primo mese è gratis 👉 link in bio (mywealthmath.com, sezione Club).\n\n➕ Segui @wealthmath.it per far crescere i tuoi risparmi.\n\nContenuto educativo, non è consulenza finanziaria. Voce generata con AI.\n\n#risparmio #sfida52settimane #educazionefinanziaria #budget #risparmiare",
   "cover_offset_ms": 300,
   "at": "2026-12-23T19:00:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "18463135951127248",
+  "permalink": "https://www.instagram.com/reel/DhTOLbNhT_K/",
+  "updated": "2026-12-23T18:00:04+00:00"
  },
  {
   "id": "ig-it-club-presentazione-3",
@@ -765,14 +789,17 @@
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-2.jpg",
   "at": "2026-12-20T08:00:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "18161773654524423",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4056143493684700311",
+  "updated": "2026-12-20T07:00:04+00:00"
  },
  {
   "id": "story-it-club-21",
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-1.jpg",
-  "at": "2026-12-21T08:00:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -780,7 +807,7 @@
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-2.jpg",
-  "at": "2026-12-22T08:00:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -788,7 +815,7 @@
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-1.jpg",
-  "at": "2026-12-23T08:00:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -796,7 +823,7 @@
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-2.jpg",
-  "at": "2026-12-24T08:00:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -804,7 +831,7 @@
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-1.jpg",
-  "at": "2026-12-25T08:00:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -812,7 +839,7 @@
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-2.jpg",
-  "at": "2026-12-26T08:00:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -820,7 +847,7 @@
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-1.jpg",
-  "at": "2026-12-27T08:00:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -828,7 +855,7 @@
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-2.jpg",
-  "at": "2026-12-28T08:00:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -836,7 +863,7 @@
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-1.jpg",
-  "at": "2026-12-29T08:00:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -844,7 +871,7 @@
   "account": "it",
   "type": "story",
   "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b363b4644a9e9f3430cd85e010423035adb714f7/stories-prodotti/it-club-2.jpg",
-  "at": "2026-12-30T08:00:00+01:00",
+  "at": "2099-01-01T00:00:00+01:00",
   "status": "queued"
  },
  {
@@ -854,7 +881,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/f4215330ededc87e71f4a520a50ee0e5f81de123/tiktok-it/it40-serie-50-30-20-parte-1.mp4",
   "caption": "Regola 50/30/20, parte 1 di 3: con 1.500 € netti sono 750 € di necessità, 450 € di desideri e 300 € da parte. 3.600 € l'anno.\n\n➕ Segui @wealthmath.it per non perdere la parte 2.\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio indicativo, da adattare al proprio caso. Non è consulenza finanziaria. Voce generata con AI.\n\n#regola503020 #budget #risparmio #stipendio #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-22T13:00:00+01:00",
+  "at": "2026-12-26T21:00:00+01:00",
   "status": "queued"
  },
  {
@@ -864,7 +891,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/f4215330ededc87e71f4a520a50ee0e5f81de123/tiktok-it/it41-serie-50-30-20-parte-2.mp4",
   "caption": "Regola 50/30/20, parte 2 di 3: affitto 550, spesa 300, bollette 120, trasporti 80 = 70% dello stipendio. Si passa a 70/10/20: il risparmio resta.\n\n➕ Segui @wealthmath.it per non perdere la parte 3.\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio indicativo, da adattare al proprio caso. Non è consulenza finanziaria. Voce generata con AI.\n\n#regola503020 #budget #affitto #risparmio #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-22T21:30:00+01:00",
+  "at": "2026-12-27T21:00:00+01:00",
   "status": "queued"
  },
  {
@@ -872,9 +899,9 @@
   "account": "it",
   "type": "reel",
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/f4215330ededc87e71f4a520a50ee0e5f81de123/tiktok-it/it42-serie-50-30-20-parte-3.mp4",
-  "caption": "Regola 50/30/20, parte 3 di 3: prima un fondo di emergenza di 3 mesi di spese fisse (3.150 €), poi gli obiettivi. Il primo mese del Club Risparmio è gratis 👉 link in bio.\n\n➕ Segui @wealthmath.it per la prossima serie a puntate.\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio indicativo, da adattare al proprio caso. Non è consulenza finanziaria. Voce generata con AI.\n\n#regola503020 #fondoemergenza #risparmio #budget #educazionefinanziaria",
+  "caption": "Regola 50/30/20, parte 3 di 3: prima un fondo di emergenza di 3 mesi di spese fisse (3.150 €), poi gli obiettivi.\n💬 Scrivi BUDGET nei commenti e ti rispondo con il link ai fogli gratis 50/30/20 e Sfida 100 buste.\n\n➕ Segui @wealthmath.it per la prossima serie a puntate.\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio indicativo, da adattare al proprio caso. Non è consulenza finanziaria. Voce generata con AI.\n\n#regola503020 #fondoemergenza #risparmio #budget #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-23T13:00:00+01:00",
+  "at": "2026-12-28T13:00:00+01:00",
   "status": "queued"
  },
  {
@@ -884,7 +911,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/f4215330ededc87e71f4a520a50ee0e5f81de123/tiktok-it/it43-50-euro-parte-2-cento-euro.mp4",
   "caption": "50 € al mese, parte 2: in 20 anni 50 € diventano 23.102 €, 100 € diventano 46.204 € (ipotesi 6% annuo). La parte 1 è sul profilo.\n\n➕ Segui @wealthmath.it per non perdere la parte 3.\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio con rendimento ipotetico del 6% annuo, prima di tasse e costi. Rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#pac #investire #risparmio #interessecomposto #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-23T21:30:00+01:00",
+  "at": "2026-12-28T19:00:00+01:00",
   "status": "queued"
  },
  {
@@ -894,7 +921,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/f4215330ededc87e71f4a520a50ee0e5f81de123/tiktok-it/it44-50-euro-parte-3-25-o-35-anni.mp4",
   "caption": "50 € al mese, parte 3: da 25 anni a 65 sono 99.575 €, da 35 anni solo 50.226 € (ipotesi 6% annuo). Il tempo conta più della cifra.\n\n➕ Segui @wealthmath.it per non perdere la parte 4.\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio con rendimento ipotetico del 6% annuo, prima di tasse e costi. Rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#pac #investire #giovani #interessecomposto #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-24T13:00:00+01:00",
+  "at": "2026-12-29T13:00:00+01:00",
   "status": "queued"
  },
  {
@@ -904,7 +931,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/f4215330ededc87e71f4a520a50ee0e5f81de123/tiktok-it/it45-50-euro-parte-4-piu-10-ogni-anno.mp4",
   "caption": "50 € al mese, parte 4: partendo da 50 € e aggiungendo 10 € ogni anno, in 20 anni arrivi a 58.014 € contro 23.102 € (ipotesi 6% annuo).\n\n➕ Segui @wealthmath.it per la prossima serie a puntate.\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio con rendimento ipotetico del 6% annuo, prima di tasse e costi. Rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#pac #investire #risparmio #interessecomposto #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-24T21:30:00+01:00",
+  "at": "2026-12-29T19:00:00+01:00",
   "status": "queued"
  },
  {
@@ -912,10 +939,13 @@
   "account": "it",
   "type": "reel",
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b3b79b82b210379d25c186619a9fb89ef768955e/tiktok-it/it46-tfr-parte-1-neoassunti-60-giorni.mp4",
-  "caption": "Primo lavoro dopo il 1° luglio 2026? Hai 60 giorni per decidere dove va il TFR: se non scegli, va in automatico al fondo pensione del tuo contratto. E dal fondo non si torna in azienda.\n\n➕ Segui @wealthmath.it: nella parte 2 quanto TFR maturi in un anno.\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio indicativo, regole verificate a dicembre 2026. Non è consulenza finanziaria. Voce generata con AI.\n\n#TFR #fondopensione #lavoro #educazionefinanziaria #risparmio",
+  "caption": "Primo lavoro dopo il 1° luglio 2026? Hai 60 giorni per decidere dove va il TFR: se non scegli, va in automatico al fondo pensione del tuo contratto. E dal fondo non si torna in azienda.\n\n➕ Segui @wealthmath.it: nella parte 2 quanto TFR maturi in un anno.\n\n🔗 Link in bio (mywealthmath.com)\n📘 Kit Pensione e TFR (guida + foglio): mywealthmath.com/it/kit\n\nEsempio indicativo, regole verificate a dicembre 2026. Non è consulenza finanziaria. Voce generata con AI.\n\n#TFR #fondopensione #lavoro #educazionefinanziaria #risparmio",
   "cover_offset_ms": 300,
-  "at": "2026-12-25T13:00:00+01:00",
-  "status": "queued"
+  "at": "2026-12-20T16:00:00+01:00",
+  "status": "published",
+  "media_id": "17918575920476337",
+  "permalink": "https://www.instagram.com/reel/DhLLMWzS6zx/",
+  "updated": "2026-12-20T15:00:05+00:00"
  },
  {
   "id": "ig-it-it50-10mila-parte-1-conto-deposito",
@@ -924,7 +954,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b3b79b82b210379d25c186619a9fb89ef768955e/tiktok-it/it50-10mila-parte-1-conto-deposito.mp4",
   "caption": "10.000 € sul conto deposito al 4% lordo per 12 mesi: 400 € di interessi, meno 104 € di tasse (26%) e 20 € di bollo (0,20%) = 276 € netti. Garantiti fino a 100.000 € per persona e per banca.\n\n➕ Segui @wealthmath.it: nella parte 2 le 3 domande prima di investire 10.000 €.\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio indicativo, regole verificate a dicembre 2026. Non è consulenza finanziaria. Voce generata con AI.\n\n#contodeposito #risparmio #interessi #tasse #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-25T21:30:00+01:00",
+  "at": "2026-12-30T13:00:00+01:00",
   "status": "queued"
  },
  {
@@ -932,10 +962,13 @@
   "account": "it",
   "type": "reel",
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b3b79b82b210379d25c186619a9fb89ef768955e/tiktok-it/it47-tfr-parte-2-quanto-maturi.mp4",
-  "caption": "TFR in un anno = stipendio lordo annuo diviso 13,5, meno lo 0,50% all'INPS. Con 30.000 € lordi sono circa 2.072 €. In busta paga ogni mese? Dal 2018 non più.\n\n➕ Segui @wealthmath.it: nella parte 3 dove paghi meno tasse sul TFR.\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio indicativo, regole verificate a dicembre 2026. Non è consulenza finanziaria. Voce generata con AI.\n\n#TFR #bustapaga #stipendio #educazionefinanziaria #lavoro",
+  "caption": "TFR in un anno = stipendio lordo annuo diviso 13,5, meno lo 0,50% all'INPS. Con 30.000 € lordi sono circa 2.072 €. In busta paga ogni mese? Dal 2018 non più.\n\n➕ Segui @wealthmath.it: nella parte 3 dove paghi meno tasse sul TFR.\n\n🔗 Link in bio (mywealthmath.com)\n📘 Kit Pensione e TFR (guida + foglio): mywealthmath.com/it/kit\n\nEsempio indicativo, regole verificate a dicembre 2026. Non è consulenza finanziaria. Voce generata con AI.\n\n#TFR #bustapaga #stipendio #educazionefinanziaria #lavoro",
   "cover_offset_ms": 300,
-  "at": "2026-12-26T13:00:00+01:00",
-  "status": "queued"
+  "at": "2026-12-22T19:00:00+01:00",
+  "status": "published",
+  "media_id": "18432241297155207",
+  "permalink": "https://www.instagram.com/reel/DhQpYdBF7d0/",
+  "updated": "2026-12-22T18:00:05+00:00"
  },
  {
   "id": "ig-it-it51-10mila-parte-2-tre-domande",
@@ -944,7 +977,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b3b79b82b210379d25c186619a9fb89ef768955e/tiktok-it/it51-10mila-parte-2-tre-domande.mp4",
   "caption": "Come investire 10.000 €? Prima 3 domande: hai un fondo di emergenza (3-6 mesi di spese)? Hai debiti cari da chiudere? Quando ti servono i soldi? Con 1.500 € di spese al mese il paracadute è 4.500-9.000 €.\n\n➕ Segui @wealthmath.it: nella parte 3 10.000 € tra 10 anni, 3 strade a confronto.\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio indicativo, regole verificate a dicembre 2026. Non è consulenza finanziaria. Voce generata con AI.\n\n#investire #10000euro #fondoemergenza #risparmio #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-26T21:30:00+01:00",
+  "at": "2026-12-31T13:00:00+01:00",
   "status": "queued"
  },
  {
@@ -952,9 +985,9 @@
   "account": "it",
   "type": "reel",
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b3b79b82b210379d25c186619a9fb89ef768955e/tiktok-it/it48-tfr-parte-3-azienda-o-fondo-tasse.mp4",
-  "caption": "Su 60.000 € di TFR: in azienda paghi almeno il 23% (13.800 €), nel fondo pensione dopo 35 anni il 9% (5.400 €). Ma in azienda la crescita è garantita (1,5% + 75% dell'inflazione), nel fondo no.\n\n➕ Segui @wealthmath.it: nella parte 4 fondo pensione o ETF.\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio indicativo, regole verificate a dicembre 2026. Non è consulenza finanziaria. Voce generata con AI.\n\n#TFR #fondopensione #tasse #pensione #educazionefinanziaria",
+  "caption": "Su 60.000 € di TFR: in azienda paghi almeno il 23% (13.800 €), nel fondo pensione dopo 35 anni il 9% (5.400 €). Ma in azienda la crescita è garantita (1,5% + 75% dell'inflazione), nel fondo no.\n\n➕ Segui @wealthmath.it: nella parte 4 fondo pensione o ETF.\n\n🔗 Link in bio (mywealthmath.com)\n📘 Kit Pensione e TFR (guida + foglio): mywealthmath.com/it/kit\n\nEsempio indicativo, regole verificate a dicembre 2026. Non è consulenza finanziaria. Voce generata con AI.\n\n#TFR #fondopensione #tasse #pensione #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-27T13:00:00+01:00",
+  "at": "2026-12-24T19:00:00+01:00",
   "status": "queued"
  },
  {
@@ -964,7 +997,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b3b79b82b210379d25c186619a9fb89ef768955e/tiktok-it/it52-10mila-parte-3-tre-strade-10-anni.mp4",
   "caption": "10.000 € tra 10 anni (ipotesi): fermi con inflazione al 2% valgono 8.203 € di oggi; conto deposito al 4% lordo circa 13.129 € netti; mercato al 6% ipotetico circa 17.908 € prima delle tasse, ma con anni anche a -30%.\n\n➕ Segui @wealthmath.it: la serie 50/30/20 in 3 parti è sul profilo.\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio indicativo, regole verificate a dicembre 2026. Non è consulenza finanziaria. Voce generata con AI.\n\n#investire #contodeposito #inflazione #PAC #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-27T21:30:00+01:00",
+  "at": "2026-12-31T19:00:00+01:00",
   "status": "queued"
  },
  {
@@ -972,9 +1005,9 @@
   "account": "it",
   "type": "reel",
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b3b79b82b210379d25c186619a9fb89ef768955e/tiktok-it/it49-tfr-parte-4-fondo-pensione-o-etf.mp4",
-  "caption": "Fondo pensione o ETF? Il fondo si deduce fino a 5.300 € l'anno (1.000 € versati = da 230 a 430 € di tasse in meno) ma resta bloccato fino alla pensione; con gli ETF niente sconto fiscale, 26% sui guadagni, soldi sempre disponibili. Non è per forza l'uno o l'altro.\n\n➕ Segui @wealthmath.it: subito dopo la nuova serie \"10.000 € fermi\".\n\n🔗 Link in bio (mywealthmath.com)\n\nEsempio indicativo, regole verificate a dicembre 2026. Non è consulenza finanziaria. Voce generata con AI.\n\n#fondopensione #ETF #PAC #tasse #educazionefinanziaria",
+  "caption": "Fondo pensione o ETF? Il fondo si deduce fino a 5.300 € l'anno (1.000 € versati = da 230 a 430 € di tasse in meno) ma resta bloccato fino alla pensione; con gli ETF niente sconto fiscale, 26% sui guadagni, soldi sempre disponibili. Non è per forza l'uno o l'altro.\n\n➕ Segui @wealthmath.it: subito dopo la nuova serie \"10.000 € fermi\".\n\n🔗 Link in bio (mywealthmath.com)\n📘 Kit Pensione e TFR (guida + foglio): mywealthmath.com/it/kit\n\nEsempio indicativo, regole verificate a dicembre 2026. Non è consulenza finanziaria. Voce generata con AI.\n\n#fondopensione #ETF #PAC #tasse #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-28T13:00:00+01:00",
+  "at": "2026-12-25T21:00:00+01:00",
   "status": "queued"
  },
  {
@@ -984,7 +1017,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/798582f5f99880f1c18c8e446d28b30c0cd8cd1e/tiktok-it/it53-sp500-parte-1-100-euro-25-anni.mp4",
   "caption": "100 € al mese sull'S&P 500 per 25 anni: 51.413 €, 81.007 € o 112.112 € (ipotesi 4%, 7%, 9%). Tu quale scenario scegli? Scrivi 4, 7 o 9 nei commenti 👇\n➕ Segui @wealthmath.it per la parte 2: S&P 500 o MSCI World?\n\n🎬 Il video completo è sul canale YouTube WealthMath Italia.\n🔗 Con la tua cifra: mywealthmath.com, sezione PAC (link in bio)\n\nRendimenti ipotetici, prima di tasse e costi. I rendimenti passati non garantiscono quelli futuri. Spiegazione degli indici, non è un consiglio di investimento. Voce generata con AI.\n\n#pac #sp500 #investire #interessecomposto #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-28T21:30:00+01:00",
+  "at": "2027-01-01T21:00:00+01:00",
   "status": "queued"
  },
  {
@@ -994,7 +1027,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/798582f5f99880f1c18c8e446d28b30c0cd8cd1e/tiktok-it/it54-sp500-parte-2-msci-world.mp4",
   "caption": "S&P 500 o MSCI World? Nell'MSCI World gli USA pesano già circa il 70%. Tu quale preferisci? Scrivilo nei commenti 👇\n➕ Segui @wealthmath.it per la parte 3: i mercati emergenti.\n\n🎬 Il video completo è sul canale YouTube WealthMath Italia.\n🔗 Con la tua cifra: mywealthmath.com, sezione PAC (link in bio)\n\nRendimenti ipotetici, prima di tasse e costi. I rendimenti passati non garantiscono quelli futuri. Spiegazione degli indici, non è un consiglio di investimento. Voce generata con AI.\n\n#pac #sp500 #msciworld #investire #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-29T13:00:00+01:00",
+  "at": "2027-01-02T11:00:00+01:00",
   "status": "queued"
  },
  {
@@ -1004,7 +1037,7 @@
   "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/798582f5f99880f1c18c8e446d28b30c0cd8cd1e/tiktok-it/it55-sp500-parte-3-mercati-emergenti.mp4",
   "caption": "Mercati emergenti: circa 1.200 aziende di 24 paesi, più crescita possibile ma più scossoni. Ti interessano? Scrivi EMERGENTI nei commenti 👇\n➕ Segui @wealthmath.it per la prossima serie.\n\n🎬 Il video completo è sul canale YouTube WealthMath Italia.\n🔗 Con la tua cifra: mywealthmath.com, sezione PAC (link in bio)\n\nRendimenti ipotetici, prima di tasse e costi. I rendimenti passati non garantiscono quelli futuri. Spiegazione degli indici, non è un consiglio di investimento. Voce generata con AI.\n\n#pac #mercatiemergenti #investire #etf #educazionefinanziaria",
   "cover_offset_ms": 300,
-  "at": "2026-12-29T21:30:00+01:00",
+  "at": "2027-01-02T21:00:00+01:00",
   "status": "queued"
  },
  {
@@ -1015,7 +1048,10 @@
   "caption": "Ogni settimana un video lungo su PAC, risparmio e pensione, con i calcoli veri 🎬\n➕ Cerca WealthMath Italia su YouTube e iscriviti.\n\nContenuto educativo, non è consulenza finanziaria. Voce generata con AI.\n\n#youtube #educazionefinanziaria #risparmio #pac #investire",
   "cover_offset_ms": 300,
   "at": "2026-12-20T19:00:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "18653595175043098",
+  "permalink": "https://www.instagram.com/reel/DhLfyvrAD4r/",
+  "updated": "2026-12-20T18:00:05+00:00"
  },
  {
   "id": "d-2026-12-17-mortgage-rates-reel",
@@ -1025,7 +1061,10 @@
   "caption": "Same $400K house. 1% on the rate = $95,600 🏠\n\nHow interest rates change your mortgage: at 7.23% the payment is $2,723 a month, at 6.23% it's $2,458. Every point is about $265 a month for 30 years.\n\n🔗 What's YOUR payment? Tap the link in our bio (mywealthmath.com/rates).\n➕ Follow @mywealthmath for daily money math.\n\nIllustration: 30-year fixed, principal + interest only. Not financial advice.\n\n#mortgage #mortgagerates #homebuying #personalfinance",
   "cover_offset_ms": 300,
   "at": "2026-12-21T01:30:00+01:00",
-  "status": "queued"
+  "status": "published",
+  "media_id": "17949994809384920",
+  "permalink": "https://www.instagram.com/reel/DhMMd7Lop3b/",
+  "updated": "2026-12-21T00:30:05+00:00"
  },
  {
   "id": "s16-gap-reel",
@@ -1034,8 +1073,11 @@
   "caption": "Social Security won't cover it: the average check is about $26,040 a year in 2027. Spend $38,000 and the gap is $1,000 a month. About $276,000 saved per $1,000/month of gap lasts 30 years. Run yours: tap the link in our bio (mywealthmath.com/retire). Illustration: 5% a year, 3% inflation. Not financial advice. #socialsecurity #retirement #401k #personalfinance",
   "cover_offset_ms": 300,
   "at": "2026-12-22T01:30:00+01:00",
-  "status": "queued",
-  "source": "short16 copy (social thread)"
+  "status": "published",
+  "source": "short16 copy (social thread)",
+  "media_id": "18147894976520912",
+  "permalink": "https://www.instagram.com/reel/DhOxN4RMqCm/",
+  "updated": "2026-12-22T00:30:05+00:00"
  },
  {
   "id": "s17-by-age-reel",
@@ -1044,7 +1086,1174 @@
   "caption": "Median net worth by age (Federal Reserve, 2025 data): under 35 $33K, 35-44 $156K, 45-54 $254K, 55-64 $412K, 65-74 $431K, 75+ $505K. Ahead or behind for your age? Tap the link in our bio (mywealthmath.com/rank). Not financial advice. #networth #personalfinance #401k #money",
   "cover_offset_ms": 300,
   "at": "2026-12-23T01:30:00+01:00",
+  "status": "published",
+  "source": "short17 copy (social thread)",
+  "media_id": "18653850553009135",
+  "permalink": "https://www.instagram.com/reel/DhRWA-thuLH/",
+  "updated": "2026-12-23T00:30:05+00:00"
+ },
+ {
+  "id": "ig-it-it56-50-30-20-stipendio-1400",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/4acf30922117f86b0ae661e63613b26700610bdb/tiktok-it/it56-50-30-20-stipendio-1400.mp4",
+  "caption": "Regola 50/30/20 su 1.400 € di stipendio: 700 € necessità, 420 € desideri, 280 € da parte. 3.360 € l'anno. Parte 1.\n➕ Segui @wealthmath.it per la parte 2: i conti con 2.200 €.\n\nLo provi questo mese? Scrivi PROVO nei commenti 👇\n🎁 Gratis il foglio 50/30/20 + la Sfida 100 buste: link in bio\n\nEsempio indicativo, da adattare al proprio caso. Non è consulenza finanziaria. Voce generata con AI.\n\n#regola503020 #budget #stipendio #risparmio #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-20T13:00:00+01:00",
+  "status": "published",
+  "media_id": "18021823361747376",
+  "permalink": "https://www.instagram.com/reel/DhK2l2gBQHx/",
+  "updated": "2026-12-20T12:00:05+00:00"
+ },
+ {
+  "id": "ig-it-it57-50-30-20-stipendio-2200",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/4acf30922117f86b0ae661e63613b26700610bdb/tiktok-it/it57-50-30-20-stipendio-2200.mp4",
+  "caption": "Regola 50/30/20 su 2.200 € di stipendio: 1.100 € necessità, 660 € desideri, 440 € da parte. 5.280 € l'anno. Parte 2, la parte 1 è sul profilo.\n➕ Segui @wealthmath.it per la parte 3: i conti in coppia con 3.000 €.\n\nLo provi questo mese? Scrivi PROVO nei commenti 👇\n🎁 Gratis il foglio 50/30/20 + la Sfida 100 buste: link in bio\n\nEsempio indicativo, da adattare al proprio caso. Non è consulenza finanziaria. Voce generata con AI.\n\n#regola503020 #budget #stipendio #risparmio #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-20T21:30:00+01:00",
+  "status": "published",
+  "media_id": "18157793968546179",
+  "permalink": "https://www.instagram.com/reel/DhLw9LiQlHR/",
+  "updated": "2026-12-20T20:30:04+00:00"
+ },
+ {
+  "id": "ig-it-it58-50-30-20-coppia-3000",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/4acf30922117f86b0ae661e63613b26700610bdb/tiktok-it/it58-50-30-20-coppia-3000.mp4",
+  "caption": "Regola 50/30/20 in coppia con 3.000 € al mese: 1.500 € necessità, 900 € desideri, 600 € da parte. 7.200 € l'anno. Parte 3, le altre sono sul profilo.\n➕ Segui @wealthmath.it per la prossima serie.\n\nLo provi questo mese? Scrivi PROVO nei commenti 👇\n💬 Scrivi BUDGET nei commenti e ti rispondo con il link ai fogli gratis 50/30/20 e Sfida 100 buste.\n\nEsempio indicativo, da adattare al proprio caso. Non è consulenza finanziaria. Voce generata con AI.\n\n#regola503020 #budget #stipendio #risparmio #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-21T19:00:00+01:00",
+  "status": "published",
+  "media_id": "18028777343872539",
+  "permalink": "https://www.instagram.com/reel/DhOEsFmIJgI/",
+  "updated": "2026-12-21T18:00:28+00:00"
+ },
+ {
+  "id": "d-2026-12-19-how-401k-works-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/1bed73d8319d31b8da4c165c1170339ec10e1d44/shorts/daily/d-2026-12-19-how-401k-works.mp4",
+  "caption": "$5,000 in your 401(k) before Dec 31 = $40,582 in 30 years 💰\n\nHow a 401(k) works: your paycheck fills it before you see the money, and a traditional 401(k) skips income tax today (22% bracket: $5,000 in = about $1,100 less tax). 2026 limit $24,500, paychecks dated by Dec 31.\n\n🔗 What does YOUR money become? Tap the link in our bio (mywealthmath.com/401k).\n➕ Follow @mywealthmath for daily money math.\n\nIllustration: 7% a year, monthly compounding, taxes due at withdrawal. Not financial advice.\n\n#401k #retirement #investing #personalfinance",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T01:30:00+01:00",
+  "status": "published",
+  "media_id": "18088297361339412",
+  "permalink": "https://www.instagram.com/reel/DhT60u4M9m-/",
+  "updated": "2026-12-24T00:30:05+00:00"
+ },
+ {
+  "id": "ig-it-it61-100k-quanto-risparmiare-al-mese",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/d61b1a130f6b89a8cc49d817ec00d01a376f92bc/tiktok-it/it61-100k-quanto-risparmiare-al-mese.mp4",
+  "caption": "Per arrivare a 100.000 € in circa 7 anni servono 960 € al mese, se ipotizziamo un 6% annuo. In 10 anni 610 €, con 300 € circa 16 anni e mezzo.\n➕ Segui @wealthmath.it: nella puntata 2 come risparmiare 10.000 € in un anno.\n\nTu da quale cifra partiresti? Scrivi 100K nei commenti 👇\n🔗 Con il TUO stipendio? Lo scopri su mywealthmath.com: link in bio.\n\nSimulazione ipotetica al 6% annuo lordo, non garantita. Non è consulenza finanziaria. Voce generata con AI.\n\n#100k #risparmio #risparmiare #educazionefinanziaria #soldi",
+  "cover_offset_ms": 300,
+  "at": "2026-12-21T13:00:00+01:00",
+  "status": "published",
+  "media_id": "18061843250583698",
+  "permalink": "https://www.instagram.com/reel/DhNbY1YBapy/",
+  "updated": "2026-12-21T12:00:04+00:00"
+ },
+ {
+  "id": "ig-it-it62-100k-10mila-in-un-anno",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/d61b1a130f6b89a8cc49d817ec00d01a376f92bc/tiktok-it/it62-100k-10mila-in-un-anno.mp4",
+  "caption": "Per mettere da parte 10.000 € in un anno servono 833 € al mese: con 1.600 € di stipendio è più della metà. In 2 anni bastano 417 €, in 3 anni 278 €.\n➕ Segui @wealthmath.it: nella puntata 3 perché i primi 100.000 € sono i più difficili.\n\nTu in quanti anni ci arrivi? Scrivi 10K nei commenti 👇\n🔗 Con il TUO stipendio? Lo scopri su mywealthmath.com: link in bio.\n\nEsempio semplificato, senza interessi. Non è consulenza finanziaria. Voce generata con AI.\n\n#risparmio #10000euro #risparmiare #educazionefinanziaria #soldi",
+  "cover_offset_ms": 300,
+  "at": "2026-12-22T13:00:00+01:00",
+  "status": "published",
+  "media_id": "18234030322328298",
+  "permalink": "https://www.instagram.com/reel/DhQALquhhsF/",
+  "updated": "2026-12-22T12:00:05+00:00"
+ },
+ {
+  "id": "ig-it-it63-100k-i-primi-sono-i-piu-difficili",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/d61b1a130f6b89a8cc49d817ec00d01a376f92bc/tiktok-it/it63-100k-i-primi-sono-i-piu-difficili.mp4",
+  "caption": "I primi 10.000 € sembrano infiniti: con 610 € al mese, dopo 1 anno gli interessi ipotetici sono appena 205 €. Dopo 10 anni circa 27.000 €, più di un quarto dei 100.000.\n➕ Segui @wealthmath.it: nella puntata 4 quanto ci metti col 10, 20 o 30% dello stipendio.\n\nA che punto sei tu? Scrivi 100K nei commenti 👇\n🔗 Con il TUO stipendio? Lo scopri su mywealthmath.com: link in bio.\n\nSimulazione ipotetica al 6% annuo lordo, non garantita. Non è consulenza finanziaria. Voce generata con AI.\n\n#100k #interessecomposto #risparmio #educazionefinanziaria #soldi",
+  "cover_offset_ms": 300,
+  "at": "2026-12-23T13:00:00+01:00",
+  "status": "published",
+  "media_id": "18659546233019649",
+  "permalink": "https://www.instagram.com/reel/DhSk-anHDDn/",
+  "updated": "2026-12-23T12:00:05+00:00"
+ },
+ {
+  "id": "ig-it-it64-100k-10-20-30-per-cento",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/d61b1a130f6b89a8cc49d817ec00d01a376f92bc/tiktok-it/it64-100k-10-20-30-per-cento.mp4",
+  "caption": "Con 1.600 € di stipendio, ipotizzando il 6% annuo: il 10% (160 €) arriva a 100.000 € in circa 23 anni e 9 mesi, il 20% (320 €) in 15 anni e 9 mesi, il 30% (480 €) in 12 anni.\n➕ Segui @wealthmath.it: nella puntata 5 perché più reddito batte meno caffè.\n\nTu quanto metti da parte? Scrivi la % nei commenti 👇\n🔗 Con il TUO stipendio? Lo scopri su mywealthmath.com: link in bio.\n\nSimulazione ipotetica al 6% annuo lordo, non garantita. Non è consulenza finanziaria. Voce generata con AI.\n\n#100k #risparmio #stipendio #educazionefinanziaria #soldi",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T13:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it65-100k-reddito-batte-caffe",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/d61b1a130f6b89a8cc49d817ec00d01a376f92bc/tiktok-it/it65-100k-reddito-batte-caffe.mp4",
+  "caption": "Smettere di bere caffè al bar non ti rende ricco: 36 € al mese per 10 anni, ipotizzando il 6%, fanno circa 5.900 €. Un aumento di 200 € al mese messo da parte fa circa 32.800 €.\n➕ Segui @wealthmath.it: nella puntata 6 iniziare a 20, 25 o 30 anni.\n\nCi stai lavorando? Scrivi AUMENTO nei commenti 👇\n🔗 Con il TUO stipendio? Lo scopri su mywealthmath.com: link in bio.\n\nSimulazione ipotetica al 6% annuo lordo, non garantita. Non è consulenza finanziaria. Voce generata con AI.\n\n#risparmio #reddito #caffe #educazionefinanziaria #soldi",
+  "cover_offset_ms": 300,
+  "at": "2026-12-25T13:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it66-100k-iniziare-a-20-25-30-anni",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/d61b1a130f6b89a8cc49d817ec00d01a376f92bc/tiktok-it/it66-100k-iniziare-a-20-25-30-anni.mp4",
+  "caption": "Stessi 300 € al mese fino a 60 anni, ipotizzando il 6%: da 20 anni circa 597.000 €, da 25 circa 427.000 €, da 30 circa 301.000 €. Chi inizia a 20 versa solo 36.000 € in più.\n➕ Segui @wealthmath.it: nella puntata 7 paga prima te stesso.\n\nTu a che età hai iniziato? Scrivila nei commenti 👇\n🔗 Con il TUO stipendio? Lo scopri su mywealthmath.com: link in bio.\n\nSimulazione ipotetica al 6% annuo lordo, non garantita. Non è consulenza finanziaria. Voce generata con AI.\n\n#100k #risparmio #giovani #educazionefinanziaria #soldi",
+  "cover_offset_ms": 300,
+  "at": "2026-12-26T11:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it67-100k-paga-prima-te-stesso",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/d61b1a130f6b89a8cc49d817ec00d01a376f92bc/tiktok-it/it67-100k-paga-prima-te-stesso.mp4",
+  "caption": "320 € il giorno stesso dello stipendio, con un bonifico automatico verso un conto separato: in 5 anni, ipotizzando il 6%, circa 22.300 €. E 100.000 € in circa 15 anni e 9 mesi.\n➕ Segui @wealthmath.it: la prossima serie.\n\nLo imposti questo mese? Scrivi FATTO nei commenti 👇\n🔗 Con il TUO stipendio? Lo scopri su mywealthmath.com: link in bio.\n\nSimulazione ipotetica al 6% annuo lordo, non garantita. Non è consulenza finanziaria. Voce generata con AI.\n\n#risparmio #bonifico #stipendio #educazionefinanziaria #soldi",
+  "cover_offset_ms": 300,
+  "at": "2026-12-27T17:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-quaderni-2027-1",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/167a6c5553e8b7ee6434115f60f6b6b0a8e7e6c9/stories-prodotti/video/storia-quaderni-2027.mp4",
+  "at": "2026-12-20T16:15:00+01:00",
+  "status": "published",
+  "media_id": "18111783029365531",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4056392661463289230",
+  "updated": "2026-12-20T15:15:05+00:00"
+ },
+ {
+  "id": "story-it-quaderni-2027-2",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/167a6c5553e8b7ee6434115f60f6b6b0a8e7e6c9/stories-prodotti/video/storia-quaderni-2027.mp4",
+  "at": "2026-12-20T21:15:00+01:00",
+  "status": "published",
+  "media_id": "18065324951586845",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4056543657175346275",
+  "updated": "2026-12-20T20:15:05+00:00"
+ },
+ {
+  "id": "story-it-quaderni-2027-3",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/167a6c5553e8b7ee6434115f60f6b6b0a8e7e6c9/stories-prodotti/video/storia-quaderni-2027.mp4",
+  "at": "2099-01-01T00:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-quaderni-2027-4",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/167a6c5553e8b7ee6434115f60f6b6b0a8e7e6c9/stories-prodotti/video/storia-quaderni-2027.mp4",
+  "at": "2099-01-01T00:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-reel-quaderni-2027",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/167a6c5553e8b7ee6434115f60f6b6b0a8e7e6c9/stories-prodotti/video/storia-quaderni-2027.mp4",
+  "caption": "5 minuti a settimana per sapere come spendi i tuoi soldi 💸\n\n📒 Budget 2027 (4,99 €) e 🎯 Sfida 100 buste per avere da parte 5.050 € (2,99 €): li stampi o li compili sul telefono.\n\n👉 Li trovi su mywealthmath.com: link in bio.\n\n➕ Segui @wealthmath.it per far crescere i tuoi risparmi.\n\n#risparmio #budget #educazionefinanziaria #soldi #finanzapersonale",
+  "at": "2026-12-20T16:05:00+01:00",
+  "status": "published",
+  "media_id": "18066973100636419",
+  "permalink": "https://www.instagram.com/reel/DhLMfXTBoCZ/",
+  "updated": "2026-12-20T15:11:02+00:00"
+ },
+ {
+  "id": "ig-it-reel-quaderni-2027-v2",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/939422cc8ad5a825ddd6c6b1e95fd35d429416b3/stories-prodotti/video/storia-quaderni-2027-copertina.mp4",
+  "cover_offset_ms": 200,
+  "caption": "5 minuti a settimana per sapere come spendi i tuoi soldi 💸\n\n📒 Budget 2027 (4,99 €) e 🎯 Sfida 100 buste per avere da parte 5.050 € (2,99 €): li stampi o li compili sul telefono.\n\n👉 Li trovi su mywealthmath.com: link in bio.\n\n➕ Segui @wealthmath.it per far crescere i tuoi risparmi.\n\n#risparmio #budget #educazionefinanziaria #soldi #finanzapersonale",
+  "at": "2026-12-20T16:18:00+01:00",
+  "status": "published",
+  "media_id": "18136475932900901",
+  "permalink": "https://www.instagram.com/reel/DhLORhKBe6F/",
+  "updated": "2026-12-20T15:26:34+00:00"
+ },
+ {
+  "id": "d-2026-12-20-what-is-net-worth-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/582dff5b94db953c211250213b07f0c654657561/shorts/daily/d-2026-12-20-what-is-net-worth.mp4",
+  "caption": "Under 35? The typical net worth is $33,000, down 23% since 2022 ⚖️\n\nWhat net worth is: everything you own minus everything you owe. Alex, 40, owns $340,000 and owes $240,000: net worth $100,000, 64% of the Fed median for 35-44 ($155,600).\n\n🔗 Where do YOU rank? Tap the link in our bio (mywealthmath.com/rank).\n➕ Follow @mywealthmath for daily money math.\n\nSource: Fed 2025 Survey of Consumer Finances. Alex is an illustration. Not financial advice.\n\n#networth #personalfinance #money #financialliteracy",
+  "cover_offset_ms": 300,
+  "at": "2026-12-25T01:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it61",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it61-100k-quanto-risparmiare-al-mese-storia.mp4",
+  "caption": "",
+  "at": "2026-12-21T13:30:00+01:00",
+  "status": "published",
+  "media_id": "18437294272151277",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4057034393122982650",
+  "updated": "2026-12-21T12:30:04+00:00"
+ },
+ {
+  "id": "story-it-nuovo-reel-it58",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it58-50-30-20-coppia-3000-storia.mp4",
+  "caption": "",
+  "at": "2026-12-21T19:30:00+01:00",
+  "status": "published",
+  "media_id": "18154036774562414",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4057215983038005284",
+  "updated": "2026-12-21T18:30:05+00:00"
+ },
+ {
+  "id": "story-it-nuovo-reel-it62",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it62-100k-10mila-in-un-anno-storia.mp4",
+  "caption": "",
+  "at": "2026-12-22T13:30:00+01:00",
+  "status": "published",
+  "media_id": "17932093020196347",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4057759423860753865",
+  "updated": "2026-12-22T12:30:05+00:00"
+ },
+ {
+  "id": "story-it-nuovo-reel-it47",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it47-tfr-parte-2-quanto-maturi-storia.mp4",
+  "caption": "",
+  "at": "2026-12-22T19:30:00+01:00",
+  "status": "published",
+  "media_id": "18112155643967097",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4057940367006166154",
+  "updated": "2026-12-22T18:30:05+00:00"
+ },
+ {
+  "id": "story-it-nuovo-reel-it63",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it63-100k-i-primi-sono-i-piu-difficili-storia.mp4",
+  "caption": "",
+  "at": "2026-12-23T13:30:00+01:00",
+  "status": "published",
+  "media_id": "18106267610669049",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4058483940617267944",
+  "updated": "2026-12-23T12:30:05+00:00"
+ },
+ {
+  "id": "story-it-nuovo-reel-it64",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it64-100k-10-20-30-per-cento-storia.mp4",
+  "caption": "",
+  "at": "2026-12-24T13:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it48",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it48-tfr-parte-3-azienda-o-fondo-tasse-storia.mp4",
+  "caption": "",
+  "at": "2026-12-24T19:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it65",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it65-100k-reddito-batte-caffe-storia.mp4",
+  "caption": "",
+  "at": "2026-12-25T13:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it49",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it49-tfr-parte-4-fondo-pensione-o-etf-storia.mp4",
+  "caption": "",
+  "at": "2026-12-25T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it66",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it66-100k-iniziare-a-20-25-30-anni-storia.mp4",
+  "caption": "",
+  "at": "2026-12-26T11:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it40",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it40-serie-50-30-20-parte-1-storia.mp4",
+  "caption": "",
+  "at": "2026-12-26T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it67",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it67-100k-paga-prima-te-stesso-storia.mp4",
+  "caption": "",
+  "at": "2026-12-27T18:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it41",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it41-serie-50-30-20-parte-2-storia.mp4",
+  "caption": "",
+  "at": "2026-12-27T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it42",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it42-serie-50-30-20-parte-3-storia.mp4",
+  "caption": "",
+  "at": "2026-12-28T13:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it43",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it43-50-euro-parte-2-cento-euro-storia.mp4",
+  "caption": "",
+  "at": "2026-12-28T19:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it44",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it44-50-euro-parte-3-25-o-35-anni-storia.mp4",
+  "caption": "",
+  "at": "2026-12-29T13:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it45",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it45-50-euro-parte-4-piu-10-ogni-anno-storia.mp4",
+  "caption": "",
+  "at": "2026-12-29T19:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it50",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it50-10mila-parte-1-conto-deposito-storia.mp4",
+  "caption": "",
+  "at": "2026-12-30T13:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it51",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it51-10mila-parte-2-tre-domande-storia.mp4",
+  "caption": "",
+  "at": "2026-12-31T13:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it52",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it52-10mila-parte-3-tre-strade-10-anni-storia.mp4",
+  "caption": "",
+  "at": "2026-12-31T19:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it39",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it39-sfida-5-euro-al-giorno-storia.mp4",
+  "caption": "",
+  "at": "2027-01-01T13:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it53",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it53-sp500-parte-1-100-euro-25-anni-storia.mp4",
+  "caption": "",
+  "at": "2027-01-01T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it54",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it54-sp500-parte-2-msci-world-storia.mp4",
+  "caption": "",
+  "at": "2027-01-02T11:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it55",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it55-sp500-parte-3-mercati-emergenti-storia.mp4",
+  "caption": "",
+  "at": "2027-01-02T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it36",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it36-tre-euro-al-giorno-storia.mp4",
+  "caption": "",
+  "at": "2027-01-03T18:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it37",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it37-30-euro-al-mese-storia.mp4",
+  "caption": "",
+  "at": "2027-01-03T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it38",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/171f17ea5f2963c08daaf6469f49d535d58ce374/stories-reel/it38-spesa-meno-10-per-cento-storia.mp4",
+  "caption": "",
+  "at": "2027-01-04T13:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "s18-average-reel",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/983c457b7a42d5fb59de0a222a5883831f532ece/shorts/18-m-average.mp4",
+  "caption": "The average American household is worth about $1.24 million. The median has $215,900: less than a fifth of the average (Fed SCF 2025). Compare yourself to the median for your age: tap the link in our bio (mywealthmath.com/rank). Not financial advice. #networth #personalfinance #money #401k",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T01:30:00+01:00",
+  "status": "published",
+  "source": "short18 copy (social thread)",
+  "media_id": "17896462080456794",
+  "permalink": "https://www.instagram.com/reel/DhT7AxMxQp9/",
+  "updated": "2026-12-24T00:30:05+00:00"
+ },
+ {
+  "id": "ig-it-it69-pensione-67-anni-20-anni-contributi",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/e2084e6b0074e862a31b28edeb14f0277adbf20b/tiktok-it/it69-pensione-67-anni-20-anni-contributi.mp4",
+  "caption": "Pensione a 67 anni con 20 anni di contributi: circa 809 € lordi al mese, in un esempio con 25.000 € lordi l'anno.\n➕ Segui @wealthmath.it per la parte 2: con 30 anni di contributi.\n\nTu quanti anni di contributi hai? Scrivilo nei commenti 👇\nCalcolo contributivo: 33% all'INPS, rivalutazione ipotetica 1,5%, coefficiente a 67 anni dal 2027 5,514% (era 5,608%). Dal 2027 servono 67 anni e 1 mese e almeno 20 anni di contributi.\n🔗 Quanto mettere da parte in più? Lo calcoli su mywealthmath.com: link in bio.\n\nEsempio ipotetico, importi lordi. La stima ufficiale la trovi sul simulatore INPS. Non è consulenza finanziaria. Voce generata con AI.\n\n#pensione #inps #contributi #educazionefinanziaria #risparmio",
+  "cover_offset_ms": 300,
+  "at": "2026-12-21T21:00:00+01:00",
+  "status": "published",
+  "media_id": "17984762990915526",
+  "permalink": "https://www.instagram.com/reel/DhOSUccFL84/",
+  "updated": "2026-12-21T20:00:05+00:00"
+ },
+ {
+  "id": "story-it-nuovo-reel-it69",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/e2084e6b0074e862a31b28edeb14f0277adbf20b/stories-reel/it69-pensione-67-anni-20-anni-contributi-storia.mp4",
+  "caption": "",
+  "at": "2026-12-21T21:30:00+01:00",
+  "status": "published",
+  "media_id": "18314786353305155",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4057275971630311579",
+  "updated": "2026-12-21T20:30:04+00:00"
+ },
+ {
+  "id": "ig-it-it68-50-30-20-tuo-stipendio",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/e2084e6b0074e862a31b28edeb14f0277adbf20b/tiktok-it/it68-50-30-20-tuo-stipendio.mp4",
+  "caption": "Regola 50/30/20 sul tuo stipendio: con 1.800 € metti da parte 4.320 € l'anno.\n➕ Segui @wealthmath.it: nel prossimo, cosa fare se a fine mese non avanza niente.\n\n1.300 € → 650 · 390 · 260 €\n1.800 € → 900 · 540 · 360 €\n2.500 € → 1.250 · 750 · 500 €\n\n💬 Scrivi BUDGET nei commenti e ti rispondo con il link ai fogli gratis 50/30/20 e Sfida 100 buste.\n\nEsempio indicativo su stipendi netti, da adattare al proprio caso. Non è consulenza finanziaria. Voce generata con AI.\n\n#regola503020 #budget #stipendio #risparmio #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-22T21:00:00+01:00",
+  "status": "published",
+  "media_id": "18093250739305539",
+  "permalink": "https://www.instagram.com/reel/DhQ3HidhhNz/",
+  "updated": "2026-12-22T20:00:05+00:00"
+ },
+ {
+  "id": "story-it-nuovo-reel-it68",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/e2084e6b0074e862a31b28edeb14f0277adbf20b/stories-reel/it68-50-30-20-tuo-stipendio-storia.mp4",
+  "caption": "",
+  "at": "2026-12-22T21:30:00+01:00",
+  "status": "published",
+  "media_id": "18123599821770767",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4058000758833250397",
+  "updated": "2026-12-22T20:30:04+00:00"
+ },
+ {
+  "id": "ig-it-it70-pensione-67-anni-30-anni-contributi",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/8b2ed97f96e4a085f477f9d4a2a00865cfbed4c8/tiktok-it/it70-pensione-67-anni-30-anni-contributi.mp4",
+  "caption": "Pensione a 67 anni con 30 anni di contributi: circa 1.314 € lordi al mese, 505 € in più che con 20 anni. Esempio con 25.000 € lordi l'anno. Parte 2, la 1 è sul profilo.\n➕ Segui @wealthmath.it per la parte 3: la pensione anticipata a 64 anni.\n\nTu quanti anni di contributi hai? Scrivilo nei commenti 👇\nCalcolo contributivo: 33% all'INPS, rivalutazione ipotetica 1,5%, coefficiente a 67 anni dal 2027 5,514%.\n🔗 Quanto mettere da parte in più? Lo calcoli su mywealthmath.com: link in bio.\n\nEsempio ipotetico, importi lordi. La stima ufficiale la trovi sul simulatore INPS. Non è consulenza finanziaria. Voce generata con AI.\n\n#pensione #inps #contributi #educazionefinanziaria #risparmio",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it70",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/8b2ed97f96e4a085f477f9d4a2a00865cfbed4c8/stories-reel/it70-pensione-67-anni-30-anni-contributi-storia.mp4",
+  "caption": "",
+  "at": "2026-12-24T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it71-se-non-avanza-niente",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/8b2ed97f96e4a085f477f9d4a2a00865cfbed4c8/tiktok-it/it71-se-non-avanza-niente.mp4",
+  "caption": "A fine mese non avanza niente? 30 € al mese li trovi: sono 360 € l'anno.\n➕ Segui @wealthmath.it: nel prossimo, quanto tenere nel fondo di emergenza.\n\n1️⃣ Per 30 giorni segni ogni spesa\n2️⃣ 3 abbonamenti da 9,99 € = 30 € al mese\n3️⃣ Bonifico automatico il giorno dello stipendio\nOppure la sfida delle 100 buste: 5.050 € in tutto.\n\n💬 Scrivi BUDGET nei commenti e ti rispondo con il link ai fogli gratis 50/30/20 e Sfida 100 buste.\n\nEsempi indicativi, da adattare al proprio caso. Non è consulenza finanziaria. Voce generata con AI.\n\n#risparmio #budget #sfida100buste #soldi #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-26T17:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it71",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/8b2ed97f96e4a085f477f9d4a2a00865cfbed4c8/stories-reel/it71-se-non-avanza-niente-storia.mp4",
+  "caption": "",
+  "at": "2026-12-26T17:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "d-2026-12-21-social-security-cola-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b4d31d180fc4812c37e709e984e25d4659be8dc7/shorts/daily/d-2026-12-21-social-security-cola.mp4",
+  "caption": "Social Security: $2,095 → $2,170 in January 📬\n\nHow the COLA works: SSA measures inflation from July to September and raises every check by the same %. For 2027 it's 3.6%: your check x 1.036. Paid Jan 13, 20 or 27 depending on your birthday.\n\n🔗 What's YOUR new check? Tap the link in our bio (mywealthmath.com/cola).\n➕ Follow @mywealthmath for daily money math.\n\nSource: SSA. Not financial advice.\n\n#socialsecurity #retirement #personalfinance #financialliteracy",
+  "cover_offset_ms": 300,
+  "at": "2026-12-26T01:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2026-12-22",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20261222.jpg",
+  "caption": "",
+  "at": "2026-12-22T08:00:00+01:00",
+  "status": "published",
+  "media_id": "18102895874124530",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4057593055649877375",
+  "updated": "2026-12-22T07:00:05+00:00"
+ },
+ {
+  "id": "story-it-mattino-2026-12-23",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20261223.jpg",
+  "caption": "",
+  "at": "2099-01-01T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2026-12-24",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20261224.jpg",
+  "caption": "",
+  "at": "2026-12-24T08:00:00+01:00",
+  "status": "published",
+  "media_id": "18099223043240782",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4059042601953472829",
+  "updated": "2026-12-24T07:00:05+00:00"
+ },
+ {
+  "id": "story-it-mattino-2026-12-25",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20261225.jpg",
+  "caption": "",
+  "at": "2026-12-25T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2026-12-26",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20261226.jpg",
+  "caption": "",
+  "at": "2026-12-26T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2026-12-27",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20261227.jpg",
+  "caption": "",
+  "at": "2026-12-27T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2026-12-28",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20261228.jpg",
+  "caption": "",
+  "at": "2026-12-28T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2026-12-29",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20261229.jpg",
+  "caption": "",
+  "at": "2026-12-29T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2026-12-30",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20261230.jpg",
+  "caption": "",
+  "at": "2026-12-30T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2026-12-31",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20261231.jpg",
+  "caption": "",
+  "at": "2026-12-31T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2027-01-01",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20270101.jpg",
+  "caption": "",
+  "at": "2027-01-01T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2027-01-02",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20270102.jpg",
+  "caption": "",
+  "at": "2027-01-02T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2027-01-03",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20270103.jpg",
+  "caption": "",
+  "at": "2027-01-03T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2027-01-04",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20270104.jpg",
+  "caption": "",
+  "at": "2027-01-04T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2027-01-05",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/112a184a0420bdaded0fd84bf9c36da1528d12bf/stories-prodotti/mattino/mattino-20270105.jpg",
+  "caption": "",
+  "at": "2027-01-05T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it72-tredicesima-tasse",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/cc94953362f70b16102638d1f6a831979ac27b84/tiktok-it/it72-tredicesima-tasse.mp4",
+  "caption": "Tredicesima: con 1.800 € di stipendio ne prendi 1.536 €. Perché 264 € in meno?\n➕ Segui @wealthmath.it: nel prossimo video, 1.000 € di tredicesima l'anno che in 20 anni diventano 36.786 € (se ipotizziamo il 6%).\n\nStesso lordo (2.197 €), stessa aliquota (23%): sulla tredicesima mancano solo le detrazioni per lavoro dipendente, che hai già nei 12 stipendi. Non le perdi.\n\n💬 Scrivi BUDGET nei commenti e ti rispondo con il link ai fogli gratis.\n\nEsempio semplificato: dipendente privato, 13 mensilità, senza addizionali regionali e comunali. Non è consulenza fiscale. Voce generata con AI.\n\n#tredicesima #bustapaga #tasse #budget #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-23T21:00:00+01:00",
+  "status": "published",
+  "media_id": "18228935884353617",
+  "permalink": "https://www.instagram.com/reel/DhTb7ZUhC-2/",
+  "updated": "2026-12-23T20:00:04+00:00"
+ },
+ {
+  "id": "story-it-nuovo-reel-it72",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/cc94953362f70b16102638d1f6a831979ac27b84/stories-reel/it72-tredicesima-tasse-storia.mp4",
+  "caption": "",
+  "at": "2026-12-23T21:30:00+01:00",
+  "status": "published",
+  "media_id": "17909378301608298",
+  "permalink": "https://www.instagram.com/stories/wealthmath.it/4058725742470806283",
+  "updated": "2026-12-23T20:30:05+00:00"
+ },
+ {
+  "id": "story-it-regali-gratis-2026-12-22",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/46782f23de82506e3a79723a240c2721cb47ab96/stories-prodotti/evidenza/regali-gratis.jpg",
+  "caption": "",
+  "at": "2099-01-01T12:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-calcoli-2026-12-22",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/22d9be8e51ddd1d1b9fb8f63e284815ee1bf7bd1/stories-prodotti/evidenza/fai-i-tuoi-calcoli.jpg",
+  "caption": "",
+  "at": "2099-01-01T12:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "s19-381-month-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/f2d4256483214517e23fad7aa79c0ddb6557d4ba/shorts/19-381-a-month-v1.mp4",
+  "caption": "$381 a month makes you a millionaire 💰 (40 years at 7%). Wait 10 years and it's $820 a month. Wait 20 and it's $1,920.\nHow many years do you have left? Tell me below 👇\nFind your own number, free: link in bio (mywealthmath.com/1m)\n➕ Follow @mywealthmath for more money math.\nIllustration only, not financial advice.\n#compoundinterest #millionaire #investing #personalfinance #moneytips",
+  "cover_offset_ms": 300,
+  "at": "2026-12-27T01:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it75-conti2027-spese-annuali",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/tiktok-it/it75-conti2027-spese-annuali.mp4",
+  "caption": "Bollo, assicurazione, regali: 2.750 € l'anno che ti prendono di sorpresa. Diviso 12 fa 229 € al mese.\n➕ Segui @wealthmath.it: nel prossimo video, 50 € al mese per 20 anni diventano 23.102 € (se ipotizziamo il 6%).\n\nBollo 250 + RC auto 600 + regali 400 + TARI 300 + vacanze 1.200 = 2.750 €. Li sposti il giorno dello stipendio.\n\n💬 Scrivi BUDGET nei commenti e ti mando il foglio gratis.\n\nCifre di esempio. Non è consulenza finanziaria. Voce generata con AI.\n\n#budget #risparmio #spese #conti2027 #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-29T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it75",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/stories-reel/it75-conti2027-spese-annuali-storia.mp4",
+  "caption": "",
+  "at": "2026-12-29T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it76-conti2027-50-euro",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/tiktok-it/it76-conti2027-50-euro.mp4",
+  "caption": "50 € al mese per 20 anni: se ipotizziamo il 6%, diventano 23.102 €.\n➕ Segui @wealthmath.it: nel prossimo video, il TFR dai 40 anni arriva a 97.569 € (se ipotizziamo il 4%).\n\n10 anni 8.194 € · 20 anni 23.102 € (versati 12.000 €) · 30 anni 50.226 €.\n\n💬 Scrivi PAC nei commenti e ti mando il calcolatore gratis.\n\nIpotesi 6% annuo, prima di tasse e costi. Rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#pac #investire #risparmio #conti2027 #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-30T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it76",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/stories-reel/it76-conti2027-50-euro-storia.mp4",
+  "caption": "",
+  "at": "2026-12-30T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it77-conti2027-tfr-40-anni",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/tiktok-it/it77-conti2027-tfr-40-anni.mp4",
+  "caption": "Hai 40 anni e 30.000 € lordi? Ogni anno maturi 2.072 € di TFR: fino a 67 anni sono 55.950 €.\n➕ Segui @wealthmath.it: nel prossimo video, il fondo di emergenza: con 1.500 € di spese al mese ti servono 4.500 €.\n\nSe ipotizziamo il 4% l'anno, 97.569 € prima delle tasse.\n\n💬 Scrivi PENSIONE nei commenti e ti mando il calcolatore gratis.\n\nEsempio semplificato, ipotesi 4% annuo. Non è consulenza finanziaria. Voce generata con AI.\n\n#tfr #pensione #fondopensione #conti2027 #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2027-01-04T19:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it77",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/stories-reel/it77-conti2027-tfr-40-anni-storia.mp4",
+  "caption": "",
+  "at": "2027-01-04T19:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it78-conti2027-fondo-emergenza",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/tiktok-it/it78-conti2027-fondo-emergenza.mp4",
+  "caption": "Quanto tenere nel fondo di emergenza? Con 1.500 € di spese al mese, 4.500 €.\n➕ Segui @wealthmath.it: nel prossimo video, pensione a 64 anni: l'assegno deve essere almeno 1.639 € al mese.\n\nDa 3 a 6 mesi di spese: 4.500-9.000 €. Con 150 € al mese ci arrivi in 30 mesi.\n\n💬 Scrivi BUDGET nei commenti e ti mando il foglio gratis.\n\nRegola pratica, cifre di esempio. Non è consulenza finanziaria. Voce generata con AI.\n\n#fondoemergenza #risparmio #budget #conti2027 #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2027-01-05T19:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it78",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/stories-reel/it78-conti2027-fondo-emergenza-storia.mp4",
+  "caption": "",
+  "at": "2027-01-05T19:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it79-conti2027-pensione-64",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/tiktok-it/it79-conti2027-pensione-64.mp4",
+  "caption": "Pensione a 64 anni: l'assegno deve arrivare ad almeno 1.639 € lordi al mese.\n➕ Segui @wealthmath.it: nel prossimo video, il piano 2027 in tre numeri: 429 € al mese.\n\nAnticipata contributiva 2027: 64 anni e 1 mese, 20 anni di contributi tutti dopo il 1996, assegno almeno 3 volte l'assegno sociale (soglia più bassa per le mamme). Con 25.000 € lordi e 20 anni, a 67 anni circa 809 €.\n\n💬 Scrivi PENSIONE nei commenti e ti mando il calcolatore gratis.\n\nSoglia calcolata con l'assegno sociale 2026. Verifica il tuo caso con l'INPS. Non è consulenza. Voce generata con AI.\n\n#pensione #pensioneanticipata #inps #conti2027 #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2027-01-07T19:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it79",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/stories-reel/it79-conti2027-pensione-64-storia.mp4",
+  "caption": "",
+  "at": "2027-01-07T19:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it80-conti2027-piano",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/tiktok-it/it80-conti2027-piano.mp4",
+  "caption": "Il tuo piano 2027 in tre numeri: 429 € al mese.\n➕ Segui @wealthmath.it: nel prossimo video, 1.000 € di tredicesima l'anno in 20 anni diventano 36.786 € (se ipotizziamo il 6%).\n\n229 € spese dell'anno + 150 € fondo emergenza + 50 € investiti. Con 1.800 € netti è il 24%.\n\n💬 Scrivi BUDGET nei commenti e ti mando il foglio gratis.\n\nCifre di esempio. Non è consulenza finanziaria. Voce generata con AI.\n\n#budget #risparmio #conti2027 #stipendio #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2027-01-08T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it80",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/stories-reel/it80-conti2027-piano-storia.mp4",
+  "caption": "",
+  "at": "2027-01-08T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it81-conti2027-tredicesima-1000",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/tiktok-it/it81-conti2027-tredicesima-1000.mp4",
+  "caption": "1.000 € di tredicesima ogni anno: in 20 anni, se ipotizziamo il 6%, diventano 36.786 €.\n➕ Segui @wealthmath.it: nel prossimo video, 50 € al mese per 30 anni diventano 50.226 € (se ipotizziamo il 6%).\n\nDi tasca tua 20.000 €, gli altri 16.786 € li fanno gli interessi.\n\n💬 Scrivi PAC nei commenti e ti mando il calcolatore gratis.\n\nIpotesi 6% annuo, prima di tasse e costi. Rendimenti non garantiti. Non è consulenza finanziaria. Voce generata con AI.\n\n#tredicesima #pac #investire #conti2027 #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2027-01-13T19:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it81",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5443aa2f60adde6d65264fae11e809771eb69b28/stories-reel/it81-conti2027-tredicesima-1000-storia.mp4",
+  "caption": "",
+  "at": "2027-01-13T19:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2027-01-06",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b8e6ca56fea135991feef6f506387ce191f0a999/stories-prodotti/mattino/mattino-20270106.jpg",
+  "caption": "",
+  "at": "2027-01-06T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2027-01-07",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b8e6ca56fea135991feef6f506387ce191f0a999/stories-prodotti/mattino/mattino-20270107.jpg",
+  "caption": "",
+  "at": "2027-01-07T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2027-01-08",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b8e6ca56fea135991feef6f506387ce191f0a999/stories-prodotti/mattino/mattino-20270108.jpg",
+  "caption": "",
+  "at": "2027-01-08T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2027-01-09",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b8e6ca56fea135991feef6f506387ce191f0a999/stories-prodotti/mattino/mattino-20270109.jpg",
+  "caption": "",
+  "at": "2027-01-09T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-mattino-2027-01-14",
+  "account": "it",
+  "type": "story",
+  "image_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b8e6ca56fea135991feef6f506387ce191f0a999/stories-prodotti/mattino/mattino-20270114.jpg",
+  "caption": "",
+  "at": "2027-01-14T08:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "d-2026-12-22-cpi-pce-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/4891a39a7661f74fd4ad2b466dcdd564366e5a88/shorts/daily/d-2026-12-22-cpi-vs-pce.mp4",
+  "caption": "$1,000 → $964: prices rose 3.7% in a year. But the Fed watches a different number. CPI vs PCE, explained with two shopping carts 🛒\nMaya's $5,000 in checking loses $178 of buying power in a year. What does YOUR cash lose? Tap the link in our bio (mywealthmath.com/cash).\n➕ Follow for daily money math.\nSource: BLS, Federal Reserve. Not financial advice.\n#inflation #personalfinance #money #fed",
+  "cover_offset_ms": 300,
+  "at": "2026-12-28T01:30:00+01:00",
   "status": "queued",
-  "source": "short17 copy (social thread)"
+  "source": "daily Short 22/12 (thread Far crescere il canale YouTube USA)"
+ },
+ {
+  "id": "ig-it-it82-pensione-quanto-prendo",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5fdb774a6eccbb0329ac2cbe63b74c503e4ddb62/tiktok-it/it82-pensione-quanto-prendo.mp4",
+  "caption": "Pensione: quanto prendi davvero? Con 25.000 € lordi l'anno, dipende dagli anni di contributi.\n➕ Segui @wealthmath.it: nel prossimo video, 1.314 € lordi di pensione diventano 1.120 € netti.\n\nA 67 anni, lordi al mese: 20 anni 809 € · 30 anni 1.314 € · 40 anni 1.899 €. Il 33% del lordo va all'INPS, si rivaluta, e a 67 anni si moltiplica per il 5,514%.\n\n💬 Scrivi PENSIONE nei commenti e ti mando il calcolatore gratis.\n\nStima semplificata (rivalutazione ipotetica 1,5%). Non è consulenza. Voce generata con AI.\n\n#pensione #inps #quantoprendo #contributi #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-28T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it82",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5fdb774a6eccbb0329ac2cbe63b74c503e4ddb62/stories-reel/it82-pensione-quanto-prendo-storia.mp4",
+  "caption": "",
+  "at": "2026-12-28T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it83-pensione-netta-dal-lordo",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5fdb774a6eccbb0329ac2cbe63b74c503e4ddb62/tiktok-it/it83-pensione-netta-dal-lordo.mp4",
+  "caption": "Pensione netta dal lordo: 1.314 € lordi diventano 1.120 € netti al mese.\n➕ Segui @wealthmath.it: nel prossimo video, pensione a 64 anni: l'assegno deve essere almeno 1.639 € al mese.\n\n17.082 € lordi l'anno · IRPEF 23% 3.929 € · detrazione pensionati 1.403 € · tasse vere 2.526 €.\n\n💬 Scrivi PENSIONE nei commenti e ti mando il calcolatore gratis.\n\nEsempio senza addizionali regionali e comunali. Non è consulenza fiscale. Voce generata con AI.\n\n#pensione #pensionenetta #irpef #inps #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-31T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it83",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/5fdb774a6eccbb0329ac2cbe63b74c503e4ddb62/stories-reel/it83-pensione-netta-dal-lordo-storia.mp4",
+  "caption": "",
+  "at": "2026-12-31T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it84-natale-nipote",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/ebd81d079365738a6c606bccd2aadaa8f9b2aae0/tiktok-it/it84-natale-nipote.mp4",
+  "caption": "100 € ogni Natale a tuo nipote possono diventare 37.861 € (ipotesi 6% annuo). 🎄\n➕ Segui @wealthmath.it: tra pochi giorni, 100 € al mese che in 20 anni diventano 46.204 € (ipotesi 6%).\n\n18 Natali × 100 € = 1.800 € regalati. Se ipotizziamo il 6% annuo, a 18 anni sono 3.276 € e, se non li tocca, a 60 anni 37.861 €. Tolta l'inflazione (ipotesi 2%): circa 11.500 € di oggi.\n\n💬 Scrivi PAC nei commenti: ti mando il calcolatore.\n\nRendimento ipotetico, non garantito, prima di tasse e costi. Non è consulenza finanziaria. Voce generata con AI.\n\n#natale #nipoti #pac #risparmio #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T11:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it84",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/947359c312b253f424910e9ce19e9e0ebb4e6866/stories-reel/it84-natale-nipote-storia.mp4",
+  "caption": "",
+  "at": "2026-12-24T11:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "d-2026-12-23-pce-inflation-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/4dc16d0c15eb61a8a719a8a12f469031094b2aff/shorts/daily/d-2026-12-23-pce-inflation.mp4",
+  "caption": "The Fed's favorite inflation number just came out: 3.8%. The target is 2% 🚦 How PCE works and why rates stay high.\nBen's $10,000 in cash buys only $6,887 of stuff in 10 years at 3.8%. What about YOUR cash? Tap the link in our bio (mywealthmath.com/cash).\n➕ Follow for daily money math.\nSource: BEA, Federal Reserve. Not financial advice.\n#inflation #fed #personalfinance #money",
+  "cover_offset_ms": 300,
+  "at": "2026-12-29T01:30:00+01:00",
+  "status": "queued",
+  "source": "daily Short 23/12 (thread Far crescere il canale YouTube USA)"
+ },
+ {
+  "id": "ig-it-it85-auguri-natale",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/c9838d5357311b627adaa2108d284eab006ce530/tiktok-it/it85-auguri-natale.mp4",
+  "caption": "🎄 Il nostro 50/30/20 di Natale: 50% affetti, 30% risate, 20% panettone.\n\nTi auguriamo debiti che si sciolgono come la neve e risparmi che crescono come un albero. Grazie di essere qui con noi. Buon Natale da WealthMath Italia! ❤️\n\nE il tuo 50/30/20 di Natale qual è?\n\nVoce generata con AI.\n#buonnatale #natale #risparmio #budget #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T06:30:00+01:00",
+  "status": "published",
+  "media_id": "17900581671682960",
+  "permalink": "https://www.instagram.com/reel/DhUdJGGq0Pg/",
+  "updated": "2026-12-24T05:30:04+00:00"
+ },
+ {
+  "id": "ig-en-merry-christmas",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/c9838d5357311b627adaa2108d284eab006ce530/shorts/en-merry-christmas.mp4",
+  "caption": "🎄 Our Christmas 50/30/20: 50% family, 30% laughter, 20% cookies.\n\nMay your debts melt like snow and your savings grow like a tree. Thank you for being here with us. Merry Christmas from WealthMath! ❤️\n\nWhat's your holiday 50/30/20?\n\nAI-generated voice.\n#merrychristmas #christmas #budgeting #savingmoney #personalfinance",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T06:30:00+01:00",
+  "status": "published",
+  "media_id": "18172415803488821",
+  "permalink": "https://www.instagram.com/reel/DhUdRjqshAG/",
+  "updated": "2026-12-24T05:30:04+00:00"
+ },
+ {
+  "id": "ig-it-it86-gara-pac-100-euro-dal-2000",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/862d8d85920d5217f0d6ae3975835d928ae947b0/tiktok-it/it86-gara-pac-100-euro-dal-2000.mp4",
+  "caption": "100 € al mese in un PAC sull'S&P 500 dal 2000: 32.300 € versati, 206.651 € a novembre 2026.\n➕ Segui @wealthmath.it: nel prossimo video, 10.000 € investiti prima del crollo del 2008. Oggi sono 87.960 €.\n\nIn mezzo ci sono stati quasi 12 anni difficili, con il valore spesso sotto i soldi versati. Tu avresti continuato? 💬 Scrivi PAC nei commenti.\n👉 Fai i conti con la tua cifra, gratis: mywealthmath.com, link in bio.\nDati storici in euro, dividendi reinvestiti, prima di tasse e costi. Il passato non garantisce il futuro. Non è consulenza.\n\nVoce generata con AI.\n#pac #sp500 #risparmio #investimenti #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-25T19:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it86",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/6dd61c259cd4574365210f4b48d3fe69a3baf6d3/stories-reel/it86-gara-pac-100-euro-dal-2000-storia.mp4",
+  "caption": "",
+  "at": "2026-12-25T19:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it87-gara-prima-del-crollo-2007",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/862d8d85920d5217f0d6ae3975835d928ae947b0/tiktok-it/it87-gara-prima-del-crollo-2007.mp4",
+  "caption": "Chi ha venduto è fermo a 5.558 €. Chi è rimasto, a novembre 2026, ne ha 87.960.\n➕ Segui @wealthmath.it: nel prossimo video, liquidità, borsa o oro dal 2000? Il vincitore arriva a 70.920 €.\n\nChi è rimasto ha aspettato più di 4 anni solo per tornare in pari. Tu cosa avresti fatto? 💬 Scrivi PAC nei commenti.\n👉 Fai i conti con la tua cifra, gratis: mywealthmath.com, link in bio.\nS&P 500 in euro, dividendi reinvestiti, prima di tasse e costi. Il passato non garantisce il futuro. Non è consulenza.\n\nVoce generata con AI.\n#pac #sp500 #crisi2008 #risparmio #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-26T13:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it87",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/6dd61c259cd4574365210f4b48d3fe69a3baf6d3/stories-reel/it87-gara-prima-del-crollo-2007-storia.mp4",
+  "caption": "",
+  "at": "2026-12-26T13:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it88-gara-conto-sp500-oro",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/862d8d85920d5217f0d6ae3975835d928ae947b0/tiktok-it/it88-gara-conto-sp500-oro.mp4",
+  "caption": "Tolta l'inflazione, a novembre 2026: conto 5.752 €, S&P 500 44.020 €, oro 70.920 €.\n➕ Segui @wealthmath.it: nel prossimo video, 50 € al mese per 30 anni: 50.226 €, ipotizzando il 6%.\n\nMa quest'anno l'oro è già sceso parecchio: nessuno vince sempre. Tu quale avresti scelto? 💬 Scrivi PAC nei commenti.\n👉 Fai i conti con la tua cifra, gratis: mywealthmath.com, link in bio.\nPotere d'acquisto in euro, dividendi inclusi, conto a interessi zero, prima di tasse. Il passato non garantisce il futuro. Non è consulenza.\n\nVoce generata con AI.\n#pac #oro #sp500 #inflazione #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-27T13:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it88",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/6dd61c259cd4574365210f4b48d3fe69a3baf6d3/stories-reel/it88-gara-conto-sp500-oro-storia.mp4",
+  "caption": "",
+  "at": "2026-12-27T13:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it89-gara-50-euro-30-anni",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/9f08c24125d4a85a4176358e451e422edba21893/tiktok-it/it89-gara-50-euro-30-anni.mp4",
+  "caption": "50 € al mese per 30 anni, ipotizzando il 6%: 50.226 €, ma se inizi 10 anni dopo sono 23.102 €.\n➕ Segui @wealthmath.it: nel prossimo video, le spese che ti sorprendono ogni anno. Fanno 2.750 €.\n\nLa differenza nei versamenti è di soli 6.000 €: il resto lo fa il tempo. Tu quando hai iniziato? 💬 Scrivi PAC nei commenti.\n👉 Fai i conti con la tua cifra, gratis: mywealthmath.com, link in bio.\nRendimento ipotetico costante, prima di tasse, costi e inflazione. I rendimenti reali non sono garantiti. Non è consulenza.\n\nVoce generata con AI.\n#pac #interessecomposto #risparmio #investimenti #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-28T17:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it89",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/4914bd9c90d958b2802b6bf964eed17586389503/stories-reel/it89-gara-50-euro-30-anni-storia.mp4",
+  "caption": "",
+  "at": "2026-12-28T17:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it90-pensione-stipendio-2000",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/0c468edcae365b45dce4705077d2fda9862d7bb9/tiktok-it/it90-pensione-stipendio-2000.mp4",
+  "caption": "Con 2.000 € netti di stipendio, la pensione a 67 anni con 30 anni di contributi è di circa 1.438 € netti: 562 € in meno ogni mese.\n➕ Segui @wealthmath.it: nel prossimo video, con 25.000 € lordi e 30 anni di contributi, 1.314 € al mese.\n\nIpotesi: 2.000 € netti × 13 (RAL 33.600 €), contributi 33%, rivalutazione 1,5%, coefficiente a 67 anni 5,514%, IRPEF 2026 senza addizionali.\nLa tua pensione? Scrivi PENSIONE nei commenti 👇 Fai i conti gratis su mywealthmath.com: link in bio. Stima semplificata, non è consulenza.\n\nVoce generata con AI.\n#pensione #stipendio #inps #pensionenetta #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-24T16:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it90",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/0c468edcae365b45dce4705077d2fda9862d7bb9/stories-reel/it90-pensione-stipendio-2000-storia.mp4",
+  "caption": "",
+  "at": "2026-12-24T16:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it91-pensione-gennaio-2027-aumento",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/ec1a96daf534c492536690ba1f56d55ace27ac0d/tiktok-it/it91-pensione-gennaio-2027-aumento.mp4",
+  "caption": "Pensione di gennaio 2027: +3,2%. Con 1.500 € lordi sono 48 € in più al mese.\n➕ Segui @wealthmath.it: nel prossimo video, con 25.000 € lordi e 40 anni di contributi, 1.899 € al mese.\n\nLo fissa il decreto MEF del 13/11/2026 (Gazzetta Ufficiale n. 274 del 24/11/2026), salvo conguaglio. Aumento pieno fino a 4 volte il minimo (circa 2.447 € lordi): 1.000 € → 1.032 €, 2.000 € → 2.064 €. Sopra, la percentuale è ridotta.\nLa tua pensione? Scrivi PENSIONE nei commenti 👇 Fai i conti gratis su mywealthmath.com: link in bio. Importi lordi, prima dell'IRPEF. Non è consulenza.\n\nVoce generata con AI.\n#pensione #pensioni2027 #rivalutazione #inps #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-26T19:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it91",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/ec1a96daf534c492536690ba1f56d55ace27ac0d/stories-reel/it91-pensione-gennaio-2027-aumento-storia.mp4",
+  "caption": "",
+  "at": "2026-12-26T19:30:00+01:00",
+  "status": "queued"
  }
 ]
