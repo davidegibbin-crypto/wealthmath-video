@@ -1598,5 +1598,24 @@
   "caption": "",
   "at": "2026-12-24T08:50:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-it92-pensione-25-anni-contributi",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/7c46cffab26647f3a50ac30987b89846f73cad88/tiktok-it/it92-pensione-25-anni-contributi.mp4",
+  "caption": "Pensione a 67 anni con 25 anni di contributi: circa 1.052 € lordi al mese.\n💬 Scrivi PENSIONE e ti mando il calcolatore gratis, senza registrazione.\n➕ Segui @wealthmath.it: nel prossimo video, con 30 anni di contributi, 1.314 € al mese.\n\nCon 20 anni erano 809 €: 5 anni in più valgono 243 € al mese. Se hai contributi prima del 1996 il calcolo cambia (sistema misto).\nIpotesi: RAL 25.000 € costante, contributi 33%, rivalutazione 1,5%, coefficiente a 67 anni 5,514% (2027). Importi lordi. Stima semplificata, non è consulenza.\n\nVoce generata con AI.\n#pensione #contributi #inps #pensione67anni #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-26T15:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it92",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/7c46cffab26647f3a50ac30987b89846f73cad88/stories-reel/it92-pensione-25-anni-contributi-storia.mp4",
+  "caption": "",
+  "at": "2026-12-26T15:30:00+01:00",
+  "status": "queued"
  }
 ]
