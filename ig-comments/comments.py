@@ -36,6 +36,12 @@ KEYWORDS = {
             "public_ok": "Ti ho scritto in DM 🎁 Se non lo vedi, guarda tra le richieste di messaggi.",
             "public_fallback": "Ti scrivo in DM 🎁 Se non lo vedi, guarda tra le richieste di messaggi.",
         },
+        # Reel ISEE it95 (2/1). Text approved by Davide 27/12. Free calculator only, no product.
+        "ISEE": {
+            "dm": "Eccolo 🎁 Il calcolo gratis del tuo ISEE, senza email: inserisci redditi e patrimonio della famiglia e vedi subito una stima 👉 mywealthmath.com/it/dm-isee\nÈ una stima: l'ISEE ufficiale lo fai gratis con l'INPS o al CAF.",
+            "public_ok": "Ti ho scritto in DM 🎁 Se non lo vedi, guarda tra le richieste di messaggi.",
+            "public_fallback": "Ti scrivo in DM 🎁 Se non lo vedi, guarda tra le richieste di messaggi.",
+        },
     },
 }
 _PAGE = {}
