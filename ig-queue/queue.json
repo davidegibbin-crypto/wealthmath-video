@@ -2427,5 +2427,24 @@
   "at": "2026-12-31T01:30:00+01:00",
   "status": "queued",
   "source": "daily Short 26/12 (thread Far crescere il canale YouTube USA)"
+ },
+ {
+  "id": "ig-it-it93-risparmiare-1000-euro-pensione",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/470884c3e86cc5925843a2fdf6b30775b793d549/tiktok-it/it93-risparmiare-1000-euro-pensione.mp4",
+  "caption": "Quanto risparmiare per avere 1.000 € di pensione in più? Se inizi a 30 anni, circa 86 € al mese.\n💬 Scrivi PENSIONE e ti mando il calcolatore gratis, senza registrazione.\n➕ Segui @wealthmath.it: nel prossimo video, con 25.000 € lordi e 40 anni di contributi, 1.899 € al mese.\n\nServono circa 139.600 € da parte per avere 1.000 € al mese dai 67 agli 87 anni. Da 30 anni: 86 € al mese. Da 40: 173 €. Da 50: 395 €, più del quadruplo. Il tempo conta più della cifra.\nTu a che età hai iniziato?\nIpotesi 6% annuo, non è un rendimento garantito. Prima di tasse, costi e inflazione. Esempio semplificato, non è consulenza.\n\nVoce generata con AI.\n#pensione #risparmio #pensioneintegrativa #previdenza #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-27T15:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it93",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/470884c3e86cc5925843a2fdf6b30775b793d549/stories-reel/it93-risparmiare-1000-euro-pensione-storia.mp4",
+  "caption": "",
+  "at": "2026-12-27T15:30:00+01:00",
+  "status": "queued"
  }
 ]
