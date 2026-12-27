@@ -1655,5 +1655,24 @@
   "caption": "",
   "at": "2099-12-27T19:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-it94-fai-la-tua-domanda",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/1d58c23bd8befeb20f619da630c56b7b8d92f77c/tiktok-it/it94-fai-la-tua-domanda.mp4",
+  "caption": "Hai un dubbio sui soldi? Scrivilo nei commenti: ti rispondiamo gratis.\n➕ Segui @wealthmath.it: la prossima risposta può essere la tua.\n\nUn esempio: con 40.000 € lordi l'anno, la pensione stimata è circa 2.330 € lordi al mese a 67 anni e circa 1.900 € a 64. Sono 430 € in meno al mese.\nCon 32 anni di contributi, a 64 anni esce solo chi ha versato tutto dal 1996 in poi e arriva ad almeno 1.639 € lordi al mese (soglia 2026).\n\nPensione, mutuo, TFR, risparmi: qual è la tua domanda? Basta la domanda, niente dati privati.\nStima: 35 anni di contributi a 67, 32 a 64, stipendio costante, rivalutazione 1%. Facciamo calcoli e spiegazioni, non è consulenza.\n\nVoce generata con AI.\n#pensione #tfr #mutuo #risparmio #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-27T19:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it94-v2",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/1d58c23bd8befeb20f619da630c56b7b8d92f77c/stories-reel/it94-fai-la-tua-domanda-storia.mp4",
+  "caption": "",
+  "at": "2026-12-27T19:30:00+01:00",
+  "status": "queued"
  }
 ]
