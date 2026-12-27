@@ -17,10 +17,24 @@ MAX_PER_RUN = 8  # never in bulk
 # If the private reply is not allowed, the public reply carries the short link instead.
 KEYWORDS = {
     "it": {
+        # Davide 27/12: the link goes ONLY in a DM (not clickable in a comment). The public reply never has a link.
+        # If the API private reply fails, Claude sends the DM by hand from Instagram Direct in the hourly round
+        # (entries in sent.json with "dm_error" + "user").
         "BUDGET": {
-            "dm": "Ciao! Ecco i fogli gratis 50/30/20 e Sfida 100 buste: https://mywealthmath.com/it/buste \nSe preferisci il quaderno Budget 2027 già pronto (4,99 €): https://payhip.com/b/UOqBm \nSegui @wealthmath.it per le prossime puntate della serie 💶",
-            "public_ok": "Ti ho scritto in privato con il link ai fogli gratis 📩",
-            "public_fallback": "Ecco i fogli gratis 50/30/20 e Sfida 100 buste: mywealthmath.com/it/buste 💶 Se preferisci il quaderno Budget 2027 già pronto (4,99 €): payhip.com/b/UOqBm",
+            "dm": "Eccolo 🎁 Il foglio gratis della regola 50/30/20: metti lo stipendio e vedi quanto spendere e quanto mettere da parte 👉 mywealthmath.com/it/dm-budget Se ti va, dimmi come ti trovi!",
+            "public_ok": "Ti ho scritto in DM 🎁 Se non lo vedi, guarda tra le richieste di messaggi.",
+            "public_fallback": "Ti scrivo in DM 🎁 Se non lo vedi, guarda tra le richieste di messaggi.",
+        },
+        "PENSIONE": {
+            "dm": "Eccolo 🎁 Il calcolo gratis della tua pensione: muovi 4 cursori e vedi subito quanto prenderai al mese 👉 mywealthmath.com/it/dm-pensione Se ti va, scrivimi che numero ti esce!",
+            "public_ok": "Ti ho scritto in DM 🎁 Se non lo vedi, guarda tra le richieste di messaggi.",
+            "public_fallback": "Ti scrivo in DM 🎁 Se non lo vedi, guarda tra le richieste di messaggi.",
+        },
+        "PENSIONI": "PENSIONE",
+        "PAC": {
+            "dm": "Eccolo 🎁 Il calcolo gratis: scegli quanto metti da parte al mese e vedi quando arrivi a 100.000 € 👉 mywealthmath.com/it/dm-pac Se ti va, scrivimi in quanti anni ci arrivi!",
+            "public_ok": "Ti ho scritto in DM 🎁 Se non lo vedi, guarda tra le richieste di messaggi.",
+            "public_fallback": "Ti scrivo in DM 🎁 Se non lo vedi, guarda tra le richieste di messaggi.",
         },
     },
 }
@@ -49,8 +63,9 @@ def private_reply(acc, cid, text):
 def keyword_of(acc, text):
     words = "".join(ch if ch.isalnum() else " " for ch in (text or "").upper()).split()
     if not words or len(words) > 4: return None  # only short "BUDGET" style comments, not discussions
-    for k in KEYWORDS.get(acc, {}):
-        if k in words: return k
+    kw = KEYWORDS.get(acc, {})
+    for k in kw:
+        if k in words: return kw[k] if isinstance(kw[k], str) else k
     return None
 
 def handle_keywords(acc, comments, sent):
@@ -61,7 +76,7 @@ def handle_keywords(acc, comments, sent):
         k = keyword_of(acc, c.get("text"))
         if not k or n >= MAX_PER_RUN: continue
         cfg, cid = KEYWORDS[acc][k], c["comment_id"]
-        rec = {"at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "keyword": k}
+        rec = {"at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "keyword": k, "user": c.get("user")}
         try:
             r = private_reply(acc, cid, cfg["dm"]); rec["dm"] = r.get("message_id") or r.get("id") or "ok"
             pub = cfg["public_ok"]
