@@ -2648,5 +2648,16 @@
   "cover_offset_ms": 300,
   "at": "2027-01-05T01:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "d-2026-12-29-budget-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/f80bb69fb13d03724faf6f10572ac8a7ebd76433/shorts/daily/d-2026-12-29-budget-50-30-20.mp4",
+  "caption": "How to make a budget: your paycheck is a pizza 🍕 50% needs, 30% wants, 20% saved.\nJay takes home $5,000: $2,500 / $1,500 / $1,000 = $12,000 saved a year. Yours depends on your paycheck and bills.\n👉 Tap the link in our bio (mywealthmath.com/budget)\n➕ Follow for daily money math.\nNot financial advice.\n#budget #budgeting #personalfinance #newyear",
+  "cover_offset_ms": 300,
+  "at": "2027-01-03T01:30:00+01:00",
+  "status": "queued",
+  "source": "daily 29/12"
  }
 ]
