@@ -2632,5 +2632,15 @@
   "caption": "",
   "at": "2026-12-31T17:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "s20-crash65-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b2e80b9c095f9c1f353097b82644aaa936cc5c6a/shorts/20-crash-at-65-v2.mp4",
+  "caption": "The worst year for a market crash? Your first year of retirement 📉\nSame $1M, same 5% average return: a crash in year 1 → the money lasts 27 years. The same crash in year 30 → 39 years.\nWould you keep a cash buffer? Tell me below 👇\nTest your own plan, free: link in bio (mywealthmath.com/retire)\n➕ Follow @mywealthmath for more retirement math.\nIllustration only, not financial advice.\n#retirement #investing #stockmarket #personalfinance #moneytips",
+  "cover_offset_ms": 300,
+  "at": "2027-01-05T01:30:00+01:00",
+  "status": "queued"
  }
 ]
