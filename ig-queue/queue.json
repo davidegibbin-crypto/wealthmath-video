@@ -2572,5 +2572,62 @@
   "at": "2027-01-02T01:30:00+01:00",
   "status": "queued",
   "source": "daily Short 28/12 (thread Far crescere il canale YouTube USA)"
+ },
+ {
+  "id": "ig-it-it98-risparmiare-2000-euro-parte-1",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2a4f9d31ff0a3865680e04aeb6e9757e14a5b75e/tiktok-it/it98-risparmiare-2000-euro-parte-1.mp4",
+  "caption": "Con 2.000 € netti al mese dovresti mettere da parte 400 €. Parte 1 di 3.\n💬 Scrivi BUDGET e ti mando il foglio gratis, senza registrazione.\n➕ Segui @wealthmath.it: nella parte 2, 3 tagli che valgono 130 € al mese.\n\nLa regola 50/30/20 su 2.000 €: 1.000 € ai bisogni (casa, bollette, spesa), 600 € ai desideri, 400 € al risparmio, spostati il giorno dello stipendio. In un anno sono 4.800 €.\nTu quanto riesci a mettere da parte?\nCifre di esempio. Non è consulenza finanziaria.\n\nVoce generata con AI.\n#budget #risparmio #regola503020 #stipendio #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-29T17:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it98",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2a4f9d31ff0a3865680e04aeb6e9757e14a5b75e/stories-reel/it98-risparmiare-2000-euro-parte-1-storia.mp4",
+  "caption": "",
+  "at": "2026-12-29T17:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it99-risparmiare-2000-euro-parte-2",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2a4f9d31ff0a3865680e04aeb6e9757e14a5b75e/tiktok-it/it99-risparmiare-2000-euro-parte-2.mp4",
+  "caption": "Non arrivi a 400 € al mese? 3 tagli valgono 130 € al mese, 1.560 € l'anno. Parte 2 di 3.\n💬 Scrivi BUDGET e ti mando il foglio gratis, senza registrazione.\n➕ Segui @wealthmath.it: nella parte 3, 400 € al mese dai 41 ai 67 anni diventano 299.229 € (se ipotizziamo il 6%).\n\nAbbonamenti che non usi: 30 €. Spesa con la lista, una volta a settimana: 60 €. Luce e gas, confronti le offerte: 40 €. Senza toccare l'affitto.\nQuale taglio faresti per primo?\nCifre di esempio, da adattare al proprio caso. Non è consulenza finanziaria.\n\nVoce generata con AI.\n#budget #risparmio #risparmiaresoldi #bollette #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-30T17:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it99",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2a4f9d31ff0a3865680e04aeb6e9757e14a5b75e/stories-reel/it99-risparmiare-2000-euro-parte-2-storia.mp4",
+  "caption": "",
+  "at": "2026-12-30T17:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it100-risparmiare-2000-euro-parte-3",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2a4f9d31ff0a3865680e04aeb6e9757e14a5b75e/tiktok-it/it100-risparmiare-2000-euro-parte-3.mp4",
+  "caption": "400 € al mese dai 41 ai 67 anni: se ipotizziamo il 6%, diventano 299.229 €. Parte 3 di 3.\n💬 Scrivi PENSIONE e ti mando il calcolatore gratis, senza registrazione.\n➕ Segui @wealthmath.it: nel prossimo video, 1.314 € lordi di pensione: quanti restano netti? 1.120 €.\n\nPrima il fondo di emergenza: 3 mesi di spese, 4.800 €, con 400 € al mese ci metti un anno. Poi li metti da parte per te fino a 67 anni: versi 124.800 €, con l'ipotesi del 6% annuo arrivano a 299.229 €.\nIpotesi 6% annuo costante, prima di tasse e costi. Rendimenti non garantiti. Non è consulenza finanziaria.\n\nVoce generata con AI.\n#pensione #risparmio #pensioneintegrativa #previdenza #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-31T17:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it100",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2a4f9d31ff0a3865680e04aeb6e9757e14a5b75e/stories-reel/it100-risparmiare-2000-euro-parte-3-storia.mp4",
+  "caption": "",
+  "at": "2026-12-31T17:30:00+01:00",
+  "status": "queued"
  }
 ]
