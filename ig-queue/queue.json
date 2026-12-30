@@ -2774,5 +2774,16 @@
   "caption": "",
   "at": "2099-01-01T12:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "d-2026-12-30-fed-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/2b4786cf77cfce4ad412511a45a1ca5b4c73054e/shorts/daily/d-2026-12-30-fed-raises-rates.mp4",
+  "caption": "What happens when the Fed raises rates? 🏦 One lever lifts two things: borrowing costs more, saving pays more. Mia's $10,000 for a year: at 0.39% it's worth $9,671 after 3.8% inflation; at 4% it's $10,019. Yours? Tap the link in our bio (mywealthmath.com/savings).\n➕ Follow for daily money math.\nNot financial advice.\n#federalreserve #interestrates #savings #personalfinance",
+  "cover_offset_ms": 300,
+  "at": "2027-01-04T01:30:00+01:00",
+  "status": "queued",
+  "source": "daily short 30/12 (video-shorts/giornaliero/2026-12-30-fed-lever)"
  }
 ]
