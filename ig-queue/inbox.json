@@ -1741,5 +1741,43 @@
   "cover_offset_ms": 300,
   "at": "2027-01-05T01:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-it73-manovra-stipendio-2027",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b8d28fcf4e77b34af04e92ebe86280763e0d18ca/tiktok-it/it73-manovra-stipendio-2027.mp4",
+  "caption": "Manovra 2027 approvata il 29/12: con 30.000 € di reddito le tasse non ti cambiano. Zero.\n💬 Scrivi BUDGET e ti mando il foglio gratis, senza registrazione.\n➕ Segui @wealthmath.it: nel prossimo video, pensione a 64 anni con 38 o 39 anni di contributi.\n\nNel 2027 il 33% arriva fino a 55.000 € di reddito imponibile (prima 50.000): la fetta tra 50.000 e 55.000 passa dal 43% al 33%.\n52.000 € → 200 € in meno · da 55.000 € in su → 500 € (massimo). Solo per il 2027.\nLegge di bilancio 2027, art. 1, commi 29-31. Esempio semplificato, non è consulenza fiscale.\n\nVoce generata con AI.\n#manovra2027 #irpef #tasse #stipendio #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-30T11:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it73",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b8d28fcf4e77b34af04e92ebe86280763e0d18ca/stories-reel/it73-manovra-stipendio-2027-storia.mp4",
+  "caption": "",
+  "at": "2026-12-30T11:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it74-pensione-64-anni-2027",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b8d28fcf4e77b34af04e92ebe86280763e0d18ca/tiktok-it/it74-pensione-64-anni-2027.mp4",
+  "caption": "Pensione 2027 a 64 anni: servono 39 anni di contributi, 38 per le donne. Approvata il 29/12.\n💬 Scrivi PENSIONE e ti mando il calcolatore gratis, senza registrazione.\n➕ Segui @wealthmath.it: nel prossimo video, con 39 anni di contributi quanto prendi davvero a 64 anni.\n\n64 anni e i contributi entro il 31/12/2026 · domanda entro il 30/4/2027 · fino alla vecchiaia (67 anni e 1 mese) l'assegno non supera 4 volte la pensione minima, ed è calcolato tutto col contributivo.\nLegge di bilancio 2027, art. 1, commi 212-221 (misura sperimentale). Verifica il tuo caso con l'INPS. Non è consulenza.\n\nVoce generata con AI.\n#pensione #quota64 #manovra2027 #pensioneanticipata #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2026-12-30T15:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it74",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/b8d28fcf4e77b34af04e92ebe86280763e0d18ca/stories-reel/it74-pensione-64-anni-2027-storia.mp4",
+  "caption": "",
+  "at": "2026-12-30T15:30:00+01:00",
+  "status": "queued"
  }
 ]
