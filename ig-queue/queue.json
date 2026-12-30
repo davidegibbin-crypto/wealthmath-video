@@ -2737,5 +2737,24 @@
   "caption": "",
   "at": "2026-12-31T11:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-it95-isee-2027-due-valori",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/e0bc0a30ca3942705efe1e023d8a01357a53df81/tiktok-it/it95-isee-2027-due-valori.mp4",
+  "caption": "Stessa famiglia, due ISEE: 12.246 € per l'assegno unico, 14.045 € quello ordinario.\n💬 Scrivi ISEE e ti mando il calcolatore gratis, senza registrazione.\n➕ Segui @wealthmath.it: nel prossimo video, a 40 anni con 30.000 € lordi fino a 67 anni maturi 55.950 € di TFR.\n\nDal 2026 i valori ISEE sono due. Per assegno unico, bonus nido, nuovi nati, assegno di inclusione e SFL la casa di proprietà resta fuori fino a 91.500 € (120.000 € nei capoluoghi delle città metropolitane), tolto il mutuo. Nell'ISEE ordinario, per esempio per lo sconto in bolletta, fino a 52.500 €.\nEsempio: due genitori che lavorano, due figli minori, redditi 24.000 + 14.000 €, casa con rendita 650 € e mutuo residuo 30.000 €, 18.000 € sul conto: 12.246 € e 14.045 €.\nISEE 2027: domanda dal 1° gennaio, con redditi 2025 e risparmi al 31/12/2025. Gli ISEE 2026 scadono il 31/12.\nStima semplificata: l'ISEE ufficiale si fa gratis con INPS o CAF. Nessun bonus garantito. Non è consulenza.\n\nVoce generata con AI.\n#isee #isee2027 #assegnounico #bonus #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2027-01-02T12:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it95",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/e0bc0a30ca3942705efe1e023d8a01357a53df81/stories-reel/it95-isee-2027-due-valori-storia.mp4",
+  "caption": "",
+  "at": "2099-01-01T12:30:00+01:00",
+  "status": "queued"
  }
 ]
