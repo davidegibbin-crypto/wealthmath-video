@@ -1893,5 +1893,24 @@
   "caption": "",
   "at": "2027-01-06T21:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-it107-saldi-sconto-non-risparmio",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/913f8173641ce8b886a4cc753f0c719fa9a3b189/tiktok-it/it107-saldi-sconto-non-risparmio.mp4",
+  "caption": "Saldi: -50% su 120 € non è un risparmio di 60 €. Hai speso 60 €.\n💬 Scrivi BUDGET nei commenti e ti mando il foglio gratis.\n➕ Segui @wealthmath.it: nel prossimo video, su 2.000 € lordi, 183 € spariscono prima delle tasse.\n\nPrima di uscire, a casa: 1) la lista, solo cose che ti servono; 2) una cifra massima decisa prima; 3) fuori lista? Aspetta 24 ore.\nSaldi invernali 2027 dal 5 gennaio in quasi tutte le regioni (Valle d'Aosta dal 2/1), secondo i calendari regionali riportati da Confcommercio. Il prezzo di partenza indicato deve essere il più basso dei 30 giorni prima. Non è consulenza.\n\nVoce generata con AI.\n#saldi #saldi2027 #budget #risparmio #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2027-01-04T11:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it107",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/913f8173641ce8b886a4cc753f0c719fa9a3b189/stories-reel/it107-saldi-sconto-non-risparmio-storia.mp4",
+  "caption": "",
+  "at": "2027-01-04T11:30:00+01:00",
+  "status": "queued"
  }
 ]
