@@ -2819,5 +2819,62 @@
   "caption": "",
   "at": "2027-01-02T10:00:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "ig-it-it104-busta-paga-parte-1",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/7b30eb24d774492fb4b2c33cb88d81b28bd079ca/tiktok-it/it104-busta-paga-parte-1.mp4",
+  "caption": "Busta paga · Parte 1 di 3: su 2.000 € lordi, 183 € spariscono prima delle tasse.\n💬 Scrivi BUDGET nei commenti e ti mando il foglio gratis.\n➕ Segui @wealthmath.it: nel prossimo video, l'IRPEF: 163 € al mese, non 418.\n\nLordo 2.000 € → contributi INPS 9,19% = 183,80 € → imponibile 1.816,20 €. In un anno 2.389 € di contributi: vanno alla tua pensione.\nEsempio: 2.000 € lordi al mese × 13 mensilità, dipendente di azienda privata, contributi 9,19%, nessun familiare a carico. IRPEF e detrazioni: TUIR (d.lgs. 117/2026); nel 2027 la legge di bilancio cambia solo la fascia 50-55.000 €. Addizionali: ipotesi 2%, variano per Regione e Comune. Non è consulenza fiscale.\n\nVoce generata con AI.\n#bustapaga #stipendio #irpef #lavoro #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2027-01-04T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it104",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/7b30eb24d774492fb4b2c33cb88d81b28bd079ca/stories-reel/it104-busta-paga-parte-1-storia.mp4",
+  "caption": "",
+  "at": "2027-01-04T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it105-busta-paga-parte-2",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/7b30eb24d774492fb4b2c33cb88d81b28bd079ca/tiktok-it/it105-busta-paga-parte-2.mp4",
+  "caption": "Busta paga · Parte 2 di 3: su 2.000 € lordi l'IRPEF vera è 163 € al mese, non 418.\n💬 Scrivi BUDGET nei commenti e ti mando il foglio gratis.\n➕ Segui @wealthmath.it: nel prossimo video, addizionali e netto vero: circa 1.617 € al mese.\n\nImponibile annuo 23.611 € × 23% = 5.430 € − detrazione lavoro dipendente 2.312 € − ulteriore detrazione 1.000 € (redditi 20-32.000 €) = 2.119 € l'anno, 163 € al mese.\nEsempio: 2.000 € lordi al mese × 13 mensilità, dipendente di azienda privata, contributi 9,19%, nessun familiare a carico. IRPEF e detrazioni: TUIR (d.lgs. 117/2026); nel 2027 la legge di bilancio cambia solo la fascia 50-55.000 €. Addizionali: ipotesi 2%, variano per Regione e Comune. Non è consulenza fiscale.\n\nVoce generata con AI.\n#bustapaga #stipendio #irpef #lavoro #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2027-01-05T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it105",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/7b30eb24d774492fb4b2c33cb88d81b28bd079ca/stories-reel/it105-busta-paga-parte-2-storia.mp4",
+  "caption": "",
+  "at": "2027-01-05T21:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "ig-it-it106-busta-paga-parte-3",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/7b30eb24d774492fb4b2c33cb88d81b28bd079ca/tiktok-it/it106-busta-paga-parte-3.mp4",
+  "caption": "Busta paga · Parte 3 di 3: 2.000 € lordi diventano circa 1.617 € netti al mese.\n💬 Scrivi BUDGET nei commenti e ti mando il foglio gratis.\n➕ Segui @wealthmath.it: nel prossimo video, vivere da soli con 1.500 € netti: casa e bollette 750 €.\n\nOgni mese: contributi 184 € · IRPEF 163 € · addizionali 36 € (ipotesi) · netto circa 1.617 €, per 13 mensilità.\nEsempio: 2.000 € lordi al mese × 13 mensilità, dipendente di azienda privata, contributi 9,19%, nessun familiare a carico. IRPEF e detrazioni: TUIR (d.lgs. 117/2026); nel 2027 la legge di bilancio cambia solo la fascia 50-55.000 €. Addizionali: ipotesi 2%, variano per Regione e Comune. Non è consulenza fiscale.\n\nVoce generata con AI.\n#bustapaga #stipendio #irpef #lavoro #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2027-01-06T21:00:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it106",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/7b30eb24d774492fb4b2c33cb88d81b28bd079ca/stories-reel/it106-busta-paga-parte-3-storia.mp4",
+  "caption": "",
+  "at": "2027-01-06T21:30:00+01:00",
+  "status": "queued"
  }
 ]
