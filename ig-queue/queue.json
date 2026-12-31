@@ -2910,5 +2910,16 @@
   "caption": "",
   "at": "2027-01-04T11:30:00+01:00",
   "status": "queued"
+ },
+ {
+  "id": "d-2026-12-31-card-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/134bb50fb1b1e96542f1c02caf91c9aa41bde5de/shorts/daily/d-2026-12-31-fed-hikes-credit-cards.mp4",
+  "caption": "How Fed rate hikes hit your credit card 💳 Your card rate sits on top of the Fed's rate: when the Fed lifts, it rises too.\nLena owes $6,678 and pays $150 a month: at 24% that's $10,069 in interest; three more hikes (24.75%) make it $11,719. Yours depends on your balance and payment.\n👉 Tap the link in our bio (mywealthmath.com/card)\n➕ Follow for daily money math.\nNot financial advice.\n#creditcard #creditcarddebt #interestrates #personalfinance",
+  "cover_offset_ms": 300,
+  "at": "2027-01-06T01:30:00+01:00",
+  "status": "queued",
+  "source": "daily 31/12"
  }
 ]
