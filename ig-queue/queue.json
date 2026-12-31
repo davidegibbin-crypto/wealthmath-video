@@ -2800,5 +2800,24 @@
   "at": "2027-01-04T01:30:00+01:00",
   "status": "queued",
   "source": "daily short 30/12 (video-shorts/giornaliero/2026-12-30-fed-lever)"
+ },
+ {
+  "id": "ig-it-it102-pensione-gennaio-2027",
+  "account": "it",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/cc91668e99305b326de8ffef397a348534e56562/tiktok-it/it102-pensione-gennaio-2027.mp4",
+  "caption": "Pensione gennaio 2027: arriva il 4 alle Poste e il 5 in banca, con il 3,2% in più.\n💬 Scrivi PENSIONE e ti mando il calcolatore gratis, senza registrazione.\n➕ Segui @wealthmath.it: nel prossimo video, con Quota 64 fino ai 67 anni l'assegno si ferma a 2.526 € lordi.\n\nPoste: lunedì 4 gennaio · banca: martedì 5 gennaio. Aumento provvisorio del 3,2% dal 1° gennaio: 1.000 € → +32 € · 1.500 € → +48 € · 2.000 € → +64 € al mese (lordi). Il 3,2% è pieno fino a 4 volte la pensione minima, che sale a 631,43 €; sopra, l'aumento è ridotto.\nFonte: circolare INPS n. 134 del 30/12/2026. Importi lordi, se è la tua unica pensione, salvo conguaglio. Non è consulenza.\n\nVoce generata con AI.\n#pensione #pensioni2027 #inps #rivalutazione #educazionefinanziaria",
+  "cover_offset_ms": 300,
+  "at": "2027-01-02T09:30:00+01:00",
+  "status": "queued"
+ },
+ {
+  "id": "story-it-nuovo-reel-it102",
+  "account": "it",
+  "type": "story",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/cc91668e99305b326de8ffef397a348534e56562/stories-reel/it102-pensione-gennaio-2027-storia.mp4",
+  "caption": "",
+  "at": "2027-01-02T10:00:00+01:00",
+  "status": "queued"
  }
 ]
