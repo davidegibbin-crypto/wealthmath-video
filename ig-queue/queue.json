@@ -2948,5 +2948,16 @@
   "at": "2027-01-06T01:30:00+01:00",
   "status": "queued",
   "source": "daily 31/12"
+ },
+ {
+  "id": "d-2027-01-01-ss2027-reel",
+  "account": "en",
+  "type": "reel",
+  "video_url": "https://raw.githubusercontent.com/davidegibbin-crypto/wealthmath-video/cf5bac2c62d8a9c75d077279350ae9cff15d65a8/shorts/daily/d-2027-01-01-social-security-2027.mp4",
+  "caption": "What changes with Social Security in 2027 ✉️ Checks +3.6%, Medicare Part B +$6.50, tax cap $192,300, work limit $25,560.\nRose's average check: $2,095 → $2,170, she keeps +$68.50 a month ($822 a year). Paid Jan 13, 20 or 27 by birthday. Yours depends on your benefit.\n👉 Tap the link in our bio (mywealthmath.com/cola)\n➕ Follow for daily money math.\nNot financial advice.\n#socialsecurity #retirement #medicare #personalfinance",
+  "cover_offset_ms": 300,
+  "at": "2027-01-07T01:30:00+01:00",
+  "status": "queued",
+  "source": "daily 1/1"
  }
 ]
