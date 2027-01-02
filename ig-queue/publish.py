@@ -45,7 +45,15 @@ def publish(item):
         if kind == "story": p["media_type"] = "STORIES"
         else: p.update(media_type="REELS", caption=item.get("caption", ""), share_to_feed="true")
         if item.get("cover_offset_ms") is not None: p["thumb_offset"] = str(item["cover_offset_ms"])
-    c = call("POST", f"{ig}/media", tok, **p)["id"]
+    # AI info label (Meta, from 2/12/2026 unlabeled realistic AI content is not recommended): our voices are synthetic.
+    # is_ai_generated on the container (carousel: parent only; not for stories). If the API rejects it, publish without.
+    if kind != "story" and item.get("ai", True): p["is_ai_generated"] = "true"
+    try:
+        c = call("POST", f"{ig}/media", tok, **p)["id"]
+    except RuntimeError as e:
+        if "is_ai_generated" not in p: raise
+        print("is_ai_generated rejected, retrying without:", str(e)[:200]); p.pop("is_ai_generated")
+        c = call("POST", f"{ig}/media", tok, **p)["id"]
     for _ in range(60):
         st = call("GET", c, tok, fields="status_code,status").get("status_code")
         if st == "FINISHED": break
